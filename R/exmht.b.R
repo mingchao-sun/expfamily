@@ -45,7 +45,7 @@ exmhtClass <- R6::R6Class(
             if (n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", n_drop))
             if (any(c("wymin", "wymax") %in% names(sel))) notes <- c(notes, sprintf("Westfall-Young: %s permutations of the treatment%s.", format(o$nperm, big.mark = ","), if (!is.null(bl)) " within blocks" else ""))
             if ("rw" %in% names(sel)) notes <- c(notes, sprintf("Romano-Wolf: %s bootstrap samples.", format(o$nboot, big.mark = ",")))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )

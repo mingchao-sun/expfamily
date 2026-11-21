@@ -58,7 +58,7 @@ expowerClass <- R6::R6Class(
                 notes <- c(notes, "Cluster randomization: the standard error uses the design effect 1 + ((CV^2 + 1) m - 1) rho (Eldridge et al., 2006) and the t distribution with the number of clusters minus two degrees of freedom.")
             }
             if (ncov > 0 && r2 > 0) notes <- c(notes, sprintf("Covariates: the residual standard deviation is reduced by the factor %s and %d degrees of freedom are used.", ex_fmt(sqrt(1 - r2), 3), ncov))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
             if (isTRUE(o$plot)) {
                 eff <- if (o$mode == "mde") add_mde <- do.call(ex_mde, list(sd = sd, n1 = n1, n0 = n0, alpha = o$alpha, power = o$target, r2 = r2, ncov = ncov, m = ctr$m, rho = ctr$rho, cv = ctr$cv, sided = sided)) else o$effect
                 Ns <- unique(round(seq(max(6, (n1 + n0) * 0.2), (n1 + n0) * 3, length.out = 60)))

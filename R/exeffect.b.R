@@ -36,7 +36,7 @@ exeffectClass <- R6::R6Class(
                                    ". ", if (!is.null(pp$block)) "Block fixed effects are included. " else "", "The last column divides the effect by the standard deviation of the control group."))
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
             if (!is.null(pp$cluster)) notes <- c(notes, sprintf("%d clusters.", nlevels(pp$cluster)))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )

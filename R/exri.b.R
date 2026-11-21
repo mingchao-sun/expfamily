@@ -40,7 +40,7 @@ exriClass <- R6::R6Class(
                 notes <- c(notes, sprintf("The confidence interval is the set of constant effects not rejected at the %s%% level (test inversion); it assumes the same effect for every unit.", ex_fmt(o$level, 1)))
             if (isTRUE(o$ci) && !identical(o$stat, "diff")) notes <- c(notes, "The confidence interval is available for the difference in means only.")
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
             if (isTRUE(o$plot)) self$results$riPlot$setState(plot_state)
         },
 

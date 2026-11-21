@@ -48,7 +48,7 @@ exbalanceClass <- R6::R6Class(
                 if (!is.null(at$joint)) self$results$attj$addRow(rowKey = 1, values = list(F = at$joint$F, df1 = at$joint$df1, df2 = at$joint$df2, p = at$joint$p))
                 else self$results$attj$setVisible(FALSE)
             } else for (nm in c("att", "attj")) self$results[[nm]]$setVisible(FALSE)
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )
