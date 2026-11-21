@@ -32,7 +32,7 @@ ex_mht <- function(Y, d, Z = NULL, block = NULL, methods = c("bonferroni", "holm
     if (sum(d) < 3 || sum(1 - d) < 3) stop("Each group needs at least three observations.", call. = FALSE)
     cols <- list(matrix(1, n, 1))
     if (!is.null(Z) && ncol(Z) > 0) cols <- c(cols, list(Z))
-    if (!is.null(block)) { B <- stats::model.matrix(~ factor(block))[, -1, drop = FALSE]; if (ncol(B)) cols <- c(cols, list(B)) }
+    if (!is.null(block)) { blk <- factor(block); B <- stats::model.matrix(~ blk)[, -1, drop = FALSE]; if (ncol(B)) cols <- c(cols, list(B)) }
     Qz <- ex_mht_q(do.call(cbind, cols))
     st <- ex_mht_stats(Y, d, Qz)
     pval <- 2 * stats::pt(-abs(st$t), st$df)

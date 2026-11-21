@@ -25,7 +25,8 @@ ex_design <- function(arm, X = NULL, lin = FALSE, block = NULL) {
         }
     }
     if (!is.null(block)) {
-        B <- stats::model.matrix(~ droplevels(factor(block)))[, -1, drop = FALSE]
+        blk <- droplevels(factor(block))
+        B <- stats::model.matrix(~ blk)[, -1, drop = FALSE]
         if (ncol(B) > 0) parts <- c(parts, list(B))
     }
     M <- do.call(cbind, parts)

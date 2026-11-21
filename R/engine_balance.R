@@ -54,7 +54,8 @@ ex_attrition <- function(observed, arm, X = NULL) {
     if (!is.null(X) && ncol(X) > 0) {
         X <- X[ok, , drop = FALSE]; cc <- stats::complete.cases(X)
         Xc <- sweep(X[cc, , drop = FALSE], 2, colMeans(X[cc, , drop = FALSE])); keepc <- apply(Xc, 2, stats::sd) > 0; Xc <- Xc[, keepc, drop = FALSE]
-        a <- stats::model.matrix(~ arm[cc])[, -1, drop = FALSE]; y <- obs[cc]
+        arm_cc <- arm[cc]
+        a <- stats::model.matrix(~ arm_cc)[, -1, drop = FALSE]; y <- obs[cc]
         m0 <- cbind(1, a, Xc); inter <- do.call(cbind, lapply(seq_len(ncol(a)), function(k) Xc * a[, k]))
         m1 <- cbind(m0, inter)
         rss <- function(M) sum(stats::lm.fit(M, y)$residuals^2)
