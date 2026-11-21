@@ -38,9 +38,9 @@ exsubClass <- R6::R6Class(
             eb <- self$results$eff
             e <- res$effects
             for (i in seq_len(nrow(e)))
-                eb$addRow(rowKey = i, values = list(variable = e$variable[i], level = e$level[i], n = e$n[i], n1 = e$n_treat[i], n0 = e$n_control[i], estimate = if (is.na(e$estimate[i])) NaN else e$estimate[i],
+                eb$addRow(rowKey = i, values = nonan(list(variable = e$variable[i], level = e$level[i], n = e$n[i], n1 = e$n_treat[i], n0 = e$n_control[i], estimate = if (is.na(e$estimate[i])) NaN else e$estimate[i],
                                                     se = if (is.na(e$se[i])) NaN else e$se[i], p = if (is.na(e$p[i])) NaN else e$p[i], padj = if (is.na(e$p_adj[i])) NaN else e$p_adj[i],
-                                                    lo = if (is.na(e$lo[i])) NaN else e$lo[i], hi = if (is.na(e$hi[i])) NaN else e$hi[i]))
+                                                    lo = if (is.na(e$lo[i])) NaN else e$lo[i], hi = if (is.na(e$hi[i])) NaN else e$hi[i])))
             adjtxt <- c(holm = "Holm", bonferroni = "Bonferroni", bh = "Benjamini-Hochberg", none = "no")[[o$adjust]]
             eb$setNote("a", sprintf("Adjusted p: %s adjustment over the %d subgroup effects. Subgroups with too few treated or control units are left empty.", adjtxt, nrow(e)))
             ib <- self$results$inter; it <- res$interaction

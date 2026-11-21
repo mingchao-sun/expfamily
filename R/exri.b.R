@@ -28,9 +28,9 @@ exriClass <- R6::R6Class(
                 ci <- NULL
                 if (want_ci)                                   # the interval does not depend on the hypothesised effect: it uses the outcome itself
                     ci <- if (o$tau == 0) r$ci else ex_guard(ex_ri(y, d, bl, cl, "diff", o$sims, o$exactMax, o$seed, o$level / 100, ci = TRUE))$ci
-                tb$addRow(rowKey = k, values = list(arm = paste(k, "vs", ctl), stat = r$stat, p2 = r$p_two, pr = r$p_right, pl = r$p_left, nrand = r$n_rand,
+                tb$addRow(rowKey = k, values = nonan(list(arm = paste(k, "vs", ctl), stat = r$stat, p2 = r$p_two, pr = r$p_right, pl = r$p_left, nrand = r$n_rand,
                                                     how = if (r$exact) "Exact (all randomizations)" else sprintf("Simulated (MC s.e. %s)", ex_fmt(r$mc_se, 4)),
-                                                    lo = if (is.null(ci)) NaN else ci[1], hi = if (is.null(ci)) NaN else ci[2]))
+                                                    lo = if (is.null(ci)) NaN else ci[1], hi = if (is.null(ci)) NaN else ci[2])))
                 plot_state[[k]] <- list(dist = r$dist, obs = r$stat, label = paste(k, "vs", ctl))
             }
             tb$setNote("a", paste0("Statistic: ", tolower(ex_ri_stats[[o$stat]]), if (o$tau != 0) sprintf(", after subtracting the hypothesised effect %s from the treated units", ex_fmt(o$tau, 3)) else "", ". ",

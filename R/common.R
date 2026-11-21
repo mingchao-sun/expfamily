@@ -57,3 +57,6 @@ ex_prepare <- function(data, outcome, treat, control, covs = NULL, block = NULL,
     list(y = y[ok], arm = arm, X = if (!is.null(X)) X[ok, , drop = FALSE] else NULL, block = if (!is.null(bl)) droplevels(bl[ok]) else NULL,
          cluster = if (!is.null(cl)) droplevels(cl[ok]) else NULL, n = sum(ok), n_drop = n_drop)
 }
+
+# Drop the missing (NA or NaN) numeric entries of a row so that jamovi shows the empty cell (a dot) instead of the text "NaN".
+nonan <- function(v) v[!vapply(v, function(x) length(x) == 1L && is.numeric(x) && is.na(x), logical(1))]

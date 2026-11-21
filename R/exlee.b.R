@@ -38,7 +38,7 @@ exleeClass <- R6::R6Class(
                 sb$addRow(rowKey = g, values = list(arm = if (g == 1) paste(ctl, "(control)") else trt, n = sum(m), obs = sum(m & s), rate = mean(s[m]), mean = mean(y[keep][m & s])))
             }
             rb <- self$results$res
-            rb$addRow(rowKey = 1, values = list(what = "Observed outcomes only (no correction)", lower = res$naive, upper = res$naive, sel = NaN, seu = NaN, lo = NaN, hi = NaN))
+            rb$addRow(rowKey = 1, values = nonan(list(what = "Observed outcomes only (no correction)", lower = res$naive, upper = res$naive, sel = NaN, seu = NaN, lo = NaN, hi = NaN)))
             rb$addRow(rowKey = 2, values = list(what = sprintf("Lee bounds%s", if (!is.null(cell)) " (tightened)" else ""), lower = res$lower, upper = res$upper, sel = res$se_lower, seu = res$se_upper, lo = res$ci[1], hi = res$ci[2]))
             rb$setNote("a", sprintf("Bounds on the effect of %s compared with %s for the units whose outcome is observed under either assignment. The interval is the Imbens-Manski %s%% confidence interval for the effect (critical value %s); standard errors are bootstrap standard errors of the bounds (%s samples within groups).",
                                     trt, ctl, ex_fmt(o$level, 1), ex_fmt(res$crit, 3), format(o$nboot, big.mark = ",")))

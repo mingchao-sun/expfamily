@@ -39,8 +39,8 @@ exboundsClass <- R6::R6Class(
             tb <- self$results$res; mb <- self$results$means
             for (i in seq_len(nrow(r$bounds))) {
                 b <- r$bounds[i, ]; emp <- r$empty[i]
-                tb$addRow(rowKey = i, values = list(what = unname(labs[i]), lower = if (emp) NaN else b[["ate_lo"]], upper = if (emp) NaN else b[["ate_hi"]], width = if (emp) NaN else b[["ate_hi"]] - b[["ate_lo"]],
-                                                    sel = if (emp) NaN else r$se_lo[i], seu = if (emp) NaN else r$se_hi[i], lo = if (emp) NaN else r$ci_lo[i], hi = if (emp) NaN else r$ci_hi[i]))
+                tb$addRow(rowKey = i, values = nonan(list(what = unname(labs[i]), lower = if (emp) NaN else b[["ate_lo"]], upper = if (emp) NaN else b[["ate_hi"]], width = if (emp) NaN else b[["ate_hi"]] - b[["ate_lo"]],
+                                                    sel = if (emp) NaN else r$se_lo[i], seu = if (emp) NaN else r$se_hi[i], lo = if (emp) NaN else r$ci_lo[i], hi = if (emp) NaN else r$ci_hi[i])))
                 mb$addRow(rowKey = i, values = list(what = unname(labs[i]), e1lo = b[["e1_lo"]], e1hi = b[["e1_hi"]], e0lo = b[["e0_lo"]], e0hi = b[["e0_hi"]]))
             }
             tb$setNote("a", sprintf("Bounds from the extreme values of the unobserved outcomes; the interval is the Imbens-Manski %s%% interval for the effect (bootstrap standard errors of the bounds, %s samples).", ex_fmt(o$level, 1), format(o$nboot, big.mark = ",")))

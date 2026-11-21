@@ -42,8 +42,8 @@ exbalanceClass <- R6::R6Class(
                 ab <- self$results$att
                 diffs <- c(NA, at$tests$diff); pv <- c(NA, at$tests$p)
                 for (i in seq_len(nrow(at$rates)))
-                    ab$addRow(rowKey = i, values = list(arm = if (i == 1) paste(at$rates$arm[i], "(control)") else at$rates$arm[i], n = at$rates$n[i], obs = at$rates$observed[i], rate = at$rates$rate[i],
-                                                        diff = if (is.na(diffs[i])) NaN else diffs[i], p = if (is.na(pv[i])) NaN else pv[i]))
+                    ab$addRow(rowKey = i, values = nonan(list(arm = if (i == 1) paste(at$rates$arm[i], "(control)") else at$rates$arm[i], n = at$rates$n[i], obs = at$rates$observed[i], rate = at$rates$rate[i],
+                                                        diff = if (is.na(diffs[i])) NaN else diffs[i], p = if (is.na(pv[i])) NaN else pv[i])))
                 ab$setNote("a", "Response rate: share of units with an observed outcome. Differential attrition (different rates by group) can bias the effect estimates even when assignment was random.")
                 if (!is.null(at$joint)) self$results$attj$addRow(rowKey = 1, values = list(F = at$joint$F, df1 = at$joint$df1, df2 = at$joint$df2, p = at$joint$p))
                 else self$results$attj$setVisible(FALSE)
