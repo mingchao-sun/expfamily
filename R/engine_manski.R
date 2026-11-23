@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Worst-case (Manski) bounds on the average treatment effect, with monotone treatment response and monotone treatment selection
 # (Manski, 1990; Manski and Pepper, 2000). The outcome is bounded: Y in [ymin, ymax].
 #   "random":    treatment assigned at random, the outcome may be missing for some units. For each arm the mean outcome of the units
@@ -7,7 +8,7 @@
 #                MTR  monotone treatment response: Y(1) >= Y(0) for every unit;
 #                MTS  monotone treatment selection: E[Y(d) | D = 1] >= E[Y(d) | D = 0] (the treated would do better under either treatment).
 
-ex_man_rows <- c(none = "No assumptions (worst case)", mtr = "Monotone treatment response (effect is never negative)", mts = "Monotone treatment selection (the treated do better anyway)", both = "Both assumptions")
+ex_man_rows <- c(none = xl("No assumptions (worst case)"), mtr = xl("Monotone treatment response (effect is never negative)"), mts = xl("Monotone treatment selection (the treated do better anyway)"), both = xl("Both assumptions"))
 
 # One set of bounds. Returns a matrix with a row per assumption set and the columns e1_lo, e1_hi, e0_lo, e0_hi, ate_lo, ate_hi.
 ex_man_point <- function(y, d, mode = c("random", "selection"), ymin, ymax) {
@@ -38,14 +39,14 @@ ex_man_point <- function(y, d, mode = c("random", "selection"), ymin, ymax) {
 ex_manski <- function(y, d, mode = c("random", "selection"), ymin = NA_real_, ymax = NA_real_, level = 0.95, nboot = 1000, seed = 1234) {
     mode <- match.arg(mode)
     ok <- !is.na(d) & (mode == "random" | !is.na(y)); y <- y[ok]; d <- d[ok]
-    if (sum(d == 1) < 2 || sum(d == 0) < 2) stop("Each group needs at least two units.", call. = FALSE)
+    if (sum(d == 1) < 2 || sum(d == 0) < 2) stop(xl("Each group needs at least two units."), call. = FALSE)
     obs <- y[!is.na(y)]
-    if (length(obs) < 4) stop("There are too few observed outcomes.", call. = FALSE)
+    if (length(obs) < 4) stop(xl("There are too few observed outcomes."), call. = FALSE)
     if (!is.finite(ymin)) ymin <- min(obs)
     if (!is.finite(ymax)) ymax <- max(obs)
-    if (ymin >= ymax) stop("The lowest possible outcome must be below the highest possible outcome.", call. = FALSE)
-    if (any(obs < ymin) || any(obs > ymax)) stop("Some outcomes lie outside the stated range of the outcome.", call. = FALSE)
-    if (mode == "random" && any(vapply(0:1, function(g) sum(!is.na(y[d == g])) < 2, TRUE))) stop("Each group needs at least two observed outcomes.", call. = FALSE)
+    if (ymin >= ymax) stop(xl("The lowest possible outcome must be below the highest possible outcome."), call. = FALSE)
+    if (any(obs < ymin) || any(obs > ymax)) stop(xl("Some outcomes lie outside the stated range of the outcome."), call. = FALSE)
+    if (mode == "random" && any(vapply(0:1, function(g) sum(!is.na(y[d == g])) < 2, TRUE))) stop(xl("Each group needs at least two observed outcomes."), call. = FALSE)
     est <- ex_man_point(y, d, mode, ymin, ymax)
     old <- if (exists(".Random.seed", envir = globalenv())) get(".Random.seed", envir = globalenv()) else NULL
     on.exit(if (!is.null(old)) assign(".Random.seed", old, envir = globalenv()), add = TRUE)

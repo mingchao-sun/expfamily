@@ -1,0 +1,2466 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0
+"
+"Content-Type: text/plain; charset=utf-8
+"
+"Content-Transfer-Encoding: 8bit
+"
+"POT-Creation-Date: 2026-11-23 00:00:00+0900
+"
+"Plural-Forms: nplurals=2; plural=(n!=1);
+"
+"Language: ja
+"
+
+#: package/datasets/Simulatedsmallexperiment.description
+msgid "12 units, 6 treated and 6 control: id, group, y. Small enough to enumerate all 924 randomizations. Use for Randomization Inference."
+msgstr "12個体（処置6、対照6）：id、group、y。924通りのランダム化をすべて列挙できる小さな実験です。「ランダム化推測」で使います。"
+
+#: exsub/options/adjust.title
+msgid "Adjust p-values for the number of subgroups"
+msgstr "サブグループの数に応じてp値を調整する"
+
+#: exsub/results/eff.columns.title
+#: exsub/results/inter.columns.title
+msgid "Adjusted p"
+msgstr "調整後のp値"
+
+#: exmht/results/res.title
+msgid "Adjusted p-values"
+msgstr "調整後のp値"
+
+#: package/analyses/exmht.menuSubtitle
+#: exmht/options.menuSubtitle
+msgid "Adjusted p-values for several outcomes"
+msgstr "複数の結果変数に対する調整後のp値"
+
+#: exmht/ui[1].label
+msgid "Adjustment methods"
+msgstr "調整の方法"
+
+#: package.description
+msgid "Analysis of randomized experiments: treatment effects with regression adjustment (Lin) and cluster-robust inference, randomization inference, adjusted p-values for several outcomes (Holm, Westfall-Young, Romano-Wolf), power and sample size, balance and attrition checks, and Lee bounds for the effect when outcomes are missing."
+msgstr "ランダム化実験の分析：回帰調整（Lin）とクラスター頑健な推測による処置効果、ランダム化推測、複数の結果変数に対する調整後のp値（Holm、Westfall-Young、Romano-Wolf）、検出力と標本の大きさ、バランスと脱落の確認、結果が欠測しているときの効果についてのLee境界。"
+
+#: exbounds/results/res.columns.title
+#: exbounds/results/means.columns.title
+msgid "Assumptions"
+msgstr "仮定"
+
+#: exfact/options/se/auto.title
+#: exsub/options/se/auto.title
+msgid "Automatic: HC2, or CR1 with clusters"
+msgstr "自動：HC2、クラスターがあればCR1"
+
+#: exeffect/options/se/auto.title
+msgid "Automatic: HC2, or CR2 with clusters"
+msgstr "自動：HC2、クラスターがあればCR2"
+
+#: package/analyses/exbalance.title
+#: package/analyses/exbalance.menuTitle
+#: exbalance/options.title
+#: exbalance/options.menuTitle
+#: exbalance/ui.title
+#: exbalance/results.title
+msgid "Balance and Attrition"
+msgstr "バランスと脱落"
+
+#: package/analyses/exbalance.menuSubtitle
+#: exbalance/options.menuSubtitle
+msgid "Baseline balance, joint test and attrition"
+msgstr "ベースラインのバランス、結合検定、脱落"
+
+#: exbalance/results/bal.title
+msgid "Baseline covariates by group"
+msgstr "群ごとのベースラインの共変量"
+
+#: exmht/options/bh.title
+msgid "Benjamini-Hochberg (false discovery rate)"
+msgstr "Benjamini-Hochberg（偽発見率）"
+
+#: exmht/options/by.title
+msgid "Benjamini-Yekutieli (false discovery rate)"
+msgstr "Benjamini-Yekutieli（偽発見率）"
+
+#: exbalance/options/block.title
+#: exbalance/ui[0][2].label
+#: exeffect/options/block.title
+#: exeffect/ui[0][3].label
+#: exfact/options/block.title
+#: exfact/ui[0][4].label
+#: exmht/options/block.title
+#: exmht/ui[0][3].label
+#: exri/options/block.title
+#: exri/ui[0][2].label
+#: exsub/options/block.title
+#: exsub/ui[0][4].label
+msgid "Block (randomization strata)"
+msgstr "ブロック（ランダム化の層）"
+
+#: exbounds/options/nboot.title
+#: exbounds/ui[2]/nboot.label
+#: exlee/options/nboot.title
+#: exlee/ui[1]/nboot.label
+msgid "Bootstrap samples"
+msgstr "ブートストラップの標本数"
+
+#: exmht/options/nboot.title
+#: exmht/ui[2]/nboot.label
+msgid "Bootstrap samples (Romano-Wolf)"
+msgstr "ブートストラップの標本数（Romano-Wolf）"
+
+#: exbounds/results/means.title
+msgid "Bounds on the average potential outcomes"
+msgstr "平均的な潜在的結果の境界"
+
+#: exbounds/results/res.title
+#: exbounds/results/bndPlot.title
+msgid "Bounds on the average treatment effect"
+msgstr "平均処置効果の境界"
+
+#: exbounds/options/plot.title
+msgid "Bounds plot"
+msgstr "境界のプロット"
+
+#: package/analyses/exlee.title
+#: package/analyses/exlee.menuTitle
+#: exlee/options.title
+#: exlee/options.menuTitle
+#: exlee/ui.title
+#: exlee/results.title
+msgid "Bounds under Attrition"
+msgstr "脱落のもとでの境界"
+
+#: expower/options/mode.title
+msgid "Calculate"
+msgstr "計算するもの"
+
+#: exfact/results/cells.title
+msgid "Cell means"
+msgstr "セルごとの平均"
+
+#: exbounds/results/res.columns.title
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exlee/results/res.columns.title
+#: exri/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "CI lower"
+msgstr "信頼区間の下限"
+
+#: exbounds/results/res.columns.title
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exlee/results/res.columns.title
+#: exri/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "CI upper"
+msgstr "信頼区間の上限"
+
+#: exeffect/options/se/classical.title
+#: exfact/options/se/classical.title
+#: exsub/options/se/classical.title
+msgid "Classical"
+msgstr "古典的"
+
+#: exeffect/options/cluster.title
+#: exeffect/ui[0][4].label
+#: exfact/options/cluster.title
+#: exfact/ui[0][5].label
+#: exri/options/cluster.title
+#: exri/ui[0][3].label
+#: exsub/options/cluster.title
+#: exsub/ui[0][5].label
+msgid "Cluster"
+msgstr "クラスター"
+
+#: expower/ui[0][1].label
+msgid "Cluster (for the correlation)"
+msgstr "クラスター（相関を求める用）"
+
+#: expower/options/dataCluster.title
+msgid "Cluster (to take the correlation from)"
+msgstr "クラスター（相関を取るもの）"
+
+#: exfact/options/se/cr1.title
+#: exsub/options/se/cr1.title
+msgid "Cluster CR1"
+msgstr "クラスターCR1"
+
+#: exeffect/options/se/cr1.title
+msgid "Cluster CR1 (as Stata cluster)"
+msgstr "クラスターCR1（Stataのclusterと同じ）"
+
+#: exeffect/options/se/cr2.title
+msgid "Cluster CR2 (Bell-McCaffrey)"
+msgstr "クラスターCR2（Bell-McCaffrey）"
+
+#: expower/options/design/cluster.title
+#: expower/ui[2].label
+msgid "Cluster randomization"
+msgstr "クラスターランダム化"
+
+#: expower/options/cv.title
+#: expower/ui[2]/cv.label
+msgid "Coefficient of variation of the cluster sizes"
+msgstr "クラスターの大きさの変動係数"
+
+#: exri/results/res.columns.title
+msgid "Comparison"
+msgstr "比較"
+
+#: exri/options/ci.title
+msgid "Confidence interval for a constant effect"
+msgstr "一定の効果に対する信頼区間"
+
+#: exbounds/options/level.title
+#: exbounds/ui[2]/level.label
+#: exeffect/options/level.title
+#: exeffect/ui[1]/level.label
+#: exfact/options/level.title
+#: exfact/ui[1]/level.label
+#: exlee/options/level.title
+#: exlee/ui[1]/level.label
+#: exri/options/level.title
+#: exri/ui[1]/level.label
+#: exsub/options/level.title
+#: exsub/ui[1]/level.label
+msgid "Confidence level (%)"
+msgstr "信頼水準（%）"
+
+#: exsub/results/eff.columns.title
+msgid "Control"
+msgstr "対照群"
+
+#: exbalance/ui[1]/control.label
+#: exbounds/ui[2]/control.label
+#: exeffect/ui[1]/control.label
+#: exlee/ui[1]/control.label
+#: exmht/ui[2]/control.label
+#: exri/ui[1]/control.label
+#: exsub/ui[1]/control.label
+msgid "Control group value"
+msgstr "対照群の値"
+
+#: exbalance/options/control.title
+#: exbounds/options/control.title
+#: exeffect/options/control.title
+#: exlee/options/control.title
+#: exmht/options/control.title
+#: exri/options/control.title
+#: exsub/options/control.title
+msgid "Control group value (blank = the first)"
+msgstr "対照群の値（空欄 = 最初の値）"
+
+#: exfact/ui[1]/controlA.label
+msgid "Control level of A"
+msgstr "Aの対照の水準"
+
+#: exfact/options/controlA.title
+msgid "Control level of A (blank = the first)"
+msgstr "Aの対照の水準（空欄 = 最初の値）"
+
+#: exfact/ui[1]/controlB.label
+msgid "Control level of B"
+msgstr "Bの対照の水準"
+
+#: exfact/options/controlB.title
+msgid "Control level of B (blank = the first)"
+msgstr "Bの対照の水準（空欄 = 最初の値）"
+
+#: exbalance/results/bal.columns.title
+msgid "Control mean"
+msgstr "対照群の平均"
+
+#: exbounds/results/means.columns.title
+msgid "Control: lower"
+msgstr "対照群：下限"
+
+#: exbounds/results/means.columns.title
+msgid "Control: upper"
+msgstr "対照群：上限"
+
+#: exbalance/results/bal.columns.title
+msgid "Covariate"
+msgstr "共変量"
+
+#: exbalance/options/covs.title
+#: exbalance/ui[0][1].label
+#: exeffect/options/covs.title
+#: exeffect/ui[0][2].label
+#: exfact/options/covs.title
+#: exfact/ui[0][3].label
+#: exmht/options/covs.title
+#: exmht/ui[0][2].label
+#: exsub/options/covs.title
+#: exsub/ui[0][3].label
+msgid "Covariates (baseline)"
+msgstr "共変量（ベースライン）"
+
+#: expower/ui[0][2].label
+msgid "Covariates (for R2)"
+msgstr "共変量（R2を求める用）"
+
+#: expower/options/dataCovs.title
+msgid "Covariates (to take R2 from)"
+msgstr "共変量（R2を取るもの）"
+
+#: exeffect/options/method/adjust.title
+msgid "Covariates added (regression adjustment)"
+msgstr "共変量を加える（回帰調整）"
+
+#: exsub/options/method/adjust.title
+msgid "Covariates and blocks added"
+msgstr "共変量とブロックを加える"
+
+#: exeffect/options/method/lin.title
+msgid "Covariates interacted with the arms (Lin)"
+msgstr "共変量を処置群と交互作用させる（Lin）"
+
+#: exlee/ui[0][2].label
+msgid "Covariates to tighten the bounds"
+msgstr "境界を狭めるための共変量"
+
+#: exlee/options/tight.title
+msgid "Covariates to tighten the bounds (categorical)"
+msgstr "境界を狭めるための共変量（カテゴリー）"
+
+#: exbalance/options/showGuide.title
+#: exbalance/ui[2]/showGuide.label
+#: exbalance/results/guide.title
+#: exbounds/options/showGuide.title
+#: exbounds/ui[3]/showGuide.label
+#: exbounds/results/guide.title
+#: exeffect/options/showGuide.title
+#: exeffect/ui[2]/showGuide.label
+#: exeffect/results/guide.title
+#: exfact/options/showGuide.title
+#: exfact/ui[2]/showGuide.label
+#: exfact/results/guide.title
+#: exlee/options/showGuide.title
+#: exlee/ui[2]/showGuide.label
+#: exlee/results/guide.title
+#: exmht/options/showGuide.title
+#: exmht/ui[3]/showGuide.label
+#: exmht/results/guide.title
+#: expower/options/showGuide.title
+#: expower/ui[4]/showGuide.label
+#: expower/results/guide.title
+#: exri/options/showGuide.title
+#: exri/ui[2]/showGuide.label
+#: exri/results/guide.title
+#: exsub/options/showGuide.title
+#: exsub/ui[2]/showGuide.label
+#: exsub/results/guide.title
+msgid "Data and setup guide"
+msgstr "データと設定のガイド"
+
+#: exlee/options/direction/auto.title
+msgid "Decided by the response rates"
+msgstr "回答率で決める"
+
+#: expower/options/design.title
+#: expower/ui[1].label
+msgid "Design"
+msgstr "デザイン"
+
+#: exbalance/results/bal.columns.title
+msgid "Difference"
+msgstr "差"
+
+#: exbalance/results/att.columns.title
+msgid "Difference from control"
+msgstr "対照群との差"
+
+#: exri/options/stat/rank.title
+msgid "Difference in mean ranks"
+msgstr "平均順位の差"
+
+#: exeffect/options/method/diff.title
+#: exri/options/stat/diff.title
+#: exsub/options/method/diff.title
+msgid "Difference in means"
+msgstr "平均の差"
+
+#: package/analyses/exeffect.menuSubtitle
+#: exeffect/options.menuSubtitle
+msgid "Difference in means, covariate adjustment, blocks and clusters"
+msgstr "平均の差、共変量による調整、ブロック、クラスター"
+
+#: exri/results/riPlot.title
+msgid "Distribution of the statistic under the sharp null"
+msgstr "シャープな帰無仮説のもとでの統計量の分布"
+
+#: exri/options/plot.title
+msgid "Distribution plot"
+msgstr "分布のプロット"
+
+#: exbalance/results/attj.title
+msgid "Do covariates predict response differently across groups"
+msgstr "共変量は、群によって回答の予測のされ方が違うか"
+
+#: exsub/results/inter.title
+msgid "Does the effect differ between the subgroups of a variable? (treatment x subgroup)"
+msgstr "効果は変数のサブグループ間で違うか（処置 × サブグループ）"
+
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exmht/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "Effect"
+msgstr "効果"
+
+#: exeffect/results/est.columns.title
+msgid "Effect in control SDs"
+msgstr "効果（対照群の標準偏差を単位とする）"
+
+#: exsub/results/overall.title
+msgid "Effect in the whole sample"
+msgstr "標本全体での効果"
+
+#: exfact/results/ign.title
+msgid "Effect of each factor ignoring the other"
+msgstr "もう一方を無視した各要因の効果"
+
+#: exeffect/results/est.title
+msgid "Effect of each treatment against the control"
+msgstr "各処置の対照群に対する効果"
+
+#: exlee/results/res.title
+msgid "Effect of the treatment"
+msgstr "処置の効果"
+
+#: exlee/options/direction.title
+msgid "Effect of the treatment on response"
+msgstr "処置の回答への効果"
+
+#: expower/options/effect.title
+#: expower/ui[1]/effect.label
+msgid "Effect to detect (outcome units)"
+msgstr "検出したい効果（結果変数の単位）"
+
+#: exri/options/exactMax.title
+#: exri/ui[1]/exactMax.label
+msgid "Enumerate all randomizations up to"
+msgstr "列挙するランダム化の上限"
+
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+msgid "Estimate"
+msgstr "推定値"
+
+#: exbalance/ui[1].label
+#: exbounds/ui[2].label
+#: exeffect/ui[1].label
+#: exfact/ui[1].label
+#: exlee/ui[1].label
+#: exmht/ui[2].label
+#: exri/ui[1].label
+#: exsub/ui[1].label
+msgid "Estimation"
+msgstr "推定"
+
+#: exeffect/options/method.title
+msgid "Estimator"
+msgstr "推定量"
+
+#: exsub/options/method.title
+msgid "Estimator in each subgroup"
+msgstr "各サブグループでの推定量"
+
+#: package/analyses/exri.menuSubtitle
+#: exri/options.menuSubtitle
+msgid "Exact and simulated p-values under the sharp null"
+msgstr "シャープな帰無仮説のもとでの正確なp値とシミュレーションによるp値"
+
+#: package/analyses/exeffect.menuGroup
+#: package/analyses/exri.menuGroup
+#: package/analyses/exmht.menuGroup
+#: package/analyses/expower.menuGroup
+#: package/analyses/exbalance.menuGroup
+#: package/analyses/exlee.menuGroup
+#: package/analyses/exfact.menuGroup
+#: package/analyses/exsub.menuGroup
+#: package/analyses/exbounds.menuGroup
+#: exbalance/options.menuGroup
+#: exbounds/options.menuGroup
+#: exeffect/options.menuGroup
+#: exfact/options.menuGroup
+#: exlee/options.menuGroup
+#: exmht/options.menuGroup
+#: expower/options.menuGroup
+#: exri/options.menuGroup
+#: exsub/options.menuGroup
+msgid "Experiments"
+msgstr "実験"
+
+#: package.title
+msgid "Experiments Family"
+msgstr "実験ファミリー"
+
+#: exfact/results/cells.columns.title
+msgid "Factor A"
+msgstr "要因A"
+
+#: exfact/options/factorA.title
+#: exfact/ui[0][1].label
+msgid "Factor A (treatment 1)"
+msgstr "要因A（処置1）"
+
+#: exfact/results/cells.columns.title
+msgid "Factor B"
+msgstr "要因B"
+
+#: exfact/options/factorB.title
+#: exfact/ui[0][2].label
+msgid "Factor B (treatment 2)"
+msgstr "要因B（処置2）"
+
+#: package/analyses/exfact.title
+#: package/analyses/exfact.menuTitle
+#: exfact/options.title
+#: exfact/options.menuTitle
+#: exfact/ui.title
+#: exfact/results.title
+msgid "Factorial Design"
+msgstr "要因計画"
+
+#: exbalance/options/flag.title
+#: exbalance/ui[1]/flag.label
+msgid "Flag standardised differences above"
+msgstr "標準化差がこれを超えたら印をつける"
+
+#: exsub/options/plot.title
+msgid "Forest plot"
+msgstr "フォレストプロット"
+
+#: exbalance/results/att.columns.title
+#: exeffect/results/desc.columns.title
+#: exlee/results/sel.columns.title
+msgid "Group"
+msgstr "群"
+
+#: exbounds/ui[1]/ymax.label
+msgid "Highest possible outcome"
+msgstr "結果変数の取りうる最大値"
+
+#: exbounds/options/ymax.title
+msgid "Highest possible outcome (blank = highest observed)"
+msgstr "結果変数の取りうる最大値（空欄 = 観測された最大値）"
+
+#: exri/options/tau.title
+#: exri/ui[1]/tau.label
+msgid "Hypothesised constant effect"
+msgstr "仮説とする一定の効果"
+
+#: expower/options/design/indiv.title
+msgid "Individual randomization"
+msgstr "個体のランダム化"
+
+#: expower/results/inputs.title
+msgid "Inputs used"
+msgstr "使った入力値"
+
+#: exfact/results/inter.title
+msgid "Interaction: does the effect of one factor depend on the other?"
+msgstr "交互作用：一方の要因の効果は、もう一方に依存するか"
+
+#: expower/options/rho.title
+#: expower/ui[2]/rho.label
+msgid "Intracluster correlation"
+msgstr "クラスター内相関"
+
+#: exbalance/results/joint.title
+msgid "Joint test of balance"
+msgstr "バランスの結合検定"
+
+#: package/analyses/exlee.menuSubtitle
+#: exlee/options.menuSubtitle
+msgid "Lee (2009) trimming bounds when outcomes are missing"
+msgstr "Lee (2009)のトリミング境界：結果が欠測しているとき"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Lower bound"
+msgstr "下限"
+
+#: exbounds/ui[1]/ymin.label
+msgid "Lowest possible outcome"
+msgstr "結果変数の取りうる最小値"
+
+#: exbounds/options/ymin.title
+msgid "Lowest possible outcome (blank = lowest observed)"
+msgstr "結果変数の取りうる最小値（空欄 = 観測された最小値）"
+
+#: exfact/results/main.title
+msgid "Main effects (averaged over the other factor, equal weights)"
+msgstr "主効果（もう一方の要因にわたり、等しい重みで平均）"
+
+#: package/analyses/exbounds.menuSubtitle
+#: exbounds/options.menuSubtitle
+msgid "Manski bounds on the average effect without or with weak assumptions"
+msgstr "仮定なし、または弱い仮定のもとでの平均効果のManski境界"
+
+#: exeffect/results/desc.columns.title
+#: exfact/results/cells.columns.title
+msgid "Mean"
+msgstr "平均"
+
+#: exlee/results/sel.columns.title
+msgid "Mean of the observed"
+msgstr "観測された値の平均"
+
+#: exri/results/res.columns.title
+msgid "Method"
+msgstr "手法"
+
+#: exbalance/options/showHelp.title
+#: exbalance/ui[2]/showHelp.label
+#: exbalance/results/helpText.title
+#: exbounds/options/showHelp.title
+#: exbounds/ui[3]/showHelp.label
+#: exbounds/results/helpText.title
+#: exeffect/options/showHelp.title
+#: exeffect/ui[2]/showHelp.label
+#: exeffect/results/helpText.title
+#: exfact/options/showHelp.title
+#: exfact/ui[2]/showHelp.label
+#: exfact/results/helpText.title
+#: exlee/options/showHelp.title
+#: exlee/ui[2]/showHelp.label
+#: exlee/results/helpText.title
+#: exmht/options/showHelp.title
+#: exmht/ui[3]/showHelp.label
+#: exmht/results/helpText.title
+#: expower/options/showHelp.title
+#: expower/ui[4]/showHelp.label
+#: expower/results/helpText.title
+#: exri/options/showHelp.title
+#: exri/ui[2]/showHelp.label
+#: exri/results/helpText.title
+#: exsub/options/showHelp.title
+#: exsub/ui[2]/showHelp.label
+#: exsub/results/helpText.title
+msgid "Method notes"
+msgstr "手法の注記"
+
+#: expower/options/mode/mde.title
+msgid "Minimum detectable effect"
+msgstr "最小検出可能効果"
+
+#: package/analyses/exmht.title
+#: package/analyses/exmht.menuTitle
+#: exmht/options.title
+#: exmht/options.menuTitle
+#: exmht/ui.title
+#: exmht/results.title
+msgid "Multiple Outcomes"
+msgstr "複数の結果変数"
+
+#: exsub/options/adjust/none.title
+msgid "None"
+msgstr "なし"
+
+#: exbalance/results/notes.title
+#: exbounds/results/notes.title
+#: exeffect/results/notes.title
+#: exfact/results/notes.title
+#: exlee/results/notes.title
+#: exmht/results/notes.title
+#: expower/results/notes.title
+#: exri/results/notes.title
+#: exsub/results/notes.title
+msgid "Notes"
+msgstr "注記"
+
+#: expower/options/ncov.title
+#: expower/ui[1]/ncov.label
+msgid "Number of covariates"
+msgstr "共変量の数"
+
+#: exri/options/sims.title
+#: exri/ui[1]/sims.label
+msgid "Number of simulated randomizations"
+msgstr "シミュレーションするランダム化の回数"
+
+#: expower/options/sided/one.title
+msgid "One-sided"
+msgstr "片側"
+
+#: exbounds/options/outcome.title
+#: exbounds/ui[0][0].label
+#: exeffect/options/outcome.title
+#: exeffect/ui[0][0].label
+#: exfact/options/outcome.title
+#: exfact/ui[0][0].label
+#: exmht/results/res.columns.title
+#: exri/options/outcome.title
+#: exri/ui[0][0].label
+#: exsub/options/outcome.title
+#: exsub/ui[0][0].label
+msgid "Outcome"
+msgstr "結果変数"
+
+#: exbalance/options/outcome.title
+#: exbalance/ui[0][3].label
+msgid "Outcome (for attrition)"
+msgstr "結果変数（脱落の確認用）"
+
+#: expower/ui[0][0].label
+msgid "Outcome (for the standard deviation)"
+msgstr "結果変数（標準偏差を求める用）"
+
+#: exlee/options/outcome.title
+#: exlee/ui[0][0].label
+msgid "Outcome (missing = not observed)"
+msgstr "結果変数（欠測 = 観測されなかった）"
+
+#: expower/options/dataOutcome.title
+msgid "Outcome (to take the standard deviation and correlation from)"
+msgstr "結果変数（標準偏差と相関を取るもの）"
+
+#: exeffect/results/desc.title
+msgid "Outcome by group"
+msgstr "群ごとの結果変数"
+
+#: exbalance/results/att.columns.title
+#: exlee/results/sel.columns.title
+msgid "Outcome observed"
+msgstr "結果変数が観測された"
+
+#: exmht/options/outcomes.title
+#: exmht/ui[0][0].label
+msgid "Outcomes"
+msgstr "結果変数"
+
+#: exbalance/ui[2].label
+#: exbounds/ui[3].label
+#: exeffect/ui[2].label
+#: exfact/ui[2].label
+#: exlee/ui[2].label
+#: exmht/ui[3].label
+#: expower/ui[4].label
+#: exri/ui[2].label
+#: exsub/ui[2].label
+msgid "Output"
+msgstr "出力"
+
+#: exbalance/results/joint.columns.title
+msgid "p (F test)"
+msgstr "p値（F検定）"
+
+#: exbalance/results/joint.columns.title
+msgid "p (randomization)"
+msgstr "p値（ランダム化）"
+
+#: exri/results/res.columns.title
+msgid "p (treated larger)"
+msgstr "p値（処置群のほうが大きい）"
+
+#: exri/results/res.columns.title
+msgid "p (treated smaller)"
+msgstr "p値（処置群のほうが小さい）"
+
+#: exri/results/res.columns.title
+msgid "p (two-sided)"
+msgstr "p値（両側）"
+
+#: exbalance/results/bal.columns.title
+#: exbalance/results/att.columns.title
+msgid "p (Welch t)"
+msgstr "p値（Welchのt）"
+
+#: exmht/options/nperm.title
+#: exmht/ui[2]/nperm.label
+msgid "Permutations (Westfall-Young)"
+msgstr "順列の数（Westfall-Young）"
+
+#: exbalance/options/nperm.title
+#: exbalance/ui[1]/nperm.label
+msgid "Permutations for the joint test"
+msgstr "結合検定の順列の数"
+
+#: expower/ui[3].label
+msgid "Plot and data"
+msgstr "プロットとデータ"
+
+#: expower/options/mode/power.title
+msgid "Power"
+msgstr "検出力"
+
+#: expower/results/powPlot.title
+msgid "Power against the sample size"
+msgstr "標本の大きさに対する検出力"
+
+#: package/analyses/expower.title
+#: package/analyses/expower.menuTitle
+#: expower/options.title
+#: expower/options.menuTitle
+#: expower/ui.title
+#: expower/results.title
+msgid "Power and Sample Size"
+msgstr "検出力と標本の大きさ"
+
+#: expower/options/plot.title
+msgid "Power curve"
+msgstr "検出力の曲線"
+
+#: package/analyses/expower.menuSubtitle
+#: expower/options.menuSubtitle
+msgid "Power, minimum detectable effect and sample size"
+msgstr "検出力、最小検出可能効果、標本の大きさ"
+
+#: exbalance/options/seed.title
+#: exbalance/ui[1]/seed.label
+#: exbounds/options/seed.title
+#: exbounds/ui[2]/seed.label
+#: exlee/options/seed.title
+#: exlee/ui[1]/seed.label
+#: exmht/options/seed.title
+#: exmht/ui[2]/seed.label
+#: exri/options/seed.title
+#: exri/ui[1]/seed.label
+msgid "Random seed"
+msgstr "乱数のシード"
+
+#: package/analyses/exri.title
+#: package/analyses/exri.menuTitle
+#: exri/options.title
+#: exri/options.menuTitle
+#: exri/ui.title
+#: exri/results.title
+msgid "Randomization Inference"
+msgstr "ランダム化推測"
+
+#: exri/results/res.title
+msgid "Randomization test"
+msgstr "ランダム化検定"
+
+#: exri/results/res.columns.title
+msgid "Randomizations"
+msgstr "ランダム化の回数"
+
+#: exlee/results/sel.title
+msgid "Response by group"
+msgstr "群ごとの回答"
+
+#: exbalance/results/att.title
+msgid "Response by group (outcome observed)"
+msgstr "群ごとの回答（結果変数が観測された）"
+
+#: exbalance/results/att.columns.title
+#: exlee/results/sel.columns.title
+msgid "Response rate"
+msgstr "回答率"
+
+#: expower/results/res.title
+msgid "Result"
+msgstr "結果"
+
+#: exfact/options/se/hc1.title
+#: exsub/options/se/hc1.title
+msgid "Robust HC1"
+msgstr "頑健HC1"
+
+#: exeffect/options/se/hc1.title
+msgid "Robust HC1 (as Stata robust)"
+msgstr "頑健HC1（Stataのrobustと同じ）"
+
+#: exeffect/options/se/hc2.title
+#: exfact/options/se/hc2.title
+#: exsub/options/se/hc2.title
+msgid "Robust HC2"
+msgstr "頑健HC2"
+
+#: exeffect/options/se/hc3.title
+#: exfact/options/se/hc3.title
+#: exsub/options/se/hc3.title
+msgid "Robust HC3"
+msgstr "頑健HC3"
+
+#: exmht/options/rw.title
+msgid "Romano-Wolf step-down (bootstrap)"
+msgstr "Romano-Wolfのステップダウン（ブートストラップ）"
+
+#: expower/options/mode/n.title
+msgid "Sample size"
+msgstr "標本の大きさ"
+
+#: expower/options/share.title
+#: expower/ui[1]/share.label
+msgid "Share assigned to treatment"
+msgstr "処置に割り当てる割合"
+
+#: expower/options/r2.title
+#: expower/ui[1]/r2.label
+msgid "Share of variance explained by covariates (R2)"
+msgstr "共変量で説明される分散の割合（R2）"
+
+#: expower/options/alpha.title
+#: expower/ui[1]/alpha.label
+msgid "Significance level"
+msgstr "有意水準"
+
+#: exmht/options/alpha.title
+#: exmht/ui[2]/alpha.label
+msgid "Significance level for the flags"
+msgstr "印をつけるときの有意水準"
+
+#: exfact/results/simple.title
+msgid "Simple effects (within each level of the other factor)"
+msgstr "単純効果（もう一方の要因の各水準の中で）"
+
+#: package/datasets/Simulatedselectionintoaprogramme.description
+msgid "Simulated, 1,500 people: id, program (yes or no, chosen by the people) and employed (0/1). Monotone response and monotone selection hold by construction; the true average effect is 0.233. Use for Worst-Case Bounds with the situation \\\"Treatment not random\\\"."
+msgstr "シミュレーション：1,500人。id、program（yesまたはno。本人が選ぶ）、employed（0/1）。単調な反応と単調な選択は、作り方から成り立ちます。真の平均効果は0.233です。状況を「処置がランダムでない」にして、「最悪の場合の境界」で使います。"
+
+#: package/datasets/Simulatedclusterrandomizedtrial.description
+msgid "Simulated, 40 schools of 25 students assigned to control or treated as whole schools: student, school, group, baseline, y. Intracluster correlation 0.11. Use for Treatment Effects (cluster-robust errors) and Power and Sample Size."
+msgstr "シミュレーション：25人の生徒がいる40校を、学校ごとまとめて対照または処置に割り当てています：student、school、group、baseline、y。クラスター内相関は0.11です。「処置効果」（クラスター頑健な誤差）と「検出力と標本の大きさ」で使います。"
+
+#: package/datasets/Simulatedrandomizedtrial.description
+msgid "Simulated, 600 people randomized within 6 blocks to control, T1 or T2: id, block, arm, baseline covariates age, female, baseline and income, outcomes y1 to y4 (y1 effects 0.30 and 0.50 standard deviations) and endline (y1 missing for 71% of T2, 92% of control and 86% of T1: differential attrition). Use for Treatment Effects, Randomization Inference, Multiple Outcomes, Balance and Attrition, and Bounds under Attrition."
+msgstr "シミュレーション：600人を、6つのブロックの中で、対照、T1、T2にランダム化しています：id、block、arm、ベースラインの共変量age、female、baseline、income、結果変数y1〜y4（y1の効果は標準偏差の0.30と0.50）と、エンドライン（y1の欠測は、T2で71%、対照で92%、T1で86%：脱落に差があります）。「処置効果」「ランダム化推測」「複数の結果変数」「バランスと脱落」「脱落のもとでの境界」で使います。"
+
+#: package/datasets/Simulatedsubgrouptrial.description
+msgid "Simulated, 800 people randomized to control or treated: id, arm, gender, agegroup, region, baseline and the outcome y. The effect is 0.15 for men and 0.75 for women and does not depend on age group or region. Use for Subgroup Effects (the subgroup variables are text and need no change of type)."
+msgstr "シミュレーション：800人を対照または処置にランダム化しています：id、arm、gender、agegroup、region、baseline、結果変数y。効果は男性で0.15、女性で0.75で、年齢層や地域には依存しません。「サブグループの効果」で使います（サブグループの変数はテキストで、種類の変更は要りません）。"
+
+#: package/datasets/Simulatedfactorialtrial.description
+msgid "Simulated, 900 people randomized to a message (none, info, reminder) crossed with a cash incentive (no, yes): id, message, incentive, age, baseline and the outcome savings. Effects: info 0.4, reminder 0.6, incentive 0.5, and 0.7 more for reminder with incentive. Use for Factorial Design."
+msgstr "シミュレーション：900人を、メッセージ（なし、情報、リマインダー）と現金のインセンティブ（なし、あり）を掛け合わせてランダム化しています：id、message、incentive、age、baseline、結果変数savings。効果は、情報0.4、リマインダー0.6、インセンティブ0.5で、リマインダーとインセンティブの組み合わせでさらに0.7です。「要因計画」で使います。"
+
+#: exbounds/options/mode.title
+msgid "Situation"
+msgstr "状況"
+
+#: exbounds/ui[1].label
+msgid "Situation and range of the outcome"
+msgstr "状況と結果変数の範囲"
+
+#: expower/options/sd.title
+#: expower/ui[1]/sd.label
+msgid "Standard deviation of the outcome"
+msgstr "結果変数の標準偏差"
+
+#: exeffect/options/se.title
+#: exfact/options/se.title
+#: exsub/options/se.title
+msgid "Standard errors"
+msgstr "標準誤差"
+
+#: exbalance/results/bal.columns.title
+msgid "Standardised difference"
+msgstr "標準化差"
+
+#: exri/results/res.columns.title
+msgid "Statistic"
+msgstr "統計量"
+
+#: exeffect/results/desc.columns.title
+#: exfact/results/cells.columns.title
+msgid "Std. deviation"
+msgstr "標準偏差"
+
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exmht/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "Std. error"
+msgstr "標準誤差"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Std. error (lower)"
+msgstr "標準誤差（下限）"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Std. error (upper)"
+msgstr "標準誤差（上限）"
+
+#: exri/options/stat/tstat.title
+msgid "Studentised difference (Welch t)"
+msgstr "スチューデント化した差（Welchのt）"
+
+#: exsub/results/eff.columns.title
+msgid "Subgroup"
+msgstr "サブグループ"
+
+#: package/analyses/exsub.title
+#: package/analyses/exsub.menuTitle
+#: exsub/options.title
+#: exsub/options.menuTitle
+#: exsub/ui.title
+#: exsub/results.title
+msgid "Subgroup Effects"
+msgstr "サブグループの効果"
+
+#: exsub/options/subgroups.title
+#: exsub/ui[0][2].label
+msgid "Subgroup variables (categorical)"
+msgstr "サブグループの変数（カテゴリー）"
+
+#: expower/options/useData.title
+msgid "Take standard deviation, correlation and R2 from the data"
+msgstr "標準偏差、相関、R2をデータから取る"
+
+#: expower/options/target.title
+#: expower/ui[1]/target.label
+msgid "Target power"
+msgstr "目標とする検出力"
+
+#: expower/options/sided.title
+msgid "Test"
+msgstr "検定"
+
+#: exri/options/stat.title
+msgid "Test statistic"
+msgstr "検定統計量"
+
+#: expower/options/clusters.title
+#: expower/ui[2]/clusters.label
+msgid "Total number of clusters"
+msgstr "クラスターの総数"
+
+#: expower/options/ntotal.title
+#: expower/ui[1]/ntotal.label
+msgid "Total number of units (individual design)"
+msgstr "個体の総数（個体のデザイン）"
+
+#: exsub/results/eff.columns.title
+msgid "Treated"
+msgstr "処置群"
+
+#: exbounds/results/means.columns.title
+msgid "Treated: lower"
+msgstr "処置群：下限"
+
+#: exbounds/results/means.columns.title
+msgid "Treated: upper"
+msgstr "処置群：上限"
+
+#: exbalance/results/bal.columns.title
+#: exbalance/results/joint.columns.title
+#: exeffect/results/est.columns.title
+msgid "Treatment"
+msgstr "処置"
+
+#: exbalance/options/treat.title
+#: exbalance/ui[0][0].label
+#: exbounds/options/treat.title
+#: exbounds/ui[0][1].label
+#: exeffect/options/treat.title
+#: exeffect/ui[0][1].label
+#: exlee/options/treat.title
+#: exlee/ui[0][1].label
+#: exmht/options/treat.title
+#: exmht/ui[0][1].label
+#: exri/options/treat.title
+#: exri/ui[0][1].label
+#: exsub/options/treat.title
+#: exsub/ui[0][1].label
+msgid "Treatment (arms)"
+msgstr "処置（群）"
+
+#: exbounds/options/mode/random.title
+msgid "Treatment assigned at random; some outcomes are missing"
+msgstr "処置はランダムに割り当てられた；一部の結果変数が欠測"
+
+#: exsub/results/eff.title
+#: exsub/results/subPlot.title
+msgid "Treatment effect by subgroup"
+msgstr "サブグループごとの処置効果"
+
+#: package/analyses/exeffect.title
+#: package/analyses/exeffect.menuTitle
+#: exeffect/options.title
+#: exeffect/options.menuTitle
+#: exeffect/ui.title
+#: exeffect/results.title
+msgid "Treatment Effects"
+msgstr "処置効果"
+
+#: package/analyses/exsub.menuSubtitle
+#: exsub/options.menuSubtitle
+msgid "Treatment effects by subgroup, interaction tests, adjusted p-values"
+msgstr "サブグループごとの処置効果、交互作用の検定、調整後のp値"
+
+#: exbounds/ui[2]/armTreat.label
+#: exlee/ui[1]/armTreat.label
+#: exmht/ui[2]/armTreat.label
+#: exsub/ui[1]/armTreat.label
+msgid "Treatment group value"
+msgstr "処置群の値"
+
+#: exbounds/options/armTreat.title
+#: exlee/options/armTreat.title
+#: exmht/options/armTreat.title
+#: exsub/options/armTreat.title
+msgid "Treatment group value (blank = the second)"
+msgstr "処置群の値（空欄 = 2番目の値）"
+
+#: exlee/options/direction/down.title
+msgid "Treatment lowers the response rate"
+msgstr "処置は回答率を下げる"
+
+#: exbalance/results/bal.columns.title
+msgid "Treatment mean"
+msgstr "処置群の平均"
+
+#: exbounds/options/mode/selection.title
+msgid "Treatment not random (units chose it); all outcomes observed"
+msgstr "処置はランダムでない（個体が選んだ）；すべての結果変数が観測された"
+
+#: exlee/options/direction/up.title
+msgid "Treatment raises the response rate"
+msgstr "処置は回答率を上げる"
+
+#: package/analyses/exfact.menuSubtitle
+#: exfact/options.menuSubtitle
+msgid "Two crossed treatments: main effects, simple effects, interaction"
+msgstr "交差させた2つの処置：主効果、単純効果、交互作用"
+
+#: expower/options/sided/two.title
+msgid "Two-sided"
+msgstr "両側"
+
+#: exmht/results/res.columns.title
+msgid "Unadjusted p"
+msgstr "調整前のp値"
+
+#: expower/options/msize.title
+#: expower/ui[2]/msize.label
+msgid "Units per cluster"
+msgstr "クラスターあたりの個体数"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Upper bound"
+msgstr "上限"
+
+#: exsub/results/eff.columns.title
+#: exsub/results/inter.columns.title
+msgid "Variable"
+msgstr "変数"
+
+#: exmht/results/res.columns.title
+msgid "Westfall-Young (max-t)"
+msgstr "Westfall-Young（max-t）"
+
+#: exmht/results/res.columns.title
+msgid "Westfall-Young (min-p)"
+msgstr "Westfall-Young（min-p）"
+
+#: exmht/options/wymax.title
+msgid "Westfall-Young step-down (max-t)"
+msgstr "Westfall-Youngのステップダウン（max-t）"
+
+#: exmht/options/wymin.title
+msgid "Westfall-Young step-down (min-p)"
+msgstr "Westfall-Youngのステップダウン（min-p）"
+
+#: exbounds/results/ref.title
+msgid "What the data show"
+msgstr "データが示すこと"
+
+#: exbounds/results/res.columns.title
+msgid "Width"
+msgstr "幅"
+
+#: package/analyses/exbounds.title
+#: package/analyses/exbounds.menuTitle
+#: exbounds/options.title
+#: exbounds/options.menuTitle
+#: exbounds/ui.title
+#: exbounds/results.title
+msgid "Worst-Case Bounds"
+msgstr "最悪の場合の境界"
+
+#: R code
+msgid "The treatment needs at least two groups."
+msgstr "処置には、少なくとも2つの群が必要です。"
+
+#: R code
+msgid "The treatment has more than 12 groups."
+msgstr "処置の群が12を超えています。"
+
+#: R code
+msgid "The control group value '%s' is not among the treatment values (%s)."
+msgstr "対照群の値「%s」が、処置の値（%s）の中にありません。"
+
+#: R code
+msgid "The %s must be a numeric variable (set its type to Continuous in the Data tab)."
+msgstr "%sは数値の変数でなければなりません（データタブで種類を連続に設定してください）。"
+
+#: R code
+msgid "The %s has infinite values."
+msgstr "%sに無限大の値があります。"
+
+#: R code
+msgid "Select an outcome and a treatment."
+msgstr "結果変数と処置を選んでください。"
+
+#: R code
+msgid "A variable can sit in one box only."
+msgstr "1つの変数は、1つの欄にしか入れられません。"
+
+#: R code
+msgid "Fewer than 10 complete observations."
+msgstr "欠測のない観測が10未満です。"
+
+#: R code
+msgid "The treatment needs at least two groups among the complete observations."
+msgstr "欠測のない観測の中に、処置の群が少なくとも2つ必要です。"
+
+#: R code
+msgid "Robust (HC1, as Stata)"
+msgstr "頑健（HC1、Stataのrobustと同じ）"
+
+#: R code
+msgid "Robust (HC2)"
+msgstr "頑健（HC2）"
+
+#: R code
+msgid "Robust (HC3)"
+msgstr "頑健（HC3）"
+
+#: R code
+msgid "Cluster (CR1, as Stata)"
+msgstr "クラスター（CR1、Stataのclusterと同じ）"
+
+#: R code
+msgid "Cluster (CR2, Bell-McCaffrey)"
+msgstr "クラスター（CR2、Bell-McCaffrey）"
+
+#: R code
+msgid "The treatment arms are collinear with the covariates or blocks."
+msgstr "処置群が、共変量またはブロックと共線になっています。"
+
+#: R code
+msgid "Cluster-robust standard errors need a cluster variable."
+msgstr "クラスター頑健な標準誤差には、クラスター変数が必要です。"
+
+#: R code
+msgid "Unknown standard error type."
+msgstr "未知の標準誤差の種類です。"
+
+#: R code
+msgid "A observation has leverage 1 (a group with a single observation); use HC1 or classical standard errors."
+msgstr "てこ比が1の観測があります（群の観測が1つだけ）。HC1か古典的な標準誤差を使ってください。"
+
+#: R code
+msgid "Cluster-robust standard errors need at least three clusters."
+msgstr "クラスター頑健な標準誤差には、クラスターが少なくとも3つ必要です。"
+
+#: R code
+msgid "CR2 needs the full n x n projection; with more than 5,000 rows use CR1."
+msgstr "CR2にはn × nの射影行列全体が必要です。5,000行を超えるときはCR1を使ってください。"
+
+#: R code
+msgid "A cluster has no residual degrees of freedom for CR2; use CR1."
+msgstr "あるクラスターにCR2用の残差の自由度がありません。CR1を使ってください。"
+
+#: R code
+msgid "Every group needs at least two observations."
+msgstr "どの群にも、観測が少なくとも2つ必要です。"
+
+#: R code
+msgid "Each group needs at least two units."
+msgstr "どの群にも、個体が少なくとも2つ必要です。"
+
+#: R code
+msgid "Each group needs at least two units with an observed outcome."
+msgstr "どの群にも、結果変数が観測された個体が少なくとも2つ必要です。"
+
+#: R code
+msgid "The chosen direction of selection contradicts the observed response rates: the group that is trimmed must have the higher response rate."
+msgstr "選んだ選択の向きは、観測された回答率と矛盾しています。トリミングされる群は、回答率が高いほうでなければなりません。"
+
+#: R code
+msgid "No assumptions (worst case)"
+msgstr "仮定なし（最悪の場合）"
+
+#: R code
+msgid "Monotone treatment response (effect is never negative)"
+msgstr "単調な処置反応（効果は負にならない）"
+
+#: R code
+msgid "Monotone treatment selection (the treated do better anyway)"
+msgstr "単調な処置選択（処置を受けた人は、もともと結果が良い）"
+
+#: R code
+msgid "Both assumptions"
+msgstr "両方の仮定"
+
+#: R code
+msgid "There are too few observed outcomes."
+msgstr "観測された結果変数が少なすぎます。"
+
+#: R code
+msgid "The lowest possible outcome must be below the highest possible outcome."
+msgstr "結果変数の取りうる最小値は、最大値より小さくなければなりません。"
+
+#: R code
+msgid "Some outcomes lie outside the stated range of the outcome."
+msgstr "結果変数の一部が、指定した範囲の外にあります。"
+
+#: R code
+msgid "Each group needs at least two observed outcomes."
+msgstr "どの群にも、観測された結果変数が少なくとも2つ必要です。"
+
+#: R code
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+#: R code
+msgid "Sidak"
+msgstr "Sidak"
+
+#: R code
+msgid "Holm"
+msgstr "Holm"
+
+#: R code
+msgid "Hochberg"
+msgstr "Hochberg"
+
+#: R code
+msgid "Benjamini-Hochberg (FDR)"
+msgstr "Benjamini-Hochberg（偽発見率）"
+
+#: R code
+msgid "Benjamini-Yekutieli (FDR)"
+msgstr "Benjamini-Yekutieli（偽発見率）"
+
+#: R code
+msgid "Select at least two outcomes."
+msgstr "結果変数を2つ以上選んでください。"
+
+#: R code
+msgid "The treatment must be 0/1."
+msgstr "処置は0/1でなければなりません。"
+
+#: R code
+msgid "Each group needs at least three observations."
+msgstr "どの群にも、観測が少なくとも3つ必要です。"
+
+#: R code
+msgid "The treatment varies within a cluster; with clusters it must be assigned to whole clusters."
+msgstr "処置がクラスターの中で変動しています。クラスターがあるときは、クラスター全体に割り当てなければなりません。"
+
+#: R code
+msgid "The block varies within a cluster."
+msgstr "ブロックがクラスターの中で変動しています。"
+
+#: R code
+msgid "Each group needs at least two clusters."
+msgstr "どの群にも、クラスターが少なくとも2つ必要です。"
+
+#: R code
+msgid "Subgroup effects compare two groups; select the treatment and the control."
+msgstr "サブグループの効果は2つの群を比べます。処置と対照群を選んでください。"
+
+#: R code
+msgid "The subgroup variable '%s' has a single value."
+msgstr "サブグループの変数「%s」の値が1つだけです。"
+
+#: R code
+msgid "The subgroup variable '%s' has more than 12 values."
+msgstr "サブグループの変数「%s」の値が12を超えています。"
+
+#: R code
+msgid "Each factor needs at least two levels."
+msgstr "どの要因にも、水準が少なくとも2つ必要です。"
+
+#: R code
+msgid "A factor has more than 6 levels."
+msgstr "水準が6を超える要因があります。"
+
+#: R code
+msgid "Every cell needs at least two observations; empty or tiny cells: %s."
+msgstr "どのセルにも、観測が少なくとも2つ必要です。空または小さすぎるセル：%s。"
+
+#: R code
+msgid "%s vs %s, when B = %s"
+msgstr "%s と %s、B = %s のとき"
+
+#: R code
+msgid "%s vs %s, when A = %s"
+msgstr "%s と %s、A = %s のとき"
+
+#: R code
+msgid "A: %s vs %s, averaged over B"
+msgstr "A：%s と %s、Bにわたる平均"
+
+#: R code
+msgid "B: %s vs %s, averaged over A"
+msgstr "B：%s と %s、Aにわたる平均"
+
+#: R code
+msgid "%s: %s vs %s, ignoring the other factor"
+msgstr "%s：%s と %s、もう一方の要因を無視"
+
+#: R code
+msgid "<p>Select the treatment variable and at least one baseline covariate to begin. Add the outcome to check attrition.</p>"
+msgstr "<p>処置の変数と、ベースラインの共変量を1つ以上選ぶと始まります。結果変数を加えると、脱落を確認できます。</p>"
+
+#: R code
+msgid "Standardised difference: difference in means over the pooled standard deviation. %d of %d comparisons exceed %s in absolute value; with random assignment about 5%% of the p-values fall below .05 by chance."
+msgstr "標準化差：平均の差を、プールした標準偏差で割った値です。%2$d個の比較のうち%1$d個で、絶対値が%3$sを超えています。ランダムな割り当てでは、偶然によって約5%%のp値が.05を下回ります。"
+
+#: R code
+msgid "F test that the covariates jointly predict assignment to the group (against the control); the randomization p-value permutes the assignment%s (%s permutations)."
+msgstr "共変量が、群（対照群との比較）への割り当てを合わせて予測するかを調べるF検定です。ランダム化のp値は、割り当てを%s並べ替えて求めます（順列%s回）。"
+
+#: R code
+msgid " within blocks"
+msgstr "ブロックの中で"
+
+#: R code
+msgid "%d observation(s) without a treatment value were dropped."
+msgstr "処置の値がない%d個の観測を除きました。"
+
+#: R code
+msgid "Covariates with missing values: each comparison uses the available values; the joint test uses complete cases."
+msgstr "欠測のある共変量：各比較では使える値を使い、結合検定では欠測のないケースを使います。"
+
+#: R code
+msgid "Response rate: share of units with an observed outcome. Differential attrition (different rates by group) can bias the effect estimates even when assignment was random."
+msgstr "回答率：結果変数が観測された個体の割合です。群ごとに回答率が違う脱落（差のある脱落）があると、割り当てがランダムでも、効果の推定値に偏りが生じることがあります。"
+
+#: R code
+msgid "<p>Select the outcome and the treatment variable (two groups) to begin.</p>"
+msgstr "<p>結果変数と、処置の変数（2つの群）を選ぶと始まります。</p>"
+
+#: R code
+msgid "The treatment group value must be one of the non-control values (%s)."
+msgstr "処置群の値は、対照群以外の値（%s）のどれかでなければなりません。"
+
+#: R code
+msgid "%s must be a number."
+msgstr "%sは数でなければなりません。"
+
+#: R code
+msgid "The lowest possible outcome"
+msgstr "結果変数の取りうる最小値"
+
+#: R code
+msgid "The highest possible outcome"
+msgstr "結果変数の取りうる最大値"
+
+#: R code
+msgid "Difference in mean outcomes, %s minus %s (observed units)"
+msgstr "結果変数の平均の差、%s − %s（観測された個体）"
+
+#: R code
+msgid "Std. error of that difference"
+msgstr "その差の標準誤差"
+
+#: R code
+msgid "Range of the outcome used: lowest"
+msgstr "使った結果変数の範囲：最小値"
+
+#: R code
+msgid "Range of the outcome used: highest"
+msgstr "使った結果変数の範囲：最大値"
+
+#: R code
+msgid "Share of outcomes missing, %s"
+msgstr "結果変数が欠測している割合、%s"
+
+#: R code
+msgid "Share of units that received the treatment"
+msgstr "処置を受けた個体の割合"
+
+#: R code
+msgid "Random assignment only; missing outcomes anywhere in the range"
+msgstr "ランダムな割り当てのみ；欠測した結果変数は範囲のどこにあってもよい"
+
+#: R code
+msgid "Bounds from the extreme values of the unobserved outcomes; the interval is the Imbens-Manski %s%% interval for the effect (bootstrap standard errors of the bounds, %s samples)."
+msgstr "観測されなかった結果変数の極端な値による境界です。区間は、効果についてのImbens-Manskiの%s%%区間です（境界の標準誤差はブートストラップ、標本%s個）。"
+
+#: R code
+msgid "Treatment is assumed to have been assigned at random, so each arm's observed units describe the arm up to the missing outcomes; those are allowed to be anywhere between %s and %s. For tighter bounds under a monotone effect on response use the analysis Bounds under Attrition (Lee)."
+msgstr "処置はランダムに割り当てられたと仮定するので、各群の観測された個体は、結果変数の欠測を除いて、その群を表します。欠測した結果変数は、%sから%sの間のどこにあってもよいとします。回答への効果が単調だと仮定して、より狭い境界を得るには、分析「脱落のもとでの境界（Lee）」を使ってください。"
+
+#: R code
+msgid "Treatment is not assumed random: the outcome that a unit would have had under the other treatment is anywhere in the range unless an assumption restricts it. Monotone treatment response: the treatment never lowers a unit's outcome. Monotone treatment selection: the units that took the treatment would have done at least as well, on average, under either treatment."
+msgstr "処置はランダムだとは仮定しません。個体が別の処置を受けていたときの結果変数は、仮定で制限しないかぎり、範囲のどこにあってもよいとします。単調な処置反応：処置が個体の結果変数を下げることはない。単調な処置選択：処置を受けた個体は、どちらの処置のもとでも、平均して少なくとも同程度に良い結果を得ていたはずである。"
+
+#: R code
+msgid "At least one set of assumptions is contradicted by the data (it gives a lower bound above the upper bound, for example because the treated do worse than the controls although selection is assumed to favour them); its row is left empty."
+msgstr "少なくとも1つの仮定の組が、データと矛盾しています（たとえば、選択が処置群に有利だと仮定しているのに、処置群のほうが対照群より結果が悪いと、下限が上限を上回ります）。その行は空欄にしてあります。"
+
+#: R code
+msgid "The range of the outcome is the observed range, which is a property of the sample: state the possible range (for example 0 and 1 for a yes or no outcome) when it is known, since the width of the bounds is proportional to it."
+msgstr "結果変数の範囲には、標本の性質である観測された範囲を使っています。取りうる範囲（たとえば、はい・いいえの結果変数なら0と1）が分かっているときは、それを指定してください。境界の幅はそれに比例するからです。"
+
+#: R code
+msgid "%d unit(s) with a missing outcome were dropped."
+msgstr "結果変数が欠測している%d個の個体を除きました。"
+
+#: R code
+msgid "Average treatment effect"
+msgstr "平均処置効果"
+
+#: R code
+msgid "Blue: bounds; grey: Imbens-Manski interval; orange: difference in observed means; dashed: no effect"
+msgstr "青：境界；灰：Imbens-Manski区間；橙：観測された平均の差；破線：効果なし"
+
+#: R code
+msgid "<p>Select an outcome and the treatment variable (the arms) to begin.</p>"
+msgstr "<p>結果変数と、処置の変数（群）を選ぶと始まります。</p>"
+
+#: R code
+msgid "A cluster variable is given but the chosen standard errors do not use it; choose CR1 or CR2 (or Automatic) for cluster randomization."
+msgstr "クラスター変数が指定されていますが、選んだ標準誤差はそれを使いません。クラスターランダム化では、CR1かCR2（または自動）を選んでください。"
+
+#: R code
+msgid "Covariates are selected but the estimator is the difference in means; choose regression adjustment or Lin to use them."
+msgstr "共変量が選ばれていますが、推定量が平均の差になっています。共変量を使うには、回帰調整かLinを選んでください。"
+
+#: R code
+msgid "No covariates are selected, so the estimate is the difference in means."
+msgstr "共変量が選ばれていないので、推定値は平均の差です。"
+
+#: R code
+msgid "%s. Confidence intervals and p-values use the t distribution %s. "
+msgstr "%s。信頼区間とp値には、%st分布を使っています。"
+
+#: R code
+msgid "with Satterthwaite degrees of freedom"
+msgstr "Satterthwaiteの自由度の"
+
+#: R code
+msgid "with the number of clusters minus one"
+msgstr "クラスターの数から1を引いた自由度の"
+
+#: R code
+msgid "with the residual degrees of freedom"
+msgstr "残差の自由度の"
+
+#: R code
+msgid "Block fixed effects are included. "
+msgstr "ブロックの固定効果を含めています。"
+
+#: R code
+msgid "The last column divides the effect by the standard deviation of the control group."
+msgstr "最後の列は、効果を対照群の標準偏差で割った値です。"
+
+#: R code
+msgid "%d observation(s) with missing values were dropped."
+msgstr "欠測のある%d個の観測を除きました。"
+
+#: R code
+msgid "%d clusters."
+msgstr "クラスター%d個。"
+
+#: R code
+msgid "<p>Select the outcome and the two treatment factors to begin. Every combination of the levels of the two factors needs units.</p>"
+msgstr "<p>結果変数と、処置の2つの要因を選ぶと始まります。2つの要因の水準のすべての組み合わせに、個体が必要です。</p>"
+
+#: R code
+msgid "The effect of each level of one factor against its control level, averaged over the levels of the other factor with equal weights. Control levels: A = %s, B = %s."
+msgstr "一方の要因の各水準の、その対照の水準に対する効果を、もう一方の要因の水準にわたり、等しい重みで平均したものです。対照の水準：A = %s、B = %s。"
+
+#: R code
+msgid "The effect of one factor inside each level of the other factor, from the cell means."
+msgstr "一方の要因の効果を、もう一方の要因の各水準の中で、セルごとの平均から求めたものです。"
+
+#: R code
+msgid "The difference between the simple effects of a factor at two levels of the other. Joint test that all interactions are zero: F(%d, %s) = %s, p %s."
+msgstr "ある要因の単純効果を、もう一方の要因の2つの水準で比べた差です。すべての交互作用が0であるという結合検定：F(%d, %s) = %s、p %s。"
+
+#: R code
+msgid "The comparison of all units at the control level of a factor with all units at another level, whatever the other factor: it is the plain difference in means (with the covariates and blocks if given) and equals the average of the simple effects weighted by the shares of the other factor's levels. It is valid in a design where both factors were randomized independently."
+msgstr "ある要因の対照の水準にいるすべての個体を、もう一方の要因が何であれ、別の水準にいるすべての個体と比べたものです。単純な平均の差（共変量やブロックがあれば含める）で、もう一方の要因の水準の割合で重みをつけた単純効果の平均に等しくなります。2つの要因が独立にランダム化されたデザインで有効です。"
+
+#: R code
+msgid "%d units in %d cells. Standard errors: %s; interval and tests with n minus the number of parameters degrees of freedom (clusters minus one with clustering)."
+msgstr "%d個の個体、%d個のセル。標準誤差：%s；区間と検定には、nからパラメータの数を引いた自由度を使っています（クラスターがあるときはクラスターの数から1を引いた自由度）。"
+
+#: R code
+msgid "The interaction is significant: the effect of one factor depends on the other, so look at the simple effects rather than the main effects."
+msgstr "交互作用は有意です。一方の要因の効果はもう一方に依存するので、主効果ではなく単純効果を見てください。"
+
+#: R code
+msgid "<p>Select the outcome (with missing values for units that were not followed up) and the treatment variable to begin.</p>"
+msgstr "<p>結果変数（追跡できなかった個体は欠測）と、処置の変数を選ぶと始まります。</p>"
+
+#: R code
+msgid "Observed outcomes only (no correction)"
+msgstr "観測された結果変数のみ（補正なし）"
+
+#: R code
+msgid "Lee bounds%s"
+msgstr "Lee境界%s"
+
+#: R code
+msgid "Bounds on the effect of %s compared with %s for the units whose outcome is observed under either assignment. The interval is the Imbens-Manski %s%% confidence interval for the effect (critical value %s); standard errors are bootstrap standard errors of the bounds (%s samples within groups)."
+msgstr "どちらの割り当てのもとでも結果変数が観測される個体について、%sの%sに対する効果の境界です。区間は、効果についてのImbens-Manskiの%s%%信頼区間です（臨界値%s）。標準誤差は、境界のブートストラップ標準誤差です（群の中での標本%s個）。"
+
+#: R code
+msgid "Response rates are %s%% in %s and %s%% in %s, so the share %s of the observed outcomes of %s is trimmed from the top (lower bound) or the bottom (upper bound) of their distribution."
+msgstr "回答率は、%2$sで%1$s%%、%4$sで%3$s%%です。そのため、%6$sの観測された結果変数の分布から、割合%5$sを上側（下限）または下側（上限）から切り取ります。"
+
+#: R code
+msgid "The response rates are equal, so no trimming is needed: both bounds equal the difference in means of the observed outcomes."
+msgstr "回答率が等しいので、トリミングは要りません。2つの境界は、観測された結果変数の平均の差に等しくなります。"
+
+#: R code
+msgid "The direction of the effect on response (%s) was taken from the observed response rates."
+msgstr "回答への効果の向き（%s）は、観測された回答率から決めました。"
+
+#: R code
+msgid "treatment raises response"
+msgstr "処置は回答率を上げる"
+
+#: R code
+msgid "treatment lowers response"
+msgstr "処置は回答率を下げる"
+
+#: R code
+msgid "Tightened with %d cell(s) of %s; the cell bounds are averaged with the shares of the units observed in %s.%s"
+msgstr "%2$sの%1$d個のセルで狭めました。セルごとの境界は、%3$sで観測された個体の割合で平均しています。%4$s"
+
+#: R code
+msgid " by "
+msgstr "×"
+
+#: R code
+msgid " %d cell(s) without units in both groups were left out."
+msgstr " 両方の群に個体がない%d個のセルは除きました。"
+
+#: R code
+msgid "%d unit(s) with a missing tightening covariate were dropped."
+msgstr "境界を狭めるための共変量が欠測している%d個の個体を除きました。"
+
+#: R code
+msgid "The bounds are wide relative to their sampling error: attrition, not sampling variation, limits what can be learned about the effect."
+msgstr "境界は、標本誤差に比べて広くなっています。効果について分かることを限っているのは、標本変動ではなく、脱落です。"
+
+#: R code
+msgid "<p>Select at least two outcomes and the treatment variable to begin.</p>"
+msgstr "<p>結果変数を2つ以上と、処置の変数を選ぶと始まります。</p>"
+
+#: R code
+msgid "Select at least one adjustment method."
+msgstr "調整の方法を1つ以上選んでください。"
+
+#: R code
+msgid "Effect of %s compared with %s (%d and %d units), with a classical t test per outcome%s. Adjusted p-values control the family-wise error rate (Bonferroni, Sidak, Holm, Hochberg, Westfall-Young, Romano-Wolf) or the false discovery rate (Benjamini-Hochberg and Yekutieli). Outcomes with p below %s: %s."
+msgstr "%sの%sに対する効果（%d個と%d個の個体）。結果変数ごとに古典的なt検定を行います%s。調整後のp値は、ファミリーワイズ誤り率（Bonferroni、Sidak、Holm、Hochberg、Westfall-Young、Romano-Wolf）か、偽発見率（Benjamini-HochbergとYekutieli）を制御します。pが%sを下回る結果変数：%s。"
+
+#: R code
+msgid " adjusted for the covariates"
+msgstr "（共変量で調整）"
+
+#: R code
+msgid "unadjusted"
+msgstr "調整前"
+
+#: R code
+msgid "Westfall-Young: %s permutations of the treatment%s."
+msgstr "Westfall-Young：処置の%2$s並べ替え%1$s回。"
+
+#: R code
+msgid "Romano-Wolf: %s bootstrap samples."
+msgstr "Romano-Wolf：ブートストラップの標本%s個。"
+
+#: R code
+msgid "Romano-Wolf"
+msgstr "Romano-Wolf"
+
+#: R code
+msgid "Select an outcome to take the standard deviation from the data, or untick the option."
+msgstr "標準偏差をデータから取るには結果変数を選んでください。または、そのオプションのチェックを外してください。"
+
+#: R code
+msgid "The intracluster correlation is the ANOVA estimate of the outcome in the data."
+msgstr "クラスター内相関は、データにある結果変数の分散分析による推定値です。"
+
+#: R code
+msgid "The standard deviation must be positive."
+msgstr "標準偏差は正でなければなりません。"
+
+#: R code
+msgid "Share of variance explained by covariates"
+msgstr "共変量で説明される分散の割合"
+
+#: R code
+msgid "Coefficient of variation of cluster sizes"
+msgstr "クラスターの大きさの変動係数"
+
+#: R code
+msgid "Power to detect %s with %d %s (%d treated, %d control)"
+msgstr "%sを検出する検出力（%d %s、処置群%d、対照群%d）"
+
+#: R code
+msgid "Effect in standard deviations"
+msgstr "効果（標準偏差を単位とする）"
+
+#: R code
+msgid "No effect within ten standard deviations reaches the target power with this sample."
+msgstr "この標本では、標準偏差の10倍以内のどの効果も、目標の検出力に達しません。"
+
+#: R code
+msgid "Smallest effect detected with power %s with %d %s"
+msgstr "検出力%sで検出できる最小の効果（%d %s）"
+
+#: R code
+msgid "In standard deviations"
+msgstr "標準偏差を単位とする"
+
+#: R code
+msgid "The target power cannot be reached with a feasible sample."
+msgstr "実現可能な標本の大きさでは、目標の検出力に達しません。"
+
+#: R code
+msgid "%s needed (power %s for an effect of %s)"
+msgstr "必要な%1$s（効果%3$sに対して検出力%2$s）"
+
+#: R code
+msgid "Clusters"
+msgstr "クラスター"
+
+#: R code
+msgid "Units"
+msgstr "個体"
+
+#: R code
+msgid "Units in total"
+msgstr "個体の合計"
+
+#: R code
+msgid "Design effect (inflation of the variance)"
+msgstr "デザイン効果（分散の膨らみ）"
+
+#: R code
+msgid "Cluster randomization: the standard error uses the design effect 1 + ((CV^2 + 1) m - 1) rho (Eldridge et al., 2006) and the t distribution with the number of clusters minus two degrees of freedom."
+msgstr "クラスターランダム化：標準誤差には、デザイン効果 1 + ((CV^2 + 1) m − 1) rho（Eldridge et al., 2006）と、自由度がクラスターの数から2を引いた値のt分布を使っています。"
+
+#: R code
+msgid "Covariates: the residual standard deviation is reduced by the factor %s and %d degrees of freedom are used."
+msgstr "共変量：残差の標準偏差を係数%sだけ小さくし、自由度は%dを使っています。"
+
+#: R code
+msgid "Total number of %s"
+msgstr "%sの総数"
+
+#: R code
+msgid "clusters"
+msgstr "クラスター"
+
+#: R code
+msgid "units"
+msgstr "個体"
+
+#: R code
+msgid "Effect %s; orange line: the sample of the calculation"
+msgstr "効果%s；橙の線：計算に使った標本"
+
+#: R code
+msgid "<p>Select an outcome and the treatment variable to begin.</p>"
+msgstr "<p>結果変数と、処置の変数を選ぶと始まります。</p>"
+
+#: R code
+msgid "Exact (all randomizations)"
+msgstr "正確（すべてのランダム化）"
+
+#: R code
+msgid "Simulated (MC s.e. %s)"
+msgstr "シミュレーション（モンテカルロ標準誤差%s）"
+
+#: R code
+msgid "Statistic: %s%s. "
+msgstr "統計量：%s%s。"
+
+#: R code
+msgid ", after subtracting the hypothesised effect %s from the treated units"
+msgstr "（処置群から、仮説とする効果%sを引いたあと）"
+
+#: R code
+msgid "p-values are the share of randomizations with a statistic at least as extreme as the observed one (two-sided: in absolute value). "
+msgstr "p値は、統計量が観測された値と少なくとも同じ程度に極端になるランダム化の割合です（両側：絶対値で）。"
+
+#: R code
+msgid "Whole clusters are assigned; statistics are computed on the units. "
+msgstr "クラスター全体を割り当てます。統計量は個体で計算します。"
+
+#: R code
+msgid "Randomizations permute treatment within blocks. "
+msgstr "ランダム化は、ブロックの中で処置を並べ替えます。"
+
+#: R code
+msgid "The confidence interval is the set of constant effects not rejected at the %s%% level (test inversion); it assumes the same effect for every unit."
+msgstr "信頼区間は、%s%%水準で棄却されない一定の効果の集合です（検定の反転）。どの個体にも同じ効果があると仮定しています。"
+
+#: R code
+msgid "The confidence interval is available for the difference in means only."
+msgstr "信頼区間は、平均の差についてのみ得られます。"
+
+#: R code
+msgid "Statistic under the sharp null (orange line: observed)"
+msgstr "シャープな帰無仮説のもとでの統計量（橙の線：観測値）"
+
+#: R code
+msgid "<p>Select the outcome, the treatment variable (two groups) and at least one subgroup variable to begin.</p>"
+msgstr "<p>結果変数、処置の変数（2つの群）、サブグループの変数を1つ以上選ぶと始まります。</p>"
+
+#: R code
+msgid "%s compared with %s"
+msgstr "%sの%sに対する比較"
+
+#: R code
+msgid "Benjamini-Hochberg"
+msgstr "Benjamini-Hochberg"
+
+#: R code
+msgid "Adjusted p: %s adjustment over the %d subgroup effects. Subgroups with too few treated or control units are left empty."
+msgstr "調整後のp値：%2$d個のサブグループの効果にわたる%1$sの調整です。処置群または対照群の個体が少なすぎるサブグループは、空欄にしてあります。"
+
+#: R code
+msgid "Wald F test, in one regression of the outcome on the treatment, the subgroup variable and their interaction%s; it asks whether the effect differs between the subgroups, which is not the same as one subgroup effect being significant and another not."
+msgstr "結果変数を、処置、サブグループの変数、およびその交互作用に回帰した1つの回帰%sにおける、WaldのF検定です。効果がサブグループ間で違うかを調べるもので、あるサブグループの効果が有意で別のサブグループの効果が有意でない、ということとは違います。"
+
+#: R code
+msgid " (with the covariates and block effects)"
+msgstr "（共変量とブロックの効果を含む）"
+
+#: R code
+msgid "%d units: %d treated with '%s' and %d control with '%s'. Standard errors: %s. Subgroup effects are exploratory unless the subgroups were specified in advance; the more subgroups, the more chance findings."
+msgstr "個体%1$d個：「%3$s」の処置群%2$d個と、「%5$s」の対照群%4$d個。標準誤差：%6$s。サブグループの効果は、あらかじめ指定したサブグループでないかぎり探索的なものです。サブグループが多いほど、偶然の発見が増えます。"
+
+#: R code
+msgid "Treatment effect"
+msgstr "処置効果"
+
+#: R code
+msgid "Orange: effect in the whole sample with its interval; dashed: no effect"
+msgstr "橙：標本全体での効果とその区間；破線：効果なし"
+
+#: R code
+msgid "(control)"
+msgstr "（対照群）"
+
+#: R code
+msgid " (tightened)"
+msgstr "（狭めた）"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit (a person, a school, a firm). The treatment variable holds the group of each unit: text such as <i>control</i>, <i>T1</i>, <i>T2</i>, or numbers such as 0, 1, 2. The control group is the first value in alphabetical or numerical order unless you type its value in <i>Control group value</i>. A block variable names the strata within which assignment was randomized; a cluster variable names the groups (schools, villages) that were assigned as a whole. Rows with missing values in the variables used are dropped and counted.</p>"
+msgstr "<h4>データの形</h4><p>個体（人、学校、企業など）ごとに1行です。処置の変数には、各個体の群を入れます。<i>control</i>、<i>T1</i>、<i>T2</i>のような文字列でも、0、1、2のような数でも構いません。対照群は、<i>対照群の値</i>に値を入力しないかぎり、アルファベット順または数値順で最初の値です。ブロックの変数は、割り当てをランダム化した層を示し、クラスターの変数は、全体として割り当てられた群（学校、村など）を示します。使う変数に欠測のある行は除かれ、その数が示されます。</p>"
+
+#: guide
+msgid "<h3>Treatment Effects: data and setup</h3>"
+msgstr "<h3>処置効果：データと設定</h3>"
+
+#: guide
+msgid "<p>Estimates the effect of each treatment arm against the control in a randomized experiment, with standard errors that are valid for randomized designs, optional baseline covariates and blocks, and cluster randomization.</p>"
+msgstr "<p>ランダム化実験で、各処置群の対照群に対する効果を推定します。標準誤差はランダム化されたデザインで有効なものを使い、ベースラインの共変量とブロック、クラスターランダム化にも対応します。</p>"
+
+#: guide
+msgid "<h4>Sample data 1: an individually randomized trial</h4>"
+msgstr "<h4>サンプルデータ1：個体をランダム化した試験</h4>"
+
+#: guide
+msgid "<b>Simulated randomized trial</b>"
+msgstr "<b>Simulated randomized trial</b>"
+
+#: guide
+msgid "arm (control group value: leave blank, <i>control</i> comes first)"
+msgstr "arm（対照群の値：空欄のまま。<i>control</i>が最初に来ます）"
+
+#: guide
+msgid "Automatic (HC2)"
+msgstr "自動（HC2）"
+
+#: guide
+msgid "<p>600 people in 3 arms (control, T1, T2) randomized within 6 blocks. Expected: T1 0.275 (s.e. 0.109, p 0.012, 95% CI 0.060 to 0.490; 0.256 control standard deviations), T2 0.368 (0.110, p 0.0008, CI 0.153 to 0.584). With Estimator <i>Covariates interacted with the arms (Lin)</i>, covariates <i>baseline</i>, <i>age</i>, <i>female</i> and block <i>block</i> the estimates are 0.254 (s.e. 0.097) and 0.423 (0.097): the covariates make the estimates more precise.</p>"
+msgstr "<p>600人を3つの群（対照、T1、T2）に、6つのブロックの中でランダム化。期待される結果：T1は0.275（標準誤差0.109、p 0.012、95%信頼区間0.060〜0.490；対照群の標準偏差の0.256倍）、T2は0.368（0.110、p 0.0008、信頼区間0.153〜0.584）。推定量を<i>共変量を処置群と交互作用させる（Lin）</i>、共変量を<i>baseline</i>、<i>age</i>、<i>female</i>、ブロックを<i>block</i>にすると、推定値は0.254（標準誤差0.097）と0.423（0.097）になります。共変量によって、推定の精度が上がります。</p>"
+
+#: guide
+msgid "<h4>Sample data 2: a cluster randomized trial</h4>"
+msgstr "<h4>サンプルデータ2：クラスターランダム化試験</h4>"
+
+#: guide
+msgid "<b>Simulated cluster randomized trial</b>"
+msgstr "<b>Simulated cluster randomized trial</b>"
+
+#: guide
+msgid "group"
+msgstr "group"
+
+#: guide
+msgid "school"
+msgstr "school"
+
+#: guide
+msgid "Automatic (CR2)"
+msgstr "自動（CR2）"
+
+#: guide
+msgid "<p>40 schools of 25 students, assigned to treatment as whole schools. Expected: effect 0.174, CR2 standard error 0.147 with 38 degrees of freedom (p 0.24). Choosing <i>Robust HC2</i> (ignoring the clusters) gives 0.077 and p 0.024: it wrongly looks significant because students of the same school are not independent.</p>"
+msgstr "<p>25人の生徒がいる40校を、学校ごとまとめて処置に割り当てています。期待される結果：効果0.174、CR2の標準誤差0.147、自由度38（p 0.24）。<i>頑健HC2</i>（クラスターを無視）を選ぶと0.077、p 0.024になります。同じ学校の生徒は独立でないので、誤って有意に見えます。</p>"
+
+#: guide
+msgid "<h3>Randomization Inference: data and setup</h3>"
+msgstr "<h3>ランダム化推測：データと設定</h3>"
+
+#: guide
+msgid "<p>Tests the sharp null hypothesis that the treatment had no effect on any unit by re-randomizing the assignment, with no assumption about the distribution of the outcome. Works with small samples, blocks and clusters.</p>"
+msgstr "<p>割り当てをランダム化し直すことで、処置がどの個体にも効果を持たないというシャープな帰無仮説を検定します。結果変数の分布には何も仮定しません。小さな標本、ブロック、クラスターでも使えます。</p>"
+
+#: guide
+msgid "<h4>Sample data 1: a small experiment</h4>"
+msgstr "<h4>サンプルデータ1：小さな実験</h4>"
+
+#: guide
+msgid "<b>Simulated small experiment</b>"
+msgstr "<b>Simulated small experiment</b>"
+
+#: guide
+msgid "group (control group value: <i>control</i>)"
+msgstr "group（対照群の値：<i>control</i>）"
+
+#: guide
+msgid "<p>12 units, 6 treated. All 924 possible randomizations are enumerated. Expected: observed difference 1.433, two-sided p 0.130, p for a larger treated mean 0.065; the 95% interval for a constant effect is -0.500 to 3.350. With the rank statistic the observed value is 3.000 and p 0.180.</p>"
+msgstr "<p>12個体、処置6。可能な924通りのランダム化をすべて列挙します。期待される結果：観測された差1.433、両側p 0.130、処置群の平均のほうが大きいというp 0.065；一定の効果に対する95%区間は-0.500〜3.350。順位の統計量では、観測値は3.000、p 0.180です。</p>"
+
+#: guide
+msgid "<h4>Sample data 2: a larger trial</h4>"
+msgstr "<h4>サンプルデータ2：より大きな試験</h4>"
+
+#: guide
+msgid "arm"
+msgstr "arm"
+
+#: guide
+msgid "block"
+msgstr "block"
+
+#: guide
+msgid "<p>Two comparisons (T1 and T2 against the control), permuting within the 6 blocks. When there are more randomizations than the enumeration limit (default 20,000), the p-values are simulated from the chosen number of randomizations and the table reports the Monte Carlo standard error.</p>"
+msgstr "<p>2つの比較（T1とT2を、それぞれ対照群と比べます）で、6つのブロックの中で並べ替えます。ランダム化の数が列挙の上限（既定は20,000）を超えるときは、指定した回数のランダム化からp値をシミュレーションし、表にモンテカルロ標準誤差を示します。</p>"
+
+#: guide
+msgid "<h3>Multiple Outcomes: data and setup</h3>"
+msgstr "<h3>複数の結果変数：データと設定</h3>"
+
+#: guide
+msgid "<p>When an experiment measures several outcomes, some will look significant by chance. This analysis adjusts the p-values of the treatment effects for the number of outcomes.</p>"
+msgstr "<p>実験で複数の結果変数を測るときは、偶然によって有意に見えるものが出てきます。この分析は、処置効果のp値を、結果変数の数に応じて調整します。</p>"
+
+#: guide
+msgid "<h4>Sample data</h4>"
+msgstr "<h4>サンプルデータ</h4>"
+
+#: guide
+msgid "baseline"
+msgstr "baseline"
+
+#: guide
+msgid "Bonferroni, Holm, Benjamini-Hochberg, Westfall-Young min-p, Romano-Wolf (defaults)"
+msgstr "Bonferroni、Holm、Benjamini-Hochberg、Westfall-Young min-p、Romano-Wolf（既定値）"
+
+#: guide
+msgid "<p>Effects of T2 against the control: y1 0.432 (p &lt; .001), y2 0.395 (p 0.0002), y3 -0.134 (p 0.146), y4 0.089 (p 0.405). Adjusted p-values for y2: Bonferroni 0.0007, Holm 0.0006, Benjamini-Hochberg 0.0004; for y3: Bonferroni 0.583, Holm 0.292, Benjamini-Hochberg 0.194, Westfall-Young 0.263, Romano-Wolf 0.255 (permutation and bootstrap results depend on the seed; with seed 1234 and the defaults they are as stated). The treatment must have exactly two groups in the comparison: type the group of interest in <i>Treatment group value</i> when there are more.</p>"
+msgstr "<p>T2の対照群に対する効果：y1は0.432（p &lt; .001）、y2は0.395（p 0.0002）、y3は-0.134（p 0.146）、y4は0.089（p 0.405）。y2の調整後のp値：Bonferroni 0.0007、Holm 0.0006、Benjamini-Hochberg 0.0004；y3では、Bonferroni 0.583、Holm 0.292、Benjamini-Hochberg 0.194、Westfall-Young 0.263、Romano-Wolf 0.255（順列とブートストラップの結果はシードに依存します。シード1234と既定値では、この値になります）。比較では、処置がちょうど2つの群でなければなりません。群が多いときは、<i>処置群の値</i>に、対象とする群を入力してください。</p>"
+
+#: guide
+msgid "<h3>Bounds under Attrition: data and setup</h3>"
+msgstr "<h3>脱落のもとでの境界：データと設定</h3>"
+
+#: guide
+msgid "<p>Gives bounds for the treatment effect when the outcome is missing for some units, and the missingness may depend on the treatment.</p>"
+msgstr "<p>一部の個体で結果変数が欠測していて、その欠測が処置に依存しうるときの、処置効果の境界を求めます。</p>"
+
+#: guide
+msgid "<h4>Sample data: differential attrition</h4>"
+msgstr "<h4>サンプルデータ：差のある脱落</h4>"
+
+#: guide
+msgid "endline (missing = not observed)"
+msgstr "endline（欠測 = 観測されなかった）"
+
+#: guide
+msgid "<p>Response rates are 91.7% in the control and 71.2% in T2, so 22.3% of the observed T2 outcomes are trimmed. Expected: difference in means of the observed 0.526; Lee bounds 0.106 to 0.944 (bootstrap s.e. 0.144 and 0.143); 95% Imbens-Manski interval -0.130 to 1.179. With T1 as the treatment group (rates 86.4% and 91.7%): bounds 0.219 to 0.487, interval -0.006 to 0.708. With covariate <i>block</i> in the tightening box, T2: bounds 0.166 to 0.916.</p>"
+msgstr "<p>回答率は対照群で91.7%、T2で71.2%なので、観測されたT2の結果変数の22.3%をトリミングします。期待される結果：観測された平均の差0.526；Lee境界0.106〜0.944（ブートストラップ標準誤差0.144と0.143）；95%のImbens-Manski区間-0.130〜1.179。T1を処置群にすると（回答率86.4%と91.7%）、境界は0.219〜0.487、区間は-0.006〜0.708。境界を狭める欄に共変量<i>block</i>を入れると、T2の境界は0.166〜0.916です。</p>"
+
+#: guide
+msgid "<p>The outcome variable must be numeric with an empty cell (missing value) for every unit that was not observed. Units whose treatment value is missing are dropped.</p>"
+msgstr "<p>結果変数は数値で、観測されなかった個体には空のセル（欠測値）が必要です。処置の値が欠測している個体は除かれます。</p>"
+
+#: guide
+msgid "<h3>Worst-Case Bounds: data and setup</h3>"
+msgstr "<h3>最悪の場合の境界：データと設定</h3>"
+
+#: guide
+msgid "<p>Bounds on the average treatment effect that rely on no, or only weak, assumptions: instead of one number that needs strong assumptions, a range that the data alone support. Use it to see how much of a result comes from the data and how much from assumptions, when outcomes are missing or when people chose the treatment.</p>"
+msgstr "<p>仮定を置かない、または弱い仮定だけを置く、平均処置効果の境界です。強い仮定が要る1つの数の代わりに、データだけで支えられる範囲を示します。結果変数が欠測しているとき、または人々が処置を選んだときに、結果のどれだけがデータから来て、どれだけが仮定から来るかを見るために使います。</p>"
+
+#: guide
+msgid "<h4>Sample data 1: random assignment, missing outcomes</h4>"
+msgstr "<h4>サンプルデータ1：ランダムな割り当て、結果変数の欠測</h4>"
+
+#: guide
+msgid "endline"
+msgstr "endline"
+
+#: guide
+msgid "<p>29% of the T2 outcomes and 8% of the control outcomes are missing. The range of the outcome is the observed range, -3.684 to 3.939. Expected: difference in the observed means 0.526 (s.e. 0.125); bounds on the average effect -1.056 to 1.774, 95% interval -1.374 to 2.040. The bounds are wide because the missing outcomes could be anywhere in the range; the analysis <i>Bounds under Attrition</i> gives much narrower bounds for the units that respond under both assignments, at the price of the monotonicity assumption.</p>"
+msgstr "<p>T2の結果変数の29%と、対照群の結果変数の8%が欠測しています。結果変数の範囲は観測された範囲で、-3.684〜3.939です。期待される結果：観測された平均の差0.526（標準誤差0.125）；平均効果の境界-1.056〜1.774、95%区間-1.374〜2.040。欠測した結果変数が範囲のどこにあってもよいので、境界は広くなります。分析<i>脱落のもとでの境界</i>は、単調性の仮定を置くかわりに、どちらの割り当てのもとでも回答する個体について、ずっと狭い境界を与えます。</p>"
+
+#: guide
+msgid "<h4>Sample data 2: people chose the programme</h4>"
+msgstr "<h4>サンプルデータ2：人々がプログラムを選んだ</h4>"
+
+#: guide
+msgid "<b>Simulated selection into a programme</b>"
+msgstr "<b>Simulated selection into a programme</b>"
+
+#: guide
+msgid "employed"
+msgstr "employed"
+
+#: guide
+msgid "program"
+msgstr "program"
+
+#: guide
+msgid "Treatment not random"
+msgstr "処置はランダムでない"
+
+#: guide
+msgid "0 and 1"
+msgstr "0と1"
+
+#: guide
+msgid "<p>1,500 people, 48% joined the programme; the true average effect is 0.233. The difference in means is 0.427 (s.e. 0.023), too large because people with better prospects join. Expected bounds on the effect: no assumptions -0.288 to 0.712 (the width is always the range of the outcome); monotone treatment response 0.000 to 0.712; monotone treatment selection -0.288 to 0.427; both 0.000 to 0.427, interval 0.000 to 0.465: the effect is not negative and at most the difference in means.</p>"
+msgstr "<p>1,500人のうち48%がプログラムに参加しました。真の平均効果は0.233です。平均の差は0.427（標準誤差0.023）で、見通しの良い人が参加するため、大きすぎます。期待される効果の境界：仮定なしは-0.288〜0.712（幅は常に結果変数の範囲に等しい）；単調な処置反応は0.000〜0.712；単調な処置選択は-0.288〜0.427；両方で0.000〜0.427、区間0.000〜0.465。効果は負にならず、最大でも平均の差です。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit. The outcome has an empty cell when it was not observed (only in the situation with random assignment). The treatment variable has two groups. Type the lowest and highest possible values of the outcome when you know them (0 and 1 for a yes or no outcome); otherwise the observed range is used.</p>"
+msgstr "<h4>データの形</h4><p>個体ごとに1行です。結果変数は、観測されなかったときに空のセルにします（割り当てがランダムな状況のみ）。処置の変数は2つの群です。結果変数の取りうる最小値と最大値が分かっているときは入力してください（はい・いいえの結果変数なら0と1）。入力しないと、観測された範囲を使います。</p>"
+
+#: guide
+msgid "<h3>Subgroup Effects: data and setup</h3>"
+msgstr "<h3>サブグループの効果：データと設定</h3>"
+
+#: guide
+msgid "<p>Estimates the treatment effect separately in the subgroups of one or more categorical variables (gender, age group, region), tests whether the effect really differs between the subgroups of each variable, and adjusts the p-values for the number of subgroups examined.</p>"
+msgstr "<p>1つ以上のカテゴリー変数（性別、年齢層、地域など）のサブグループごとに、処置効果を別々に推定します。変数ごとに、効果がサブグループ間で本当に違うかを検定し、調べたサブグループの数に応じてp値を調整します。</p>"
+
+#: guide
+msgid "<b>Simulated subgroup trial</b>"
+msgstr "<b>Simulated subgroup trial</b>"
+
+#: guide
+msgid "arm (control group and treatment group: leave blank)"
+msgstr "arm（対照群と処置群の値：空欄のまま）"
+
+#: guide
+msgid "gender, agegroup, region"
+msgstr "gender, agegroup, region"
+
+#: guide
+msgid "<p>800 people randomized to control or treated; the effect is 0.15 for men and 0.75 for women and does not depend on age group or region. Expected: effect in the whole sample 0.505 (s.e. 0.080, interval 0.348 to 0.663); men 0.118 (s.e. 0.114, p 0.303), women 0.869 (s.e. 0.108, p &lt; .001); under 40 0.578 and 40 and over 0.423; north 0.434, south 0.308, east 0.772. Interaction tests: gender F(1, 796) = 22.94, p &lt; .001; age group F = 0.92, p 0.339; region F(2, 794) = 2.71, p 0.067 (Holm-adjusted 0.134): east looks larger but the data do not show that regions differ. With covariate <i>baseline</i> and the estimator <i>Covariates and blocks added</i> the effects become 0.198 for men and 0.917 for women.</p>"
+msgstr "<p>800人を対照または処置にランダム化。効果は男性で0.15、女性で0.75で、年齢層や地域には依存しません。期待される結果：標本全体での効果0.505（標準誤差0.080、区間0.348〜0.663）；男性0.118（標準誤差0.114、p 0.303）、女性0.869（標準誤差0.108、p &lt; .001）；40歳未満0.578、40歳以上0.423；north 0.434、south 0.308、east 0.772。交互作用の検定：gender F(1, 796) = 22.94、p &lt; .001；agegroup F = 0.92、p 0.339；region F(2, 794) = 2.71、p 0.067（Holm調整後0.134）。eastは大きく見えますが、データは地域の違いを示していません。共変量<i>baseline</i>と推定量<i>共変量とブロックを加える</i>を使うと、効果は男性0.198、女性0.917になります。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit. The treatment variable holds two groups (or more: pick the two to compare with the control and treatment group values). Subgroup variables are categorical: text, or numbers set to Nominal in the Data tab. Units with a missing value in a variable used are dropped.</p>"
+msgstr "<h4>データの形</h4><p>個体ごとに1行です。処置の変数には、2つの群を入れます（それより多いときは、対照群の値と処置群の値で、比べる2つを選びます）。サブグループの変数はカテゴリーで、文字列か、データタブで名義に設定した数です。使う変数に欠測のある個体は除かれます。</p>"
+
+#: guide
+msgid "<h3>Factorial Design: data and setup</h3>"
+msgstr "<h3>要因計画：データと設定</h3>"
+
+#: guide
+msgid "<p>For experiments in which two treatments were assigned independently and every combination occurs (a 2 x 2 or 3 x 2 factorial design): the effect of each treatment, averaged over the other and within each of its levels, and whether the effect of one depends on the other.</p>"
+msgstr "<p>2つの処置を独立に割り当て、すべての組み合わせが現れる実験（2 × 2や3 × 2の要因計画）のための分析です。それぞれの処置の効果を、もう一方にわたる平均と、その各水準の中で求め、一方の効果がもう一方に依存するかを調べます。</p>"
+
+#: guide
+msgid "<b>Simulated factorial trial</b>"
+msgstr "<b>Simulated factorial trial</b>"
+
+#: guide
+msgid "savings"
+msgstr "savings"
+
+#: guide
+msgid "message (control level: none)"
+msgstr "message（対照の水準：none）"
+
+#: guide
+msgid "incentive (control level: no)"
+msgstr "incentive（対照の水準：no）"
+
+#: guide
+msgid "<p>900 people randomized to a message (none, info, reminder) crossed with a cash incentive (no, yes); the true effects are info 0.4, reminder 0.6, incentive 0.5 and 0.7 more for a reminder with the incentive. Expected: main effects info 0.633 (s.e. 0.143), reminder 1.091 (0.145), incentive 0.667 (0.117); simple effects of the incentive: 0.368 without a message, 0.276 with the info, 1.357 with the reminder; interaction (reminder x incentive) 0.989 (s.e. 0.289, p 0.001), (info x incentive) -0.091 (p 0.749); joint test of the interactions F(2, 894) = 8.71, p &lt; .001. Ignoring the other factor, the incentive effect is 0.619 and the reminder effect 1.047.</p>"
+msgstr "<p>900人を、メッセージ（none、info、reminder）と現金のインセンティブ（no、yes）を掛け合わせてランダム化。真の効果は、info 0.4、reminder 0.6、インセンティブ0.5で、reminderとインセンティブの組み合わせでさらに0.7です。期待される結果：主効果は、info 0.633（標準誤差0.143）、reminder 1.091（0.145）、インセンティブ0.667（0.117）；インセンティブの単純効果は、メッセージなし0.368、info 0.276、reminder 1.357；交互作用は、（reminder × インセンティブ）0.989（標準誤差0.289、p 0.001）、（info × インセンティブ）-0.091（p 0.749）；交互作用の結合検定 F(2, 894) = 8.71、p &lt; .001。もう一方の要因を無視すると、インセンティブの効果は0.619、reminderの効果は1.047です。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit with a variable for each factor (text or numbers, set numeric factors to Nominal) and the outcome. The control level of each factor is the first value unless you type it. Every cell (combination of levels) needs units.</p>"
+msgstr "<h4>データの形</h4><p>個体ごとに1行で、各要因の変数（文字列か数。数の要因は名義に設定します）と結果変数を入れます。各要因の対照の水準は、入力しないかぎり最初の値です。すべてのセル（水準の組み合わせ）に個体が必要です。</p>"
+
+#: guide
+msgid "<h3>Power and Sample Size: data and setup</h3>"
+msgstr "<h3>検出力と標本の大きさ：データと設定</h3>"
+
+#: guide
+msgid "<p>Plans an experiment: the power of a design, the smallest effect it can detect, or the sample needed. No data are required; an outcome, a cluster and covariates from an open dataset can supply the standard deviation, the intracluster correlation and R2.</p>"
+msgstr "<p>実験を計画します。デザインの検出力、検出できる最小の効果、必要な標本の大きさを求めます。データは要りません。開いているデータセットの結果変数、クラスター、共変量から、標準偏差、クラスター内相関、R2を取ることもできます。</p>"
+
+#: guide
+msgid "<h4>Examples</h4>"
+msgstr "<h4>例</h4>"
+
+#: guide
+msgid "Power; standard deviation 1; effect 0.3; total units 200; share treated 0.5"
+msgstr "検出力；標準偏差1；効果0.3；個体の総数200；処置の割合0.5"
+
+#: guide
+msgid "power 0.560"
+msgstr "検出力0.560"
+
+#: guide
+msgid "Minimum detectable effect; 200 units; target power 0.8"
+msgstr "最小検出可能効果；個体200；目標とする検出力0.8"
+
+#: guide
+msgid "0.398 standard deviations"
+msgstr "標準偏差の0.398倍"
+
+#: guide
+msgid "Sample size; effect 0.3; target power 0.8"
+msgstr "標本の大きさ；効果0.3；目標とする検出力0.8"
+
+#: guide
+msgid "176 treated and 175 control, 351 units"
+msgstr "処置群176、対照群175、個体351"
+
+#: guide
+msgid "Cluster randomization; 40 clusters; 25 units per cluster; intracluster correlation 0.05; effect 0.25; Calculate power"
+msgstr "クラスターランダム化；クラスター40；クラスターあたりの個体25；クラスター内相関0.05；効果0.25；計算するもの：検出力"
+
+#: guide
+msgid "power 0.738 (design effect 2.2)"
+msgstr "検出力0.738（デザイン効果2.2）"
+
+#: guide
+msgid "Cluster randomization; Calculate sample size; effect 0.25; target power 0.8"
+msgstr "クラスターランダム化；計算するもの：標本の大きさ；効果0.25；目標とする検出力0.8"
+
+#: guide
+msgid "47 clusters (24 treated, 23 control)"
+msgstr "クラスター47（処置24、対照23）"
+
+#: guide
+msgid "<p>To take the standard deviation and correlation from data: open <b>Simulated cluster randomized trial</b>, tick <i>Take standard deviation, correlation and R2 from the data</i>, put <i>y</i> under Outcome (standard deviation 1.223), <i>school</i> under Cluster (intracluster correlation 0.109) and <i>baseline</i> under Covariates.</p>"
+msgstr "<p>標準偏差と相関をデータから取るには、<b>Simulated cluster randomized trial</b>を開き、<i>標準偏差、相関、R2をデータから取る</i>にチェックを入れ、結果変数に<i>y</i>（標準偏差1.223）、クラスターに<i>school</i>（クラスター内相関0.109）、共変量に<i>baseline</i>を入れます。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul><li><b>Effect to detect</b>, in the units of the outcome; the standard deviation converts it to standard deviations.</li><li><b>R2 and number of covariates</b>: baseline covariates that predict the outcome reduce the variance.</li>"
+msgstr "<h4>オプション</h4><ul><li><b>検出したい効果</b>：結果変数の単位です。標準偏差で、標準偏差を単位とする値に換算します。</li><li><b>R2と共変量の数</b>：結果変数を予測するベースラインの共変量は、分散を小さくします。</li>"
+
+#: guide
+msgid "<li><b>Cluster design</b>: total number of clusters, units per cluster (the average), the intracluster correlation and the coefficient of variation of the cluster sizes.</li></ul>"
+msgstr "<li><b>クラスターのデザイン</b>：クラスターの総数、クラスターあたりの個体数（平均）、クラスター内相関、クラスターの大きさの変動係数です。</li></ul>"
+
+#: guide
+msgid "<h3>Balance and Attrition: data and setup</h3>"
+msgstr "<h3>バランスと脱落：データと設定</h3>"
+
+#: guide
+msgid "<p>Checks that randomization produced comparable groups at baseline and that the outcome was observed equally often in every group.</p>"
+msgstr "<p>ランダム化によって、ベースラインで比べられる群ができたか、また結果変数が、どの群でも同じ程度に観測されたかを確かめます。</p>"
+
+#: guide
+msgid "baseline, age, female"
+msgstr "baseline, age, female"
+
+#: guide
+msgid "<p>Expected: all standardised differences below 0.13 and all p-values above 0.2; joint tests T1 F 0.24 (p 0.87), T2 F 0.92 (p 0.43), with randomization p-values 0.86 and 0.42. Response rates: control 91.7%, T1 86.4%, T2 71.2%; the T2 difference from the control is -0.205 (p &lt; .001): differential attrition. The covariates also predict response differently across groups (F 3.48, p 0.002).</p>"
+msgstr "<p>期待される結果：標準化差はすべて0.13未満、p値はすべて0.2より大きい；結合検定は、T1がF 0.24（p 0.87）、T2がF 0.92（p 0.43）で、ランダム化のp値は0.86と0.42。回答率は、対照群91.7%、T1 86.4%、T2 71.2%；T2の対照群との差は-0.205（p &lt; .001）で、差のある脱落です。共変量は、群によって回答の予測のされ方も違います（F 3.48、p 0.002）。</p>"
+
+#: guide
+msgid "<h3>Treatment Effects: method notes</h3>"
+msgstr "<h3>処置効果：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>In a randomized experiment the effect of a treatment is identified by comparing the groups. The estimators here differ in how they use baseline information; none needs a model of the outcome to be correct.</p>"
+msgstr "<h4>この分析がすること</h4><p>ランダム化実験では、処置の効果は群を比べることで識別されます。ここの推定量は、ベースラインの情報をどう使うかが違いますが、どれも結果変数のモデルが正しいことを必要としません。</p>"
+
+#: guide
+msgid "<h4>Estimator</h4><ul><li><b>Difference in means</b>: the control mean subtracted from the arm mean. With HC2 standard errors this is the conservative Neyman variance.</li>"
+msgstr "<h4>推定量</h4><ul><li><b>平均の差</b>：各群の平均から対照群の平均を引いた値です。HC2の標準誤差を使うと、保守的なNeymanの分散になります。</li>"
+
+#: guide
+msgid "<li><b>Covariates added</b>: ordinary regression of the outcome on the arms and the baseline covariates; usually more precise, but the arm coefficient can be biased by the way the covariates enter when the groups differ in size.</li>"
+msgstr "<li><b>共変量を加える</b>：結果変数を、処置群とベースラインの共変量に回帰する通常の回帰です。たいてい精度が高くなりますが、群の大きさが違うときは、共変量の入り方によって、処置群の係数に偏りが生じることがあります。</li>"
+
+#: guide
+msgid "<li><b>Covariates interacted with the arms (Lin, 2013)</b>: the covariates, centred at their means, are interacted with every arm. This estimates the average effect without bias and is never less precise than the difference in means asymptotically.</li>"
+msgstr "<li><b>共変量を処置群と交互作用させる（Lin, 2013）</b>：平均で中心化した共変量を、すべての処置群と交互作用させます。これで平均効果を偏りなく推定でき、漸近的には、平均の差より精度が劣ることはありません。</li>"
+
+#: guide
+msgid "<li><b>Block</b>: blocks of randomization enter as fixed effects.</li></ul>"
+msgstr "<li><b>ブロック</b>：ランダム化のブロックを、固定効果として入れます。</li></ul>"
+
+#: guide
+msgid "<h4>Standard errors</h4><ul><li>Classical; robust HC1 (as Stata <i>robust</i>), HC2 and HC3, which correct for leverage and are better in small samples (HC2 is the default); for cluster randomization CR1 (as Stata <i>cluster</i>) or CR2 (Bell and McCaffrey, 2002), which corrects the bias of the cluster-robust variance and uses Satterthwaite degrees of freedom (default with a cluster variable).</li>"
+msgstr "<h4>標準誤差</h4><ul><li>古典的；頑健HC1（Stataの<i>robust</i>と同じ）、HC2、HC3は、てこ比を補正し、小さな標本でより良く働きます（既定はHC2）。クラスターランダム化では、CR1（Stataの<i>cluster</i>と同じ）か、CR2（Bell and McCaffrey, 2002）で、CR2はクラスター頑健な分散の偏りを補正し、Satterthwaiteの自由度を使います（クラスター変数があるときの既定）。</li>"
+
+#: guide
+msgid "<li>Intervals and p-values use the t distribution with the degrees of freedom named in the table note.</li></ul>"
+msgstr "<li>区間とp値には、表の注記にある自由度のt分布を使います。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Intention-to-treat effects of the assignment: no allowance for non-compliance (see the IV family) or attrition (see Balance and Attrition). A design with blocks estimated by regression weights the blocks by their treatment variance; with equal blocks and shares this equals the block-weighted effect. Results equal the R package estimatr (lm_robust, lm_lin) and Stata regress with the vce options.</p>"
+msgstr "<h4>限界</h4><p>割り当てについての、処置意図（intention-to-treat）の効果です。不遵守（操作変数ファミリーを参照）や脱落（バランスと脱落を参照）は考慮していません。ブロックのあるデザインを回帰で推定すると、ブロックは処置の分散で重みづけされます。ブロックの大きさと処置の割合が等しければ、ブロックで重みづけした効果に等しくなります。結果は、Rパッケージestimatr（lm_robust、lm_lin）と、vceオプションを使ったStataのregressに一致します。</p>"
+
+#: guide
+msgid "<h3>Randomization Inference: method notes</h3>"
+msgstr "<h3>ランダム化推測：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>The sharp null says that no unit is affected by the treatment, so every unit's outcome would be the same under any assignment. The assignment is then re-drawn with the actual randomization scheme and the statistic is recomputed; the p-value is the share of re-draws with a statistic at least as extreme as the observed one (Fisher, 1935). It is exact in any sample size, because the only randomness is the assignment.</p>"
+msgstr "<h4>この分析がすること</h4><p>シャープな帰無仮説は、どの個体も処置の影響を受けない、つまり、どの割り当てのもとでも各個体の結果変数は同じだ、というものです。そこで、実際のランダム化の方法で割り当てを引き直し、そのつど統計量を計算し直します。p値は、統計量が観測された値と少なくとも同じ程度に極端になる、引き直しの割合です（Fisher, 1935）。ランダムなのは割り当てだけなので、どんな標本の大きさでも正確です。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul><li><b>Block</b>: assignments are permuted within blocks. <b>Cluster</b>: whole clusters are permuted; statistics are computed on the units.</li>"
+msgstr "<h4>オプション</h4><ul><li><b>ブロック</b>：割り当てを、ブロックの中で並べ替えます。<b>クラスター</b>：クラスター全体を並べ替えます。統計量は個体で計算します。</li>"
+
+#: guide
+msgid "<li><b>Test statistic</b>: difference in means (sensitive to a shift of the mean), difference in mean ranks (robust to outliers) or the studentised difference.</li>"
+msgstr "<li><b>検定統計量</b>：平均の差（平均のずれに敏感）、平均順位の差（外れ値に頑健）、またはスチューデント化した差です。</li>"
+
+#: guide
+msgid "<li><b>Hypothesised constant effect</b>: tests that every unit's outcome changes by exactly this amount (default 0).</li>"
+msgstr "<li><b>仮説とする一定の効果</b>：どの個体の結果変数も、ちょうどこの量だけ変わるという仮説を検定します（既定は0）。</li>"
+
+#: guide
+msgid "<li><b>Enumerate all randomizations up to</b> and <b>Number of simulated randomizations</b>: when the number of possible assignments is not above the limit, all are used and the p-value is exact; otherwise the stated number is drawn using the seed, and the table gives the Monte Carlo standard error.</li>"
+msgstr "<li><b>列挙するランダム化の上限</b>と<b>シミュレーションするランダム化の回数</b>：可能な割り当ての数が上限以下のときは、すべてを使い、p値は正確です。そうでなければ、シードを使って指定した回数を引き、表にモンテカルロ標準誤差を示します。</li>"
+
+#: guide
+msgid "<li><b>Confidence interval</b>: the constant effects not rejected at the chosen level (test inversion), for the difference in means.</li></ul>"
+msgstr "<li><b>信頼区間</b>：選んだ水準で棄却されない一定の効果の集合です（検定の反転）。平均の差についてのみ得られます。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>The interval assumes one common effect; it is not a confidence interval for the average effect when effects vary. For more than two arms each treated arm is compared with the control using only the units of the two groups. Results equal the R package ri2 on the same randomizations.</p>"
+msgstr "<h4>限界</h4><p>区間は、全員に共通の効果を仮定します。効果が個体で違うときは、平均効果の信頼区間ではありません。3つ以上の群があるときは、各処置群を、その2つの群の個体だけを使って、対照群と比べます。結果は、同じランダム化を使ったRパッケージri2に一致します。</p>"
+
+#: guide
+msgid "<h3>Multiple Outcomes: method notes</h3>"
+msgstr "<h3>複数の結果変数：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>With m outcomes tested at the 5% level, the chance of at least one false positive is far above 5%. The adjustments change the p-values so that the error rate is controlled over all outcomes together.</p>"
+msgstr "<h4>この分析がすること</h4><p>m個の結果変数を5%水準で検定すると、少なくとも1つが偽陽性になる確率は、5%をはるかに超えます。調整は、すべての結果変数をまとめて、誤り率が制御されるように、p値を変えます。</p>"
+
+#: guide
+msgid "<h4>Methods</h4><ul><li><b>Family-wise error rate</b> (the probability of any false rejection): Bonferroni and Sidak (conservative), Holm and Hochberg (uniformly more powerful), Westfall-Young step-down and Romano-Wolf step-down. The last three use the correlation between outcomes: Westfall-Young permutes the treatment (min-p or max-t version), Romano-Wolf uses a studentised bootstrap. They are less conservative when outcomes are correlated.</li>"
+msgstr "<h4>手法</h4><ul><li><b>ファミリーワイズ誤り率</b>（1つでも誤って棄却する確率）：BonferroniとSidak（保守的）、HolmとHochberg（一様により検出力が高い）、Westfall-Youngのステップダウン、Romano-Wolfのステップダウン。後の3つは、結果変数の間の相関を使います。Westfall-Youngは処置を並べ替え（min-p版かmax-t版）、Romano-Wolfはスチューデント化したブートストラップを使います。結果変数が相関しているときは、保守的でなくなります。</li>"
+
+#: guide
+msgid "<li><b>False discovery rate</b> (the expected share of false findings among the findings): Benjamini-Hochberg and, allowing any dependence, Benjamini-Yekutieli.</li></ul>"
+msgstr "<li><b>偽発見率</b>（発見のうち、誤りの割合の期待値）：Benjamini-Hochberg、および、任意の依存を許すBenjamini-Yekutieli。</li></ul>"
+
+#: guide
+msgid "<h4>Estimation</h4><p>Each outcome gets a classical t test of the treatment effect (adjusted for the covariates and blocks if given); the permutation and bootstrap are based on the same statistics. Permutations stay within blocks. <b>Random seed</b> makes the resampling reproducible.</p>"
+msgstr "<h4>推定</h4><p>結果変数ごとに、処置効果の古典的なt検定を行います（共変量とブロックがあれば調整します）。順列とブートストラップは、同じ統計量に基づきます。順列はブロックの中で行います。<b>乱数のシード</b>で、再抽出を再現できます。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Two groups at a time. The outcomes must be a pre-specified family. Results equal stats::p.adjust for the formula-based methods; the resampling methods agree with Stata wyoung and rwolf up to resampling error.</p>"
+msgstr "<h4>限界</h4><p>一度に2つの群です。結果変数は、あらかじめ決めたファミリーでなければなりません。結果は、式に基づく手法ではstats::p.adjustに一致し、再抽出の手法では、再抽出の誤差の範囲で、Stataのwyoungとrwolfに一致します。</p>"
+
+#: guide
+msgid "<h3>Bounds under Attrition: method notes</h3>"
+msgstr "<h3>脱落のもとでの境界：手法の注記</h3>"
+
+#: guide
+msgid "<h4>The problem</h4><p>When the outcome is missing for some units (they dropped out, could not be found, or have no wage because they do not work), comparing the observed outcomes of the groups is no longer a randomized comparison if the treatment changes who is observed. The estimate then mixes the effect with a difference in who responds.</p>"
+msgstr "<h4>問題</h4><p>一部の個体で結果変数が欠測している（脱落した、見つからなかった、働いていないので賃金がない、など）とき、処置が、誰が観測されるかを変えるなら、観測された結果変数を群の間で比べても、もはやランダム化された比較ではありません。推定値には、効果と、誰が回答するかの違いが混ざります。</p>"
+
+#: guide
+msgid "<h4>Lee (2009) bounds</h4><p>Assume the treatment moves response in one direction for everybody (<i>monotonicity</i>). Then the group with the higher response rate contains a share q = (higher rate - lower rate) / higher rate of units that would not have responded in the other group. If you remove that share of the observed outcomes of the group, what is left is comparable with the other group. Which outcomes to remove is unknown, so remove the highest ones for the lower bound and the lowest ones for the upper bound. The bounds are for the effect on units that respond under either assignment.</p>"
+msgstr "<h4>Lee (2009)の境界</h4><p>処置が、すべての人について、回答を同じ向きに動かすと仮定します（<i>単調性</i>）。すると、回答率が高いほうの群には、もう一方の群では回答しなかったはずの個体が、割合q = （高い回答率 − 低い回答率）/ 高い回答率だけ含まれます。その群の観測された結果変数から、その割合を取り除けば、残りはもう一方の群と比べられます。どの結果変数を取り除くかは分からないので、下限では最も高いものを、上限では最も低いものを取り除きます。境界は、どちらの割り当てのもとでも回答する個体への効果についてのものです。</p>"
+
+#: guide
+msgid "<h4>Inference</h4><p>The standard errors are bootstrap standard errors of the two bounds (resampling within groups). The confidence interval is the Imbens-Manski (2004) interval, [lower - c se, upper + c se], with c chosen so that the interval covers the effect, not only the bounds, with the stated probability; it is narrower than the union of two ordinary intervals when the bounds are wide.</p>"
+msgstr "<h4>推測</h4><p>標準誤差は、2つの境界のブートストラップ標準誤差です（群の中で再抽出）。信頼区間は、Imbens-Manski (2004)の区間、[下限 − c × 標準誤差、上限 + c × 標準誤差]で、cは、境界だけでなく効果そのものを、指定した確率で覆うように選びます。境界が広いときは、通常の2つの区間の和集合より狭くなります。</p>"
+
+#: guide
+msgid "<h4>Tightening</h4><p>A categorical baseline covariate (for example the block) lets the trimming be done within its cells; the cell bounds are averaged with the cell shares of the units observed in the group that is not trimmed. The tightened bounds are never wider than the plain ones, in large samples.</p>"
+msgstr "<h4>境界を狭める</h4><p>カテゴリーのベースラインの共変量（たとえばブロック）を使うと、そのセルの中でトリミングできます。セルごとの境界は、トリミングされないほうの群で観測された個体のセルの割合で平均します。狭めた境界は、大きな標本では、元の境界より広くなることはありません。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Two groups at a time; the outcome is continuous. Monotonicity cannot be tested, but the sign of the effect on response is shown. A huge difference in response rates gives bounds too wide to be useful. The trimmed means remove the boundary observation in part (exact trimming), as Stata leebounds does.</p>"
+msgstr "<h4>限界</h4><p>一度に2つの群で、結果変数は連続です。単調性は検定できませんが、回答への効果の符号が示されます。回答率の差が非常に大きいと、境界が広すぎて役に立ちません。トリミングした平均は、Stataのleeboundsと同じく、境界にある観測を部分的に取り除きます（正確なトリミング）。</p>"
+
+#: guide
+msgid "<h3>Worst-Case Bounds: method notes</h3>"
+msgstr "<h3>最悪の場合の境界：手法の注記</h3>"
+
+#: guide
+msgid "<h4>The idea</h4><p>The average effect is the mean outcome if everybody were treated minus the mean outcome if nobody were. For each unit only one of the two outcomes is observed. Manski (1990) asks what can be learned if nothing is assumed about the other one except that it lies between the lowest and the highest possible value: replace each unobserved outcome by the lowest value to get one end of the range, by the highest to get the other. The width of the bounds on the average effect is then the range of the outcome, whatever the data.</p>"
+msgstr "<h4>考え方</h4><p>平均効果は、全員が処置を受けたときの結果変数の平均から、誰も受けなかったときの平均を引いたものです。各個体では、2つの結果変数のうち1つしか観測されません。Manski (1990)は、もう一方について、最も低い値と最も高い値の間にあること以外は何も仮定しないとき、何が分かるかを問います。観測されなかった結果変数を最も低い値で置き換えると範囲の一端が、最も高い値で置き換えると他端が得られます。平均効果の境界の幅は、データにかかわらず、結果変数の範囲に等しくなります。</p>"
+
+#: guide
+msgid "<h4>Two situations</h4><ul><li><b>Random assignment, missing outcomes</b>: the treatment arms are comparable, but some outcomes are missing. In each arm the observed units give the mean of the units observed and the missing ones are put at the lowest or highest value. With no missing outcomes the bounds collapse to the difference in means.</li>"
+msgstr "<h4>2つの状況</h4><ul><li><b>ランダムな割り当て、結果変数の欠測</b>：処置群は比べられますが、一部の結果変数が欠測しています。各群で、観測された個体から観測された個体の平均を求め、欠測した個体を最も低い値または最も高い値に置きます。欠測がなければ、境界は平均の差に一致します。</li>"
+
+#: guide
+msgid "<li><b>Treatment not random</b>: units chose or were selected. The outcome of a treated unit under no treatment, and of a control under treatment, is unobserved. Two weak assumptions narrow the range: <b>monotone treatment response</b> (the treatment never lowers the outcome of anybody, so the effect is not negative and the unobserved outcome of a control under treatment is at least its observed outcome) and <b>monotone treatment selection</b> (the units that took the treatment would have had at least as high an average outcome under either treatment as those that did not, as when people with better prospects join). Together they give the bounds from 0 to the difference in means (Manski and Pepper, 2000).</li></ul>"
+msgstr "<li><b>処置がランダムでない</b>：個体が選んだか、選抜されました。処置を受けた個体の、処置を受けなかったときの結果変数と、対照群の個体の、処置を受けたときの結果変数は、観測されません。2つの弱い仮定が範囲を狭めます。<b>単調な処置反応</b>（処置は誰の結果変数も下げないので、効果は負にならず、対照群の個体の、処置を受けたときの観測されない結果変数は、観測された結果変数以上になる）と、<b>単調な処置選択</b>（見通しの良い人が参加するときのように、処置を受けた個体は、どちらの処置のもとでも、受けなかった個体より、平均して少なくとも同程度に高い結果変数を得ていたはずである）です。両方あわせると、0から平均の差までの境界になります（Manski and Pepper, 2000）。</li></ul>"
+
+#: guide
+msgid "<h4>Inference</h4><p>Bootstrap standard errors of the two bounds and the Imbens-Manski (2004) interval, which covers the effect itself, not only its bounds, with the stated probability. A set of assumptions that the data contradict (a lower bound above the upper bound) is shown empty.</p>"
+msgstr "<h4>推測</h4><p>2つの境界のブートストラップ標準誤差と、境界だけでなく効果そのものを、指定した確率で覆うImbens-Manski (2004)の区間を使います。データと矛盾する仮定の組（下限が上限を上回る）は、空欄で示します。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>The outcome must be bounded and its range is known only by you: the observed range is used if you do not type it, which makes the bounds depend on the sample. Wide bounds are not a failure of the method but the honest size of the uncertainty without strong assumptions. Binary and bounded outcomes work best. Results equal the formulas of Manski and Pepper (2000); the calculation was checked against extreme imputation of the unobserved outcomes.</p>"
+msgstr "<h4>限界</h4><p>結果変数には限界が必要で、その範囲を知っているのはあなただけです。入力しないと、観測された範囲を使うので、境界は標本に依存します。広い境界は、手法の失敗ではなく、強い仮定を置かないときの、不確実性の正直な大きさです。2値や、範囲のある結果変数で、最もよく働きます。結果は、Manski and Pepper (2000)の式に一致し、計算は、観測されなかった結果変数の極端な補完で確かめました。</p>"
+
+#: guide
+msgid "<h3>Subgroup Effects: method notes</h3>"
+msgstr "<h3>サブグループの効果：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>In each subgroup the treatment effect is the difference in mean outcomes between treated and control units (with covariates and block effects added if chosen), with a robust standard error. A separate regression of the outcome on the treatment, the subgroup variable and their interaction gives the <b>interaction test</b>: a Wald F test of whether the effects differ between the subgroups of a variable.</p>"
+msgstr "<h4>この分析がすること</h4><p>各サブグループでの処置効果は、処置群と対照群の結果変数の平均の差です（選べば、共変量とブロックの効果を加えます）。標準誤差は頑健なものです。結果変数を、処置、サブグループの変数、およびその交互作用に回帰する別の回帰から、<b>交互作用の検定</b>が得られます。これは、変数のサブグループ間で効果が違うかを調べるWaldのF検定です。</p>"
+
+#: guide
+msgid "<h4>Reading the results</h4><ul><li>Do not conclude that subgroups differ because one effect is significant and another is not: the difference between a significant and a non-significant result is not itself significant. The interaction test is the right question.</li>"
+msgstr "<h4>結果の読み方</h4><ul><li>ある効果が有意で別の効果が有意でないからといって、サブグループが違うと結論しないでください。有意な結果と有意でない結果の差は、それ自体は有意とは限りません。正しい問いは、交互作用の検定です。</li>"
+
+#: guide
+msgid "<li>With many subgroups some effects will be significant by chance. The adjusted p-values (Holm and Bonferroni control the chance of any false finding; Benjamini-Hochberg the share of false findings) correct for the number of subgroup effects in the table; the interaction tests are adjusted across the subgroup variables.</li>"
+msgstr "<li>サブグループが多いと、偶然に有意になる効果が出てきます。調整後のp値（HolmとBonferroniは、1つでも誤って発見する確率を、Benjamini-Hochbergは、誤った発見の割合を制御します）は、表のサブグループの効果の数に応じた補正です。交互作用の検定は、サブグループの変数にわたって調整します。</li>"
+
+#: guide
+msgid "<li>Subgroups should be chosen before looking at the data. Splitting a continuous variable into groups after the fact is a form of searching for a result.</li></ul>"
+msgstr "<li>サブグループは、データを見る前に決めるべきです。連続変数を、あとからグループに分けるのは、結果を探す行為の一つです。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Subgroups must be defined by pre-treatment variables. Two groups are compared; effects are for the subgroup as it is in the sample. Results equal estimatr::lm_robust within each subgroup and lmtest::waldtest with the HC2 covariance for the interaction test.</p>"
+msgstr "<h4>限界</h4><p>サブグループは、処置前の変数で定義しなければなりません。比べるのは2つの群で、効果は、標本にあるままのサブグループについてのものです。結果は、各サブグループでRのestimatr::lm_robustに、交互作用の検定でHC2の共分散を使ったlmtest::waldtestに一致します。</p>"
+
+#: guide
+msgid "<h3>Factorial Design: method notes</h3>"
+msgstr "<h3>要因計画：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>A regression with one mean per cell (combination of the two factors), plus covariates and block effects if given, gives the cell means; every effect is a linear combination of them with a robust standard error: <b>simple effects</b> (the effect of a factor within a level of the other), <b>main effects</b> (the average of the simple effects over the other factor, equal weights), <b>interactions</b> (the difference between two simple effects) and a joint F test of all interactions.</p>"
+msgstr "<h4>この分析がすること</h4><p>セル（2つの要因の組み合わせ）ごとに平均を1つ置いた回帰（あれば、共変量とブロックの効果も加える）から、セルごとの平均が得られます。どの効果も、それらの線形結合で、頑健な標準誤差を持ちます。<b>単純効果</b>（もう一方の要因の1つの水準の中での、ある要因の効果）、<b>主効果</b>（もう一方の要因にわたる単純効果の、等しい重みでの平均）、<b>交互作用</b>（2つの単純効果の差）、およびすべての交互作用についての結合F検定です。</p>"
+
+#: guide
+msgid "<h4>Reading the results</h4><ul><li>If the interaction is small, the main effects summarise the design well and the factors act separately. If it is large, report the simple effects: the effect of one treatment depends on the other.</li>"
+msgstr "<h4>結果の読み方</h4><ul><li>交互作用が小さいときは、主効果でデザインをうまく要約でき、要因は別々に働いています。大きいときは、単純効果を報告してください。ある処置の効果は、もう一方に依存します。</li>"
+
+#: guide
+msgid "<li>The table <i>ignoring the other factor</i> compares all units by one factor alone. In a design where both factors were randomized independently this is valid and uses the whole sample; with an interaction it averages the simple effects with the shares of the other factor's levels, and not with equal weights as the main effects do.</li>"
+msgstr "<li><i>もう一方の要因を無視した</i>表は、すべての個体を、一方の要因だけで比べます。2つの要因が独立にランダム化されたデザインでは、これは有効で、標本全体を使います。交互作用があるときは、単純効果を、主効果のように等しい重みではなく、もう一方の要因の水準の割合で平均したものになります。</li>"
+
+#: guide
+msgid "<li>Factorial designs have power for main effects but little for interactions: a non-significant interaction does not show there is none (Muralidharan, Romero and Wuthrich, 2019).</li></ul>"
+msgstr "<li>要因計画は、主効果には検出力がありますが、交互作用にはほとんどありません。有意でない交互作用は、交互作用がないことを示しません（Muralidharan, Romero and Wuthrich, 2019）。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Two factors, each with 2 to 6 levels, all cells present. Results equal estimatr::lm_robust and linear hypotheses (lh_robust) with HC2, and lmtest::waldtest for the joint test.</p>"
+msgstr "<h4>限界</h4><p>2つの要因で、それぞれ水準は2〜6、すべてのセルに個体が必要です。結果は、HC2でのestimatr::lm_robustと線形仮説（lh_robust）に、結合検定ではlmtest::waldtestに一致します。</p>"
+
+#: guide
+msgid "<h3>Power and Sample Size: method notes</h3>"
+msgstr "<h3>検出力と標本の大きさ：手法の注記</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Power is the probability that the experiment, if the effect is the stated one, gives a significant result. It is computed exactly from the noncentral t distribution for the difference between two means; the same formula gives the smallest effect detectable with a given power and the smallest sample reaching it.</p>"
+msgstr "<h4>この分析がすること</h4><p>検出力は、効果が指定した大きさであるとき、実験が有意な結果を出す確率です。2つの平均の差について、非心t分布から正確に計算します。同じ式から、ある検出力で検出できる最小の効果と、それに達する最小の標本が得られます。</p>"
+
+#: guide
+msgid "<h4>Inputs</h4><ul><li><b>Standard deviation</b> of the outcome in the control group; <b>effect</b> in the outcome units.</li><li><b>R2 of covariates</b>: baseline covariates that explain a share R2 of the variance shrink the residual standard deviation by sqrt(1 - R2) and use one degree of freedom each.</li>"
+msgstr "<h4>入力</h4><ul><li>対照群の結果変数の<b>標準偏差</b>；結果変数の単位での<b>効果</b>。</li><li><b>共変量のR2</b>：分散の割合R2を説明するベースラインの共変量は、残差の標準偏差をsqrt(1 − R2)倍に縮め、共変量1つにつき自由度を1つ使います。</li>"
+
+#: guide
+msgid "<li><b>Cluster randomization</b>: units in a cluster are correlated, so the variance is multiplied by the design effect 1 + ((CV^2 + 1) m - 1) rho; the t distribution has (clusters - 2) degrees of freedom.</li></ul>"
+msgstr "<li><b>クラスターランダム化</b>：クラスターの中の個体は相関するので、分散にデザイン効果 1 + ((CV^2 + 1) m − 1) rhoを掛けます。t分布の自由度は（クラスターの数 − 2）です。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Continuous outcome, two groups, equal-sized clusters unless a coefficient of variation is given; multiple comparisons are not allowed for (use a smaller significance level). Results equal the R package pwr and Stata power twomeans.</p>"
+msgstr "<h4>限界</h4><p>連続の結果変数、2つの群で、変動係数を与えないかぎり、クラスターの大きさは等しいとします。多重比較は考慮していません（有意水準を小さくしてください）。結果は、RのパッケージpwrとStataのpower twomeansに一致します。</p>"
+
+#: guide
+msgid "<h3>Balance and Attrition: method notes</h3>"
+msgstr "<h3>バランスと脱落：手法の注記</h3>"
+
+#: guide
+msgid "<h4>Balance</h4><p>If assignment was random, baseline covariates should differ only by chance. The table shows the group means, the standardised difference (difference over the pooled standard deviation) and a Welch t test for each covariate and treated arm. Do not read single p-values as failures: with many covariates a few will be below .05. The <b>joint test</b> asks whether the covariates together predict assignment (F test of the regression of the arm on the covariates), with a randomization p-value from permuting the assignment (within blocks).</p>"
+msgstr "<h4>バランス</h4><p>割り当てがランダムなら、ベースラインの共変量は、偶然によってしか違わないはずです。表には、群ごとの平均、標準化差（差をプールした標準偏差で割った値）、共変量と処置群ごとのWelchのt検定を示します。個々のp値を、失敗の印と読まないでください。共変量が多ければ、いくつかは.05を下回ります。<b>結合検定</b>は、共変量がそろって割り当てを予測するか（群を共変量に回帰したF検定）を調べ、割り当てを（ブロックの中で）並べ替えて求めたランダム化のp値も示します。</p>"
+
+#: guide
+msgid "<h4>Attrition</h4><p>Add the outcome to see how many units have it. Different response rates by group (differential attrition) can bias the estimates even in a randomized trial. The second test asks whether the covariates predict response differently across groups (arm by covariate interactions). The analysis <i>Bounds under Attrition</i> gives Lee bounds for the effect when outcomes are missing.</p>"
+msgstr "<h4>脱落</h4><p>結果変数を加えると、結果変数がある個体の数が分かります。群ごとに回答率が違う（差のある脱落）と、ランダム化試験でも、推定値に偏りが生じることがあります。2つ目の検定は、共変量が、群によって回答の予測のされ方が違うか（処置群と共変量の交互作用）を調べます。結果変数が欠測しているときの効果のLee境界は、分析<i>脱落のもとでの境界</i>で求められます。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Balance tests do not prove that randomization worked and cannot detect unobserved imbalance. Standardised differences of binary covariates use the sample variances of the two groups.</p>"
+msgstr "<h4>限界</h4><p>バランスの検定は、ランダム化がうまくいったことを証明せず、観測されない不均衡は検出できません。2値の共変量の標準化差には、2つの群の標本分散を使います。</p>"
+
+#: guide
+msgid "Field"
+msgstr "項目"
+
+#: guide
+msgid "Set to"
+msgstr "設定値"
+
+#: guide
+msgid "Dataset"
+msgstr "データセット"
+
+#: guide
+msgid "Block"
+msgstr "ブロック"
+
+#: guide
+msgid "Covariates"
+msgstr "共変量"
+
+#: guide
+msgid "Methods"
+msgstr "手法"
+
+#: guide
+msgid "Lowest and highest possible outcome"
+msgstr "結果変数の取りうる最小値と最大値"
+
+#: guide
+msgid "Subgroup variables"
+msgstr "サブグループの変数"
+
+#: guide
+msgid "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Experiments Family; the library lists each data set by the bold name below.</i></p>"
+msgstr "<p><i>サンプルデータは、ファイル ＞ 開く ＞ データライブラリ ＞ Experiments Family から開きます。ライブラリでは、各データセットが下の太字の名前で並んでいます。</i></p>"
+

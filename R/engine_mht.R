@@ -1,10 +1,11 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Multiple outcomes: adjustment of the p-values of the treatment effects for the number of outcomes tested.
 # Bonferroni, Sidak, Holm, Hochberg, Benjamini-Hochberg and Benjamini-Yekutieli from the p-values; Westfall-Young
 # step-down (min-p and max-t, by permuting the treatment) and Romano-Wolf step-down (studentised bootstrap), which use the
 # dependence between the outcomes. Base R only. Compared with stats::p.adjust, a brute-force version with lm(), and Stata wyoung and rwolf.
 
-ex_mht_methods <- c(bonferroni = "Bonferroni", sidak = "Sidak", holm = "Holm", hochberg = "Hochberg", bh = "Benjamini-Hochberg (FDR)", by = "Benjamini-Yekutieli (FDR)",
-                    wy_minp = "Westfall-Young step-down (min-p)", wy_maxt = "Westfall-Young step-down (max-t)", rw = "Romano-Wolf step-down (bootstrap)")
+ex_mht_methods <- c(bonferroni = xl("Bonferroni"), sidak = xl("Sidak"), holm = xl("Holm"), hochberg = xl("Hochberg"), bh = xl("Benjamini-Hochberg (FDR)"), by = xl("Benjamini-Yekutieli (FDR)"),
+                    wy_minp = xl("Westfall-Young step-down (min-p)"), wy_maxt = xl("Westfall-Young step-down (max-t)"), rw = xl("Romano-Wolf step-down (bootstrap)"))
 
 # Treatment effect on each column of Y after removing the controls Z (matrix incl. intercept): by the Frisch-Waugh theorem the
 # coefficient and the classical t statistic of the treatment in the regression of the outcome on treatment and controls.
@@ -27,9 +28,9 @@ ex_mht <- function(Y, d, Z = NULL, block = NULL, methods = c("bonferroni", "holm
     ok <- stats::complete.cases(Y, d, if (!is.null(Z)) Z, if (!is.null(block)) block)
     Y <- as.matrix(Y)[ok, , drop = FALSE]; d <- as.numeric(d[ok]); if (!is.null(Z)) Z <- as.matrix(Z)[ok, , drop = FALSE]; if (!is.null(block)) block <- block[ok]
     n <- nrow(Y); m <- ncol(Y)
-    if (m < 2) stop("Select at least two outcomes.", call. = FALSE)
-    if (!all(d %in% c(0, 1))) stop("The treatment must be 0/1.", call. = FALSE)
-    if (sum(d) < 3 || sum(1 - d) < 3) stop("Each group needs at least three observations.", call. = FALSE)
+    if (m < 2) stop(xl("Select at least two outcomes."), call. = FALSE)
+    if (!all(d %in% c(0, 1))) stop(xl("The treatment must be 0/1."), call. = FALSE)
+    if (sum(d) < 3 || sum(1 - d) < 3) stop(xl("Each group needs at least three observations."), call. = FALSE)
     cols <- list(matrix(1, n, 1))
     if (!is.null(Z) && ncol(Z) > 0) cols <- c(cols, list(Z))
     if (!is.null(block)) { blk <- factor(block); B <- stats::model.matrix(~ blk)[, -1, drop = FALSE]; if (ncol(B)) cols <- c(cols, list(B)) }

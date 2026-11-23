@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Lee (2009) trimming bounds for the effect of a randomized treatment when the outcome is observed only for some units.
 # Monotonicity: the treatment moves selection (having an observed outcome) in one direction for everybody. The group with the higher
 # response rate contains units that would not have responded in the other group; trimming the share q of its observed outcomes
@@ -60,12 +61,12 @@ ex_lee <- function(y, d, cell = NULL, direction = c("auto", "up", "down"), level
     direction <- match.arg(direction)
     ok <- !is.na(d) & (if (!is.null(cell)) !is.na(cell) else TRUE)
     y <- y[ok]; d <- d[ok]; if (!is.null(cell)) cell <- droplevels(cell[ok])
-    if (sum(d == 1) < 2 || sum(d == 0) < 2) stop("Each group needs at least two units.", call. = FALSE)
+    if (sum(d == 1) < 2 || sum(d == 0) < 2) stop(xl("Each group needs at least two units."), call. = FALSE)
     s <- !is.na(y)
     p1 <- mean(s[d == 1]); p0 <- mean(s[d == 0])
-    if (sum(s[d == 1]) < 2 || sum(s[d == 0]) < 2) stop("Each group needs at least two units with an observed outcome.", call. = FALSE)
+    if (sum(s[d == 1]) < 2 || sum(s[d == 0]) < 2) stop(xl("Each group needs at least two units with an observed outcome."), call. = FALSE)
     dir <- if (direction == "auto") (if (p1 >= p0) "up" else "down") else direction
-    if ((dir == "up" && p1 < p0) || (dir == "down" && p1 > p0)) stop("The chosen direction of selection contradicts the observed response rates: the group that is trimmed must have the higher response rate.", call. = FALSE)
+    if ((dir == "up" && p1 < p0) || (dir == "down" && p1 > p0)) stop(xl("The chosen direction of selection contradicts the observed response rates: the group that is trimmed must have the higher response rate."), call. = FALSE)
     est <- ex_lee_est(y, d, dir, cell)
     naive <- mean(y[s & d == 1]) - mean(y[s & d == 0])
     set.seed(seed)

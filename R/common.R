@@ -13,11 +13,11 @@ ex_show_text <- function(results, opts, key) {
 ex_arm <- function(x, control = "") {
     f <- if (is.factor(x)) droplevels(x) else factor(x, levels = sort(unique(x[!is.na(x)])))
     lv <- levels(f)
-    if (length(lv) < 2) stop("The treatment needs at least two groups.", call. = FALSE)
-    if (length(lv) > 12) stop("The treatment has more than 12 groups.", call. = FALSE)
+    if (length(lv) < 2) stop(xl("The treatment needs at least two groups."), call. = FALSE)
+    if (length(lv) > 12) stop(xl("The treatment has more than 12 groups."), call. = FALSE)
     control <- trimws(control %||% "")
     if (nzchar(control)) {
-        if (!control %in% lv) stop(sprintf("The control group value '%s' is not among the treatment values (%s).", control, paste(lv, collapse = ", ")), call. = FALSE)
+        if (!control %in% lv) stop(sprintf(xl("The control group value '%s' is not among the treatment values (%s)."), control, paste(lv, collapse = ", ")), call. = FALSE)
         f <- stats::relevel(f, ref = control)
     }
     f
@@ -25,9 +25,9 @@ ex_arm <- function(x, control = "") {
 `%||%` <- function(a, b) if (is.null(a)) b else a
 
 ex_num <- function(v, label) {
-    if (is.factor(v)) stop(sprintf("The %s must be a numeric variable (set its type to Continuous in the Data tab).", label), call. = FALSE)
+    if (is.factor(v)) stop(sprintf(xl("The %s must be a numeric variable (set its type to Continuous in the Data tab)."), label), call. = FALSE)
     out <- as.numeric(v)
-    if (any(is.infinite(out), na.rm = TRUE)) stop(sprintf("The %s has infinite values.", label), call. = FALSE)
+    if (any(is.infinite(out), na.rm = TRUE)) stop(sprintf(xl("The %s has infinite values."), label), call. = FALSE)
     out
 }
 
@@ -42,8 +42,8 @@ ex_covmat <- function(data, covs) {
 
 # Rows with every needed variable present; returns outcome, arm, covariates, block and cluster for those rows.
 ex_prepare <- function(data, outcome, treat, control, covs = NULL, block = NULL, cluster = NULL) {
-    if (is.null(outcome) || is.null(treat)) stop("Select an outcome and a treatment.", call. = FALSE)
-    if (length(intersect(covs, c(outcome, treat, block, cluster)))) stop("A variable can sit in one box only.", call. = FALSE)
+    if (is.null(outcome) || is.null(treat)) stop(xl("Select an outcome and a treatment."), call. = FALSE)
+    if (length(intersect(covs, c(outcome, treat, block, cluster)))) stop(xl("A variable can sit in one box only."), call. = FALSE)
     arm <- ex_arm(data[[treat]], control)
     y <- ex_num(data[[outcome]], "outcome")
     X <- ex_covmat(data, covs)
@@ -51,12 +51,26 @@ ex_prepare <- function(data, outcome, treat, control, covs = NULL, block = NULL,
     cl <- if (!is.null(cluster)) factor(data[[cluster]]) else NULL
     ok <- stats::complete.cases(y, arm, if (!is.null(X)) X, bl, cl)
     n_drop <- sum(!ok)
-    if (sum(ok) < 10) stop("Fewer than 10 complete observations.", call. = FALSE)
+    if (sum(ok) < 10) stop(xl("Fewer than 10 complete observations."), call. = FALSE)
     arm <- droplevels(arm[ok])
-    if (nlevels(arm) < 2) stop("The treatment needs at least two groups among the complete observations.", call. = FALSE)
+    if (nlevels(arm) < 2) stop(xl("The treatment needs at least two groups among the complete observations."), call. = FALSE)
     list(y = y[ok], arm = arm, X = if (!is.null(X)) X[ok, , drop = FALSE] else NULL, block = if (!is.null(bl)) droplevels(bl[ok]) else NULL,
          cluster = if (!is.null(cl)) droplevels(cl[ok]) else NULL, n = sum(ok), n_drop = n_drop)
 }
 
 # Drop the missing (NA or NaN) numeric entries of a row so that jamovi shows the empty cell (a dot) instead of the text "NaN".
 nonan <- function(v) v[!vapply(v, function(x) length(x) == 1L && is.numeric(x) && is.na(x), logical(1))]
+
+
+# ---- translation of strings built in R code -----------------------------------------------
+# jmvcore::. () only works inside an R6 method; the helpers of this module are plain functions,
+# so every analysis entry point and plot method stores a translator here first (ex_tr_set(self)).
+.ex_i18n <- new.env()
+ex_tr_set <- function(self) {
+    .ex_i18n$f <- function(text) tryCatch(self$options$translate(text), error = function(e) text)
+    invisible(NULL)
+}
+xl <- function(text) {
+    f <- .ex_i18n$f
+    if (is.null(f)) text else f(text)
+}

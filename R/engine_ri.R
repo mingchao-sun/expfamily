@@ -1,9 +1,10 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Randomization (Fisher) inference for a two-group comparison: p-values under the sharp null of no effect for any unit,
 # for complete, blocked and cluster randomization, by exact enumeration of the randomizations or by simulation, and a
 # confidence interval for a constant additive effect by test inversion. Base R only. Checked against ri2 and randomizr.
 # Test statistics: difference in means, difference in mean ranks (Wilcoxon) and the studentised (Welch) t statistic.
 
-ex_ri_stats <- c(diff = "Difference in means", rank = "Difference in mean ranks", tstat = "Studentised difference (Welch t)")
+ex_ri_stats <- c(diff = xl("Difference in means"), rank = xl("Difference in mean ranks"), tstat = xl("Studentised difference (Welch t)"))
 
 # Statistic of every column of Tmat (n x R matrix of 0/1 treatment indicators) for the outcome y.
 ex_ri_stat <- function(y, Tmat, stat) {
@@ -58,22 +59,22 @@ ex_ri <- function(y, treat, block = NULL, cluster = NULL, stat = "diff", sims = 
     keepi <- stats::complete.cases(y, treat, if (!is.null(block)) block, if (!is.null(cluster)) cluster)
     y <- y[keepi]; treat <- treat[keepi]
     if (!is.null(block)) block <- block[keepi]; if (!is.null(cluster)) cluster <- cluster[keepi]
-    if (!all(treat %in% c(0, 1))) stop("The treatment must be 0/1.", call. = FALSE)
-    if (sum(treat) < 2 || sum(1 - treat) < 2) stop("Each group needs at least two units.", call. = FALSE)
+    if (!all(treat %in% c(0, 1))) stop(xl("The treatment must be 0/1."), call. = FALSE)
+    if (sum(treat) < 2 || sum(1 - treat) < 2) stop(xl("Each group needs at least two units."), call. = FALSE)
     n <- length(y)
     if (is.null(cluster)) { cl <- seq_len(n); u_treat <- treat; u_block <- if (is.null(block)) rep(1, n) else block }
     else {
         cl <- match(cluster, unique(cluster))
         tc <- tapply(treat, cl, function(z) length(unique(z)))
-        if (any(tc > 1)) stop("The treatment varies within a cluster; with clusters it must be assigned to whole clusters.", call. = FALSE)
+        if (any(tc > 1)) stop(xl("The treatment varies within a cluster; with clusters it must be assigned to whole clusters."), call. = FALSE)
         u_treat <- as.numeric(tapply(treat, cl, `[`, 1))
         if (is.null(block)) u_block <- rep(1, length(u_treat))
         else {
             bc <- tapply(as.character(block), cl, function(z) length(unique(z)))
-            if (any(bc > 1)) stop("The block varies within a cluster.", call. = FALSE)
+            if (any(bc > 1)) stop(xl("The block varies within a cluster."), call. = FALSE)
             u_block <- as.character(tapply(as.character(block), cl, `[`, 1))
         }
-        if (sum(u_treat) < 2 || sum(1 - u_treat) < 2) stop("Each group needs at least two clusters.", call. = FALSE)
+        if (sum(u_treat) < 2 || sum(1 - u_treat) < 2) stop(xl("Each group needs at least two clusters."), call. = FALSE)
     }
     dr <- ex_ri_draws(u_treat, u_block, sims, exact_max, seed)
     obs <- ex_ri_stat(y, matrix(treat, ncol = 1), stat)

@@ -1,0 +1,2466 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0
+"
+"Content-Type: text/plain; charset=utf-8
+"
+"Content-Transfer-Encoding: 8bit
+"
+"POT-Creation-Date: 2026-11-23 00:00:00+0900
+"
+"Plural-Forms: nplurals=2; plural=(n!=1);
+"
+"Language: zh_Hans
+"
+
+#: package/datasets/Simulatedsmallexperiment.description
+msgid "12 units, 6 treated and 6 control: id, group, y. Small enough to enumerate all 924 randomizations. Use for Randomization Inference."
+msgstr "12 个个体（处理 6、控制 6）：id、group、y。规模小到可以枚举全部 924 种随机化。用于“随机化推断”。"
+
+#: exsub/options/adjust.title
+msgid "Adjust p-values for the number of subgroups"
+msgstr "按子群个数调整 p 值"
+
+#: exsub/results/eff.columns.title
+#: exsub/results/inter.columns.title
+msgid "Adjusted p"
+msgstr "调整后的 p 值"
+
+#: exmht/results/res.title
+msgid "Adjusted p-values"
+msgstr "调整后的 p 值"
+
+#: package/analyses/exmht.menuSubtitle
+#: exmht/options.menuSubtitle
+msgid "Adjusted p-values for several outcomes"
+msgstr "多个结果变量的调整后 p 值"
+
+#: exmht/ui[1].label
+msgid "Adjustment methods"
+msgstr "调整方法"
+
+#: package.description
+msgid "Analysis of randomized experiments: treatment effects with regression adjustment (Lin) and cluster-robust inference, randomization inference, adjusted p-values for several outcomes (Holm, Westfall-Young, Romano-Wolf), power and sample size, balance and attrition checks, and Lee bounds for the effect when outcomes are missing."
+msgstr "随机化实验的分析：带回归调整（Lin）和聚类稳健推断的处理效应、随机化推断、多个结果变量的调整后 p 值（Holm、Westfall-Young、Romano-Wolf）、检验功效与样本量、平衡与样本流失检查，以及结果缺失时效应的 Lee 边界。"
+
+#: exbounds/results/res.columns.title
+#: exbounds/results/means.columns.title
+msgid "Assumptions"
+msgstr "假设"
+
+#: exfact/options/se/auto.title
+#: exsub/options/se/auto.title
+msgid "Automatic: HC2, or CR1 with clusters"
+msgstr "自动：HC2，有聚类时用 CR1"
+
+#: exeffect/options/se/auto.title
+msgid "Automatic: HC2, or CR2 with clusters"
+msgstr "自动：HC2，有聚类时用 CR2"
+
+#: package/analyses/exbalance.title
+#: package/analyses/exbalance.menuTitle
+#: exbalance/options.title
+#: exbalance/options.menuTitle
+#: exbalance/ui.title
+#: exbalance/results.title
+msgid "Balance and Attrition"
+msgstr "平衡与样本流失"
+
+#: package/analyses/exbalance.menuSubtitle
+#: exbalance/options.menuSubtitle
+msgid "Baseline balance, joint test and attrition"
+msgstr "基线平衡、联合检验与样本流失"
+
+#: exbalance/results/bal.title
+msgid "Baseline covariates by group"
+msgstr "各组的基线协变量"
+
+#: exmht/options/bh.title
+msgid "Benjamini-Hochberg (false discovery rate)"
+msgstr "Benjamini-Hochberg（错误发现率）"
+
+#: exmht/options/by.title
+msgid "Benjamini-Yekutieli (false discovery rate)"
+msgstr "Benjamini-Yekutieli（错误发现率）"
+
+#: exbalance/options/block.title
+#: exbalance/ui[0][2].label
+#: exeffect/options/block.title
+#: exeffect/ui[0][3].label
+#: exfact/options/block.title
+#: exfact/ui[0][4].label
+#: exmht/options/block.title
+#: exmht/ui[0][3].label
+#: exri/options/block.title
+#: exri/ui[0][2].label
+#: exsub/options/block.title
+#: exsub/ui[0][4].label
+msgid "Block (randomization strata)"
+msgstr "区组（随机化分层）"
+
+#: exbounds/options/nboot.title
+#: exbounds/ui[2]/nboot.label
+#: exlee/options/nboot.title
+#: exlee/ui[1]/nboot.label
+msgid "Bootstrap samples"
+msgstr "自助法样本数"
+
+#: exmht/options/nboot.title
+#: exmht/ui[2]/nboot.label
+msgid "Bootstrap samples (Romano-Wolf)"
+msgstr "自助法样本数（Romano-Wolf）"
+
+#: exbounds/results/means.title
+msgid "Bounds on the average potential outcomes"
+msgstr "平均潜在结果的边界"
+
+#: exbounds/results/res.title
+#: exbounds/results/bndPlot.title
+msgid "Bounds on the average treatment effect"
+msgstr "平均处理效应的边界"
+
+#: exbounds/options/plot.title
+msgid "Bounds plot"
+msgstr "边界图"
+
+#: package/analyses/exlee.title
+#: package/analyses/exlee.menuTitle
+#: exlee/options.title
+#: exlee/options.menuTitle
+#: exlee/ui.title
+#: exlee/results.title
+msgid "Bounds under Attrition"
+msgstr "样本流失下的边界"
+
+#: expower/options/mode.title
+msgid "Calculate"
+msgstr "计算内容"
+
+#: exfact/results/cells.title
+msgid "Cell means"
+msgstr "各单元格的均值"
+
+#: exbounds/results/res.columns.title
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exlee/results/res.columns.title
+#: exri/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "CI lower"
+msgstr "置信区间下限"
+
+#: exbounds/results/res.columns.title
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exlee/results/res.columns.title
+#: exri/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "CI upper"
+msgstr "置信区间上限"
+
+#: exeffect/options/se/classical.title
+#: exfact/options/se/classical.title
+#: exsub/options/se/classical.title
+msgid "Classical"
+msgstr "经典"
+
+#: exeffect/options/cluster.title
+#: exeffect/ui[0][4].label
+#: exfact/options/cluster.title
+#: exfact/ui[0][5].label
+#: exri/options/cluster.title
+#: exri/ui[0][3].label
+#: exsub/options/cluster.title
+#: exsub/ui[0][5].label
+msgid "Cluster"
+msgstr "聚类"
+
+#: expower/ui[0][1].label
+msgid "Cluster (for the correlation)"
+msgstr "聚类（用于计算相关）"
+
+#: expower/options/dataCluster.title
+msgid "Cluster (to take the correlation from)"
+msgstr "聚类（取其相关）"
+
+#: exfact/options/se/cr1.title
+#: exsub/options/se/cr1.title
+msgid "Cluster CR1"
+msgstr "聚类 CR1"
+
+#: exeffect/options/se/cr1.title
+msgid "Cluster CR1 (as Stata cluster)"
+msgstr "聚类 CR1（与 Stata 的 cluster 相同）"
+
+#: exeffect/options/se/cr2.title
+msgid "Cluster CR2 (Bell-McCaffrey)"
+msgstr "聚类 CR2（Bell-McCaffrey）"
+
+#: expower/options/design/cluster.title
+#: expower/ui[2].label
+msgid "Cluster randomization"
+msgstr "整群随机化"
+
+#: expower/options/cv.title
+#: expower/ui[2]/cv.label
+msgid "Coefficient of variation of the cluster sizes"
+msgstr "聚类规模的变异系数"
+
+#: exri/results/res.columns.title
+msgid "Comparison"
+msgstr "比较"
+
+#: exri/options/ci.title
+msgid "Confidence interval for a constant effect"
+msgstr "常数效应的置信区间"
+
+#: exbounds/options/level.title
+#: exbounds/ui[2]/level.label
+#: exeffect/options/level.title
+#: exeffect/ui[1]/level.label
+#: exfact/options/level.title
+#: exfact/ui[1]/level.label
+#: exlee/options/level.title
+#: exlee/ui[1]/level.label
+#: exri/options/level.title
+#: exri/ui[1]/level.label
+#: exsub/options/level.title
+#: exsub/ui[1]/level.label
+msgid "Confidence level (%)"
+msgstr "置信水平（%）"
+
+#: exsub/results/eff.columns.title
+msgid "Control"
+msgstr "控制组"
+
+#: exbalance/ui[1]/control.label
+#: exbounds/ui[2]/control.label
+#: exeffect/ui[1]/control.label
+#: exlee/ui[1]/control.label
+#: exmht/ui[2]/control.label
+#: exri/ui[1]/control.label
+#: exsub/ui[1]/control.label
+msgid "Control group value"
+msgstr "控制组取值"
+
+#: exbalance/options/control.title
+#: exbounds/options/control.title
+#: exeffect/options/control.title
+#: exlee/options/control.title
+#: exmht/options/control.title
+#: exri/options/control.title
+#: exsub/options/control.title
+msgid "Control group value (blank = the first)"
+msgstr "控制组取值（留空 = 第一个值）"
+
+#: exfact/ui[1]/controlA.label
+msgid "Control level of A"
+msgstr "A 的控制水平"
+
+#: exfact/options/controlA.title
+msgid "Control level of A (blank = the first)"
+msgstr "A 的控制水平（留空 = 第一个值）"
+
+#: exfact/ui[1]/controlB.label
+msgid "Control level of B"
+msgstr "B 的控制水平"
+
+#: exfact/options/controlB.title
+msgid "Control level of B (blank = the first)"
+msgstr "B 的控制水平（留空 = 第一个值）"
+
+#: exbalance/results/bal.columns.title
+msgid "Control mean"
+msgstr "控制组均值"
+
+#: exbounds/results/means.columns.title
+msgid "Control: lower"
+msgstr "控制组：下限"
+
+#: exbounds/results/means.columns.title
+msgid "Control: upper"
+msgstr "控制组：上限"
+
+#: exbalance/results/bal.columns.title
+msgid "Covariate"
+msgstr "协变量"
+
+#: exbalance/options/covs.title
+#: exbalance/ui[0][1].label
+#: exeffect/options/covs.title
+#: exeffect/ui[0][2].label
+#: exfact/options/covs.title
+#: exfact/ui[0][3].label
+#: exmht/options/covs.title
+#: exmht/ui[0][2].label
+#: exsub/options/covs.title
+#: exsub/ui[0][3].label
+msgid "Covariates (baseline)"
+msgstr "协变量（基线）"
+
+#: expower/ui[0][2].label
+msgid "Covariates (for R2)"
+msgstr "协变量（用于计算 R2）"
+
+#: expower/options/dataCovs.title
+msgid "Covariates (to take R2 from)"
+msgstr "协变量（取其 R2）"
+
+#: exeffect/options/method/adjust.title
+msgid "Covariates added (regression adjustment)"
+msgstr "加入协变量（回归调整）"
+
+#: exsub/options/method/adjust.title
+msgid "Covariates and blocks added"
+msgstr "加入协变量和区组"
+
+#: exeffect/options/method/lin.title
+msgid "Covariates interacted with the arms (Lin)"
+msgstr "协变量与各处理组交互（Lin）"
+
+#: exlee/ui[0][2].label
+msgid "Covariates to tighten the bounds"
+msgstr "用于收紧边界的协变量"
+
+#: exlee/options/tight.title
+msgid "Covariates to tighten the bounds (categorical)"
+msgstr "用于收紧边界的协变量（分类）"
+
+#: exbalance/options/showGuide.title
+#: exbalance/ui[2]/showGuide.label
+#: exbalance/results/guide.title
+#: exbounds/options/showGuide.title
+#: exbounds/ui[3]/showGuide.label
+#: exbounds/results/guide.title
+#: exeffect/options/showGuide.title
+#: exeffect/ui[2]/showGuide.label
+#: exeffect/results/guide.title
+#: exfact/options/showGuide.title
+#: exfact/ui[2]/showGuide.label
+#: exfact/results/guide.title
+#: exlee/options/showGuide.title
+#: exlee/ui[2]/showGuide.label
+#: exlee/results/guide.title
+#: exmht/options/showGuide.title
+#: exmht/ui[3]/showGuide.label
+#: exmht/results/guide.title
+#: expower/options/showGuide.title
+#: expower/ui[4]/showGuide.label
+#: expower/results/guide.title
+#: exri/options/showGuide.title
+#: exri/ui[2]/showGuide.label
+#: exri/results/guide.title
+#: exsub/options/showGuide.title
+#: exsub/ui[2]/showGuide.label
+#: exsub/results/guide.title
+msgid "Data and setup guide"
+msgstr "数据与设置指南"
+
+#: exlee/options/direction/auto.title
+msgid "Decided by the response rates"
+msgstr "由回应率决定"
+
+#: expower/options/design.title
+#: expower/ui[1].label
+msgid "Design"
+msgstr "设计"
+
+#: exbalance/results/bal.columns.title
+msgid "Difference"
+msgstr "差异"
+
+#: exbalance/results/att.columns.title
+msgid "Difference from control"
+msgstr "与控制组之差"
+
+#: exri/options/stat/rank.title
+msgid "Difference in mean ranks"
+msgstr "平均秩之差"
+
+#: exeffect/options/method/diff.title
+#: exri/options/stat/diff.title
+#: exsub/options/method/diff.title
+msgid "Difference in means"
+msgstr "均值之差"
+
+#: package/analyses/exeffect.menuSubtitle
+#: exeffect/options.menuSubtitle
+msgid "Difference in means, covariate adjustment, blocks and clusters"
+msgstr "均值之差、协变量调整、区组与聚类"
+
+#: exri/results/riPlot.title
+msgid "Distribution of the statistic under the sharp null"
+msgstr "精确原假设下统计量的分布"
+
+#: exri/options/plot.title
+msgid "Distribution plot"
+msgstr "分布图"
+
+#: exbalance/results/attj.title
+msgid "Do covariates predict response differently across groups"
+msgstr "协变量对回应的预测作用在各组之间是否不同"
+
+#: exsub/results/inter.title
+msgid "Does the effect differ between the subgroups of a variable? (treatment x subgroup)"
+msgstr "效应在某个变量的各子群之间是否不同？（处理 × 子群）"
+
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exmht/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "Effect"
+msgstr "效应"
+
+#: exeffect/results/est.columns.title
+msgid "Effect in control SDs"
+msgstr "效应（以控制组标准差为单位）"
+
+#: exsub/results/overall.title
+msgid "Effect in the whole sample"
+msgstr "整个样本中的效应"
+
+#: exfact/results/ign.title
+msgid "Effect of each factor ignoring the other"
+msgstr "忽略另一因素时各因素的效应"
+
+#: exeffect/results/est.title
+msgid "Effect of each treatment against the control"
+msgstr "各处理相对于控制组的效应"
+
+#: exlee/results/res.title
+msgid "Effect of the treatment"
+msgstr "处理的效应"
+
+#: exlee/options/direction.title
+msgid "Effect of the treatment on response"
+msgstr "处理对回应的效应"
+
+#: expower/options/effect.title
+#: expower/ui[1]/effect.label
+msgid "Effect to detect (outcome units)"
+msgstr "要检测的效应（结果变量的单位）"
+
+#: exri/options/exactMax.title
+#: exri/ui[1]/exactMax.label
+msgid "Enumerate all randomizations up to"
+msgstr "枚举全部随机化的上限"
+
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+msgid "Estimate"
+msgstr "估计值"
+
+#: exbalance/ui[1].label
+#: exbounds/ui[2].label
+#: exeffect/ui[1].label
+#: exfact/ui[1].label
+#: exlee/ui[1].label
+#: exmht/ui[2].label
+#: exri/ui[1].label
+#: exsub/ui[1].label
+msgid "Estimation"
+msgstr "估计"
+
+#: exeffect/options/method.title
+msgid "Estimator"
+msgstr "估计量"
+
+#: exsub/options/method.title
+msgid "Estimator in each subgroup"
+msgstr "各子群中的估计量"
+
+#: package/analyses/exri.menuSubtitle
+#: exri/options.menuSubtitle
+msgid "Exact and simulated p-values under the sharp null"
+msgstr "精确原假设下的精确 p 值和模拟 p 值"
+
+#: package/analyses/exeffect.menuGroup
+#: package/analyses/exri.menuGroup
+#: package/analyses/exmht.menuGroup
+#: package/analyses/expower.menuGroup
+#: package/analyses/exbalance.menuGroup
+#: package/analyses/exlee.menuGroup
+#: package/analyses/exfact.menuGroup
+#: package/analyses/exsub.menuGroup
+#: package/analyses/exbounds.menuGroup
+#: exbalance/options.menuGroup
+#: exbounds/options.menuGroup
+#: exeffect/options.menuGroup
+#: exfact/options.menuGroup
+#: exlee/options.menuGroup
+#: exmht/options.menuGroup
+#: expower/options.menuGroup
+#: exri/options.menuGroup
+#: exsub/options.menuGroup
+msgid "Experiments"
+msgstr "实验"
+
+#: package.title
+msgid "Experiments Family"
+msgstr "实验家族"
+
+#: exfact/results/cells.columns.title
+msgid "Factor A"
+msgstr "因素 A"
+
+#: exfact/options/factorA.title
+#: exfact/ui[0][1].label
+msgid "Factor A (treatment 1)"
+msgstr "因素 A（处理 1）"
+
+#: exfact/results/cells.columns.title
+msgid "Factor B"
+msgstr "因素 B"
+
+#: exfact/options/factorB.title
+#: exfact/ui[0][2].label
+msgid "Factor B (treatment 2)"
+msgstr "因素 B（处理 2）"
+
+#: package/analyses/exfact.title
+#: package/analyses/exfact.menuTitle
+#: exfact/options.title
+#: exfact/options.menuTitle
+#: exfact/ui.title
+#: exfact/results.title
+msgid "Factorial Design"
+msgstr "析因设计"
+
+#: exbalance/options/flag.title
+#: exbalance/ui[1]/flag.label
+msgid "Flag standardised differences above"
+msgstr "标准化差异超过此值时标出"
+
+#: exsub/options/plot.title
+msgid "Forest plot"
+msgstr "森林图"
+
+#: exbalance/results/att.columns.title
+#: exeffect/results/desc.columns.title
+#: exlee/results/sel.columns.title
+msgid "Group"
+msgstr "分组"
+
+#: exbounds/ui[1]/ymax.label
+msgid "Highest possible outcome"
+msgstr "结果变量可能的最大值"
+
+#: exbounds/options/ymax.title
+msgid "Highest possible outcome (blank = highest observed)"
+msgstr "结果变量可能的最大值（留空 = 观测到的最大值）"
+
+#: exri/options/tau.title
+#: exri/ui[1]/tau.label
+msgid "Hypothesised constant effect"
+msgstr "假设的常数效应"
+
+#: expower/options/design/indiv.title
+msgid "Individual randomization"
+msgstr "个体随机化"
+
+#: expower/results/inputs.title
+msgid "Inputs used"
+msgstr "所用的输入值"
+
+#: exfact/results/inter.title
+msgid "Interaction: does the effect of one factor depend on the other?"
+msgstr "交互作用：一个因素的效应是否取决于另一个因素？"
+
+#: expower/options/rho.title
+#: expower/ui[2]/rho.label
+msgid "Intracluster correlation"
+msgstr "组内相关"
+
+#: exbalance/results/joint.title
+msgid "Joint test of balance"
+msgstr "平衡的联合检验"
+
+#: package/analyses/exlee.menuSubtitle
+#: exlee/options.menuSubtitle
+msgid "Lee (2009) trimming bounds when outcomes are missing"
+msgstr "Lee (2009) 修剪边界：结果缺失时"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Lower bound"
+msgstr "下界"
+
+#: exbounds/ui[1]/ymin.label
+msgid "Lowest possible outcome"
+msgstr "结果变量可能的最小值"
+
+#: exbounds/options/ymin.title
+msgid "Lowest possible outcome (blank = lowest observed)"
+msgstr "结果变量可能的最小值（留空 = 观测到的最小值）"
+
+#: exfact/results/main.title
+msgid "Main effects (averaged over the other factor, equal weights)"
+msgstr "主效应（对另一因素取平均，权重相等）"
+
+#: package/analyses/exbounds.menuSubtitle
+#: exbounds/options.menuSubtitle
+msgid "Manski bounds on the average effect without or with weak assumptions"
+msgstr "无假设或弱假设下平均效应的 Manski 边界"
+
+#: exeffect/results/desc.columns.title
+#: exfact/results/cells.columns.title
+msgid "Mean"
+msgstr "均值"
+
+#: exlee/results/sel.columns.title
+msgid "Mean of the observed"
+msgstr "已观测值的均值"
+
+#: exri/results/res.columns.title
+msgid "Method"
+msgstr "方法"
+
+#: exbalance/options/showHelp.title
+#: exbalance/ui[2]/showHelp.label
+#: exbalance/results/helpText.title
+#: exbounds/options/showHelp.title
+#: exbounds/ui[3]/showHelp.label
+#: exbounds/results/helpText.title
+#: exeffect/options/showHelp.title
+#: exeffect/ui[2]/showHelp.label
+#: exeffect/results/helpText.title
+#: exfact/options/showHelp.title
+#: exfact/ui[2]/showHelp.label
+#: exfact/results/helpText.title
+#: exlee/options/showHelp.title
+#: exlee/ui[2]/showHelp.label
+#: exlee/results/helpText.title
+#: exmht/options/showHelp.title
+#: exmht/ui[3]/showHelp.label
+#: exmht/results/helpText.title
+#: expower/options/showHelp.title
+#: expower/ui[4]/showHelp.label
+#: expower/results/helpText.title
+#: exri/options/showHelp.title
+#: exri/ui[2]/showHelp.label
+#: exri/results/helpText.title
+#: exsub/options/showHelp.title
+#: exsub/ui[2]/showHelp.label
+#: exsub/results/helpText.title
+msgid "Method notes"
+msgstr "方法说明"
+
+#: expower/options/mode/mde.title
+msgid "Minimum detectable effect"
+msgstr "最小可检测效应"
+
+#: package/analyses/exmht.title
+#: package/analyses/exmht.menuTitle
+#: exmht/options.title
+#: exmht/options.menuTitle
+#: exmht/ui.title
+#: exmht/results.title
+msgid "Multiple Outcomes"
+msgstr "多个结果变量"
+
+#: exsub/options/adjust/none.title
+msgid "None"
+msgstr "无"
+
+#: exbalance/results/notes.title
+#: exbounds/results/notes.title
+#: exeffect/results/notes.title
+#: exfact/results/notes.title
+#: exlee/results/notes.title
+#: exmht/results/notes.title
+#: expower/results/notes.title
+#: exri/results/notes.title
+#: exsub/results/notes.title
+msgid "Notes"
+msgstr "说明"
+
+#: expower/options/ncov.title
+#: expower/ui[1]/ncov.label
+msgid "Number of covariates"
+msgstr "协变量个数"
+
+#: exri/options/sims.title
+#: exri/ui[1]/sims.label
+msgid "Number of simulated randomizations"
+msgstr "模拟的随机化次数"
+
+#: expower/options/sided/one.title
+msgid "One-sided"
+msgstr "单侧"
+
+#: exbounds/options/outcome.title
+#: exbounds/ui[0][0].label
+#: exeffect/options/outcome.title
+#: exeffect/ui[0][0].label
+#: exfact/options/outcome.title
+#: exfact/ui[0][0].label
+#: exmht/results/res.columns.title
+#: exri/options/outcome.title
+#: exri/ui[0][0].label
+#: exsub/options/outcome.title
+#: exsub/ui[0][0].label
+msgid "Outcome"
+msgstr "结果变量"
+
+#: exbalance/options/outcome.title
+#: exbalance/ui[0][3].label
+msgid "Outcome (for attrition)"
+msgstr "结果变量（用于样本流失）"
+
+#: expower/ui[0][0].label
+msgid "Outcome (for the standard deviation)"
+msgstr "结果变量（用于计算标准差）"
+
+#: exlee/options/outcome.title
+#: exlee/ui[0][0].label
+msgid "Outcome (missing = not observed)"
+msgstr "结果变量（缺失 = 未被观测到）"
+
+#: expower/options/dataOutcome.title
+msgid "Outcome (to take the standard deviation and correlation from)"
+msgstr "结果变量（取其标准差和相关）"
+
+#: exeffect/results/desc.title
+msgid "Outcome by group"
+msgstr "各组的结果变量"
+
+#: exbalance/results/att.columns.title
+#: exlee/results/sel.columns.title
+msgid "Outcome observed"
+msgstr "结果变量已被观测到"
+
+#: exmht/options/outcomes.title
+#: exmht/ui[0][0].label
+msgid "Outcomes"
+msgstr "结果变量"
+
+#: exbalance/ui[2].label
+#: exbounds/ui[3].label
+#: exeffect/ui[2].label
+#: exfact/ui[2].label
+#: exlee/ui[2].label
+#: exmht/ui[3].label
+#: expower/ui[4].label
+#: exri/ui[2].label
+#: exsub/ui[2].label
+msgid "Output"
+msgstr "输出"
+
+#: exbalance/results/joint.columns.title
+msgid "p (F test)"
+msgstr "p 值（F 检验）"
+
+#: exbalance/results/joint.columns.title
+msgid "p (randomization)"
+msgstr "p 值（随机化）"
+
+#: exri/results/res.columns.title
+msgid "p (treated larger)"
+msgstr "p 值（处理组更大）"
+
+#: exri/results/res.columns.title
+msgid "p (treated smaller)"
+msgstr "p 值（处理组更小）"
+
+#: exri/results/res.columns.title
+msgid "p (two-sided)"
+msgstr "p 值（双侧）"
+
+#: exbalance/results/bal.columns.title
+#: exbalance/results/att.columns.title
+msgid "p (Welch t)"
+msgstr "p 值（Welch t）"
+
+#: exmht/options/nperm.title
+#: exmht/ui[2]/nperm.label
+msgid "Permutations (Westfall-Young)"
+msgstr "排列次数（Westfall-Young）"
+
+#: exbalance/options/nperm.title
+#: exbalance/ui[1]/nperm.label
+msgid "Permutations for the joint test"
+msgstr "联合检验的排列次数"
+
+#: expower/ui[3].label
+msgid "Plot and data"
+msgstr "图与数据"
+
+#: expower/options/mode/power.title
+msgid "Power"
+msgstr "检验功效"
+
+#: expower/results/powPlot.title
+msgid "Power against the sample size"
+msgstr "检验功效随样本量的变化"
+
+#: package/analyses/expower.title
+#: package/analyses/expower.menuTitle
+#: expower/options.title
+#: expower/options.menuTitle
+#: expower/ui.title
+#: expower/results.title
+msgid "Power and Sample Size"
+msgstr "检验功效与样本量"
+
+#: expower/options/plot.title
+msgid "Power curve"
+msgstr "检验功效曲线"
+
+#: package/analyses/expower.menuSubtitle
+#: expower/options.menuSubtitle
+msgid "Power, minimum detectable effect and sample size"
+msgstr "检验功效、最小可检测效应和样本量"
+
+#: exbalance/options/seed.title
+#: exbalance/ui[1]/seed.label
+#: exbounds/options/seed.title
+#: exbounds/ui[2]/seed.label
+#: exlee/options/seed.title
+#: exlee/ui[1]/seed.label
+#: exmht/options/seed.title
+#: exmht/ui[2]/seed.label
+#: exri/options/seed.title
+#: exri/ui[1]/seed.label
+msgid "Random seed"
+msgstr "随机种子"
+
+#: package/analyses/exri.title
+#: package/analyses/exri.menuTitle
+#: exri/options.title
+#: exri/options.menuTitle
+#: exri/ui.title
+#: exri/results.title
+msgid "Randomization Inference"
+msgstr "随机化推断"
+
+#: exri/results/res.title
+msgid "Randomization test"
+msgstr "随机化检验"
+
+#: exri/results/res.columns.title
+msgid "Randomizations"
+msgstr "随机化次数"
+
+#: exlee/results/sel.title
+msgid "Response by group"
+msgstr "各组的回应"
+
+#: exbalance/results/att.title
+msgid "Response by group (outcome observed)"
+msgstr "各组的回应（结果变量已被观测到）"
+
+#: exbalance/results/att.columns.title
+#: exlee/results/sel.columns.title
+msgid "Response rate"
+msgstr "回应率"
+
+#: expower/results/res.title
+msgid "Result"
+msgstr "结果"
+
+#: exfact/options/se/hc1.title
+#: exsub/options/se/hc1.title
+msgid "Robust HC1"
+msgstr "稳健 HC1"
+
+#: exeffect/options/se/hc1.title
+msgid "Robust HC1 (as Stata robust)"
+msgstr "稳健 HC1（与 Stata 的 robust 相同）"
+
+#: exeffect/options/se/hc2.title
+#: exfact/options/se/hc2.title
+#: exsub/options/se/hc2.title
+msgid "Robust HC2"
+msgstr "稳健 HC2"
+
+#: exeffect/options/se/hc3.title
+#: exfact/options/se/hc3.title
+#: exsub/options/se/hc3.title
+msgid "Robust HC3"
+msgstr "稳健 HC3"
+
+#: exmht/options/rw.title
+msgid "Romano-Wolf step-down (bootstrap)"
+msgstr "Romano-Wolf 逐步下降法（自助法）"
+
+#: expower/options/mode/n.title
+msgid "Sample size"
+msgstr "样本量"
+
+#: expower/options/share.title
+#: expower/ui[1]/share.label
+msgid "Share assigned to treatment"
+msgstr "分配到处理的比例"
+
+#: expower/options/r2.title
+#: expower/ui[1]/r2.label
+msgid "Share of variance explained by covariates (R2)"
+msgstr "协变量所解释的方差比例（R2）"
+
+#: expower/options/alpha.title
+#: expower/ui[1]/alpha.label
+msgid "Significance level"
+msgstr "显著性水平"
+
+#: exmht/options/alpha.title
+#: exmht/ui[2]/alpha.label
+msgid "Significance level for the flags"
+msgstr "标出时使用的显著性水平"
+
+#: exfact/results/simple.title
+msgid "Simple effects (within each level of the other factor)"
+msgstr "简单效应（在另一因素的各个水平内）"
+
+#: package/datasets/Simulatedselectionintoaprogramme.description
+msgid "Simulated, 1,500 people: id, program (yes or no, chosen by the people) and employed (0/1). Monotone response and monotone selection hold by construction; the true average effect is 0.233. Use for Worst-Case Bounds with the situation \\\"Treatment not random\\\"."
+msgstr "模拟数据，1,500 人：id、program（yes 或 no，由本人选择）、employed（0/1）。单调处理反应和单调处理选择在构造上成立；真实平均效应为 0.233。把情形设为“处理不是随机的”，用于“最坏情形边界”。"
+
+#: package/datasets/Simulatedclusterrandomizedtrial.description
+msgid "Simulated, 40 schools of 25 students assigned to control or treated as whole schools: student, school, group, baseline, y. Intracluster correlation 0.11. Use for Treatment Effects (cluster-robust errors) and Power and Sample Size."
+msgstr "模拟数据，40 所学校，每校 25 名学生，以整所学校为单位分配到控制或处理：student、school、group、baseline、y。组内相关为 0.11。用于“处理效应”（聚类稳健误差）和“检验功效与样本量”。"
+
+#: package/datasets/Simulatedrandomizedtrial.description
+msgid "Simulated, 600 people randomized within 6 blocks to control, T1 or T2: id, block, arm, baseline covariates age, female, baseline and income, outcomes y1 to y4 (y1 effects 0.30 and 0.50 standard deviations) and endline (y1 missing for 71% of T2, 92% of control and 86% of T1: differential attrition). Use for Treatment Effects, Randomization Inference, Multiple Outcomes, Balance and Attrition, and Bounds under Attrition."
+msgstr "模拟数据，600 人，在 6 个区组内随机分配到控制、T1 或 T2：id、block、arm，基线协变量 age、female、baseline 和 income，结果变量 y1 至 y4（y1 的效应为 0.30 和 0.50 个标准差）以及终期（y1 在 T2 中缺失 71%，控制组 92%，T1 86%：存在差异性样本流失）。用于“处理效应”“随机化推断”“多个结果变量”“平衡与样本流失”和“样本流失下的边界”。"
+
+#: package/datasets/Simulatedsubgrouptrial.description
+msgid "Simulated, 800 people randomized to control or treated: id, arm, gender, agegroup, region, baseline and the outcome y. The effect is 0.15 for men and 0.75 for women and does not depend on age group or region. Use for Subgroup Effects (the subgroup variables are text and need no change of type)."
+msgstr "模拟数据，800 人随机分配到控制或处理：id、arm、gender、agegroup、region、baseline 和结果变量 y。效应对男性为 0.15，对女性为 0.75，与年龄组和地区无关。用于“子群效应”（子群变量是文本，不需要改变类型）。"
+
+#: package/datasets/Simulatedfactorialtrial.description
+msgid "Simulated, 900 people randomized to a message (none, info, reminder) crossed with a cash incentive (no, yes): id, message, incentive, age, baseline and the outcome savings. Effects: info 0.4, reminder 0.6, incentive 0.5, and 0.7 more for reminder with incentive. Use for Factorial Design."
+msgstr "模拟数据，900 人随机分配到一条信息（无、info、reminder）与现金激励（无、有）的交叉组合：id、message、incentive、age、baseline 和结果变量 savings。效应：info 0.4，reminder 0.6，激励 0.5，reminder 与激励同时出现时再加 0.7。用于“析因设计”。"
+
+#: exbounds/options/mode.title
+msgid "Situation"
+msgstr "情形"
+
+#: exbounds/ui[1].label
+msgid "Situation and range of the outcome"
+msgstr "情形与结果变量的范围"
+
+#: expower/options/sd.title
+#: expower/ui[1]/sd.label
+msgid "Standard deviation of the outcome"
+msgstr "结果变量的标准差"
+
+#: exeffect/options/se.title
+#: exfact/options/se.title
+#: exsub/options/se.title
+msgid "Standard errors"
+msgstr "标准误"
+
+#: exbalance/results/bal.columns.title
+msgid "Standardised difference"
+msgstr "标准化差异"
+
+#: exri/results/res.columns.title
+msgid "Statistic"
+msgstr "统计量"
+
+#: exeffect/results/desc.columns.title
+#: exfact/results/cells.columns.title
+msgid "Std. deviation"
+msgstr "标准差"
+
+#: exeffect/results/est.columns.title
+#: exfact/results/main.columns.title
+#: exfact/results/simple.columns.title
+#: exfact/results/inter.columns.title
+#: exfact/results/ign.columns.title
+#: exmht/results/res.columns.title
+#: exsub/results/overall.columns.title
+#: exsub/results/eff.columns.title
+msgid "Std. error"
+msgstr "标准误"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Std. error (lower)"
+msgstr "标准误（下界）"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Std. error (upper)"
+msgstr "标准误（上界）"
+
+#: exri/options/stat/tstat.title
+msgid "Studentised difference (Welch t)"
+msgstr "学生化之差（Welch t）"
+
+#: exsub/results/eff.columns.title
+msgid "Subgroup"
+msgstr "子群"
+
+#: package/analyses/exsub.title
+#: package/analyses/exsub.menuTitle
+#: exsub/options.title
+#: exsub/options.menuTitle
+#: exsub/ui.title
+#: exsub/results.title
+msgid "Subgroup Effects"
+msgstr "子群效应"
+
+#: exsub/options/subgroups.title
+#: exsub/ui[0][2].label
+msgid "Subgroup variables (categorical)"
+msgstr "子群变量（分类）"
+
+#: expower/options/useData.title
+msgid "Take standard deviation, correlation and R2 from the data"
+msgstr "从数据中取标准差、相关和 R2"
+
+#: expower/options/target.title
+#: expower/ui[1]/target.label
+msgid "Target power"
+msgstr "目标检验功效"
+
+#: expower/options/sided.title
+msgid "Test"
+msgstr "检验"
+
+#: exri/options/stat.title
+msgid "Test statistic"
+msgstr "检验统计量"
+
+#: expower/options/clusters.title
+#: expower/ui[2]/clusters.label
+msgid "Total number of clusters"
+msgstr "聚类总数"
+
+#: expower/options/ntotal.title
+#: expower/ui[1]/ntotal.label
+msgid "Total number of units (individual design)"
+msgstr "个体总数（个体设计）"
+
+#: exsub/results/eff.columns.title
+msgid "Treated"
+msgstr "处理组"
+
+#: exbounds/results/means.columns.title
+msgid "Treated: lower"
+msgstr "处理组：下限"
+
+#: exbounds/results/means.columns.title
+msgid "Treated: upper"
+msgstr "处理组：上限"
+
+#: exbalance/results/bal.columns.title
+#: exbalance/results/joint.columns.title
+#: exeffect/results/est.columns.title
+msgid "Treatment"
+msgstr "处理"
+
+#: exbalance/options/treat.title
+#: exbalance/ui[0][0].label
+#: exbounds/options/treat.title
+#: exbounds/ui[0][1].label
+#: exeffect/options/treat.title
+#: exeffect/ui[0][1].label
+#: exlee/options/treat.title
+#: exlee/ui[0][1].label
+#: exmht/options/treat.title
+#: exmht/ui[0][1].label
+#: exri/options/treat.title
+#: exri/ui[0][1].label
+#: exsub/options/treat.title
+#: exsub/ui[0][1].label
+msgid "Treatment (arms)"
+msgstr "处理（各组）"
+
+#: exbounds/options/mode/random.title
+msgid "Treatment assigned at random; some outcomes are missing"
+msgstr "处理是随机分配的；部分结果缺失"
+
+#: exsub/results/eff.title
+#: exsub/results/subPlot.title
+msgid "Treatment effect by subgroup"
+msgstr "各子群的处理效应"
+
+#: package/analyses/exeffect.title
+#: package/analyses/exeffect.menuTitle
+#: exeffect/options.title
+#: exeffect/options.menuTitle
+#: exeffect/ui.title
+#: exeffect/results.title
+msgid "Treatment Effects"
+msgstr "处理效应"
+
+#: package/analyses/exsub.menuSubtitle
+#: exsub/options.menuSubtitle
+msgid "Treatment effects by subgroup, interaction tests, adjusted p-values"
+msgstr "各子群的处理效应、交互作用检验、调整后的 p 值"
+
+#: exbounds/ui[2]/armTreat.label
+#: exlee/ui[1]/armTreat.label
+#: exmht/ui[2]/armTreat.label
+#: exsub/ui[1]/armTreat.label
+msgid "Treatment group value"
+msgstr "处理组取值"
+
+#: exbounds/options/armTreat.title
+#: exlee/options/armTreat.title
+#: exmht/options/armTreat.title
+#: exsub/options/armTreat.title
+msgid "Treatment group value (blank = the second)"
+msgstr "处理组取值（留空 = 第二个值）"
+
+#: exlee/options/direction/down.title
+msgid "Treatment lowers the response rate"
+msgstr "处理使回应率下降"
+
+#: exbalance/results/bal.columns.title
+msgid "Treatment mean"
+msgstr "处理组均值"
+
+#: exbounds/options/mode/selection.title
+msgid "Treatment not random (units chose it); all outcomes observed"
+msgstr "处理不是随机的（个体自行选择）；所有结果都被观测到"
+
+#: exlee/options/direction/up.title
+msgid "Treatment raises the response rate"
+msgstr "处理使回应率上升"
+
+#: package/analyses/exfact.menuSubtitle
+#: exfact/options.menuSubtitle
+msgid "Two crossed treatments: main effects, simple effects, interaction"
+msgstr "两个交叉的处理：主效应、简单效应、交互作用"
+
+#: expower/options/sided/two.title
+msgid "Two-sided"
+msgstr "双侧"
+
+#: exmht/results/res.columns.title
+msgid "Unadjusted p"
+msgstr "未调整的 p 值"
+
+#: expower/options/msize.title
+#: expower/ui[2]/msize.label
+msgid "Units per cluster"
+msgstr "每个聚类的个体数"
+
+#: exbounds/results/res.columns.title
+#: exlee/results/res.columns.title
+msgid "Upper bound"
+msgstr "上界"
+
+#: exsub/results/eff.columns.title
+#: exsub/results/inter.columns.title
+msgid "Variable"
+msgstr "变量"
+
+#: exmht/results/res.columns.title
+msgid "Westfall-Young (max-t)"
+msgstr "Westfall-Young（max-t）"
+
+#: exmht/results/res.columns.title
+msgid "Westfall-Young (min-p)"
+msgstr "Westfall-Young（min-p）"
+
+#: exmht/options/wymax.title
+msgid "Westfall-Young step-down (max-t)"
+msgstr "Westfall-Young 逐步下降法（max-t）"
+
+#: exmht/options/wymin.title
+msgid "Westfall-Young step-down (min-p)"
+msgstr "Westfall-Young 逐步下降法（min-p）"
+
+#: exbounds/results/ref.title
+msgid "What the data show"
+msgstr "数据所显示的内容"
+
+#: exbounds/results/res.columns.title
+msgid "Width"
+msgstr "宽度"
+
+#: package/analyses/exbounds.title
+#: package/analyses/exbounds.menuTitle
+#: exbounds/options.title
+#: exbounds/options.menuTitle
+#: exbounds/ui.title
+#: exbounds/results.title
+msgid "Worst-Case Bounds"
+msgstr "最坏情形边界"
+
+#: R code
+msgid "The treatment needs at least two groups."
+msgstr "处理至少需要两个组。"
+
+#: R code
+msgid "The treatment has more than 12 groups."
+msgstr "处理的组数超过 12 个。"
+
+#: R code
+msgid "The control group value '%s' is not among the treatment values (%s)."
+msgstr "控制组取值“%s”不在处理的取值（%s）之中。"
+
+#: R code
+msgid "The %s must be a numeric variable (set its type to Continuous in the Data tab)."
+msgstr "%s 必须是数值型变量（请在数据选项卡中把类型设为连续）。"
+
+#: R code
+msgid "The %s has infinite values."
+msgstr "%s 含有无穷大的值。"
+
+#: R code
+msgid "Select an outcome and a treatment."
+msgstr "请选择结果变量和处理变量。"
+
+#: R code
+msgid "A variable can sit in one box only."
+msgstr "一个变量只能放在一个框中。"
+
+#: R code
+msgid "Fewer than 10 complete observations."
+msgstr "完整的观测少于 10 个。"
+
+#: R code
+msgid "The treatment needs at least two groups among the complete observations."
+msgstr "在完整的观测中，处理至少需要两个组。"
+
+#: R code
+msgid "Robust (HC1, as Stata)"
+msgstr "稳健（HC1，与 Stata 的 robust 相同）"
+
+#: R code
+msgid "Robust (HC2)"
+msgstr "稳健（HC2）"
+
+#: R code
+msgid "Robust (HC3)"
+msgstr "稳健（HC3）"
+
+#: R code
+msgid "Cluster (CR1, as Stata)"
+msgstr "聚类（CR1，与 Stata 的 cluster 相同）"
+
+#: R code
+msgid "Cluster (CR2, Bell-McCaffrey)"
+msgstr "聚类（CR2，Bell-McCaffrey）"
+
+#: R code
+msgid "The treatment arms are collinear with the covariates or blocks."
+msgstr "各处理组与协变量或区组共线。"
+
+#: R code
+msgid "Cluster-robust standard errors need a cluster variable."
+msgstr "聚类稳健标准误需要聚类变量。"
+
+#: R code
+msgid "Unknown standard error type."
+msgstr "未知的标准误类型。"
+
+#: R code
+msgid "A observation has leverage 1 (a group with a single observation); use HC1 or classical standard errors."
+msgstr "有观测的杠杆值为 1（某组只有一个观测）；请使用 HC1 或经典标准误。"
+
+#: R code
+msgid "Cluster-robust standard errors need at least three clusters."
+msgstr "聚类稳健标准误至少需要三个聚类。"
+
+#: R code
+msgid "CR2 needs the full n x n projection; with more than 5,000 rows use CR1."
+msgstr "CR2 需要完整的 n × n 投影矩阵；超过 5,000 行时请使用 CR1。"
+
+#: R code
+msgid "A cluster has no residual degrees of freedom for CR2; use CR1."
+msgstr "某个聚类没有可供 CR2 使用的残差自由度；请使用 CR1。"
+
+#: R code
+msgid "Every group needs at least two observations."
+msgstr "每个组至少需要两个观测。"
+
+#: R code
+msgid "Each group needs at least two units."
+msgstr "每个组至少需要两个个体。"
+
+#: R code
+msgid "Each group needs at least two units with an observed outcome."
+msgstr "每个组至少需要两个结果已被观测到的个体。"
+
+#: R code
+msgid "The chosen direction of selection contradicts the observed response rates: the group that is trimmed must have the higher response rate."
+msgstr "所选的选择方向与观测到的回应率相矛盾：被修剪的组必须是回应率较高的组。"
+
+#: R code
+msgid "No assumptions (worst case)"
+msgstr "无假设（最坏情形）"
+
+#: R code
+msgid "Monotone treatment response (effect is never negative)"
+msgstr "单调处理反应（效应不为负）"
+
+#: R code
+msgid "Monotone treatment selection (the treated do better anyway)"
+msgstr "单调处理选择（接受处理的人本来就表现更好）"
+
+#: R code
+msgid "Both assumptions"
+msgstr "两个假设同时成立"
+
+#: R code
+msgid "There are too few observed outcomes."
+msgstr "已观测到的结果太少。"
+
+#: R code
+msgid "The lowest possible outcome must be below the highest possible outcome."
+msgstr "结果变量可能的最小值必须小于最大值。"
+
+#: R code
+msgid "Some outcomes lie outside the stated range of the outcome."
+msgstr "部分结果变量超出了所指定的范围。"
+
+#: R code
+msgid "Each group needs at least two observed outcomes."
+msgstr "每个组至少需要两个已观测到的结果。"
+
+#: R code
+msgid "Bonferroni"
+msgstr "Bonferroni"
+
+#: R code
+msgid "Sidak"
+msgstr "Sidak"
+
+#: R code
+msgid "Holm"
+msgstr "Holm"
+
+#: R code
+msgid "Hochberg"
+msgstr "Hochberg"
+
+#: R code
+msgid "Benjamini-Hochberg (FDR)"
+msgstr "Benjamini-Hochberg（错误发现率）"
+
+#: R code
+msgid "Benjamini-Yekutieli (FDR)"
+msgstr "Benjamini-Yekutieli（错误发现率）"
+
+#: R code
+msgid "Select at least two outcomes."
+msgstr "请至少选择两个结果变量。"
+
+#: R code
+msgid "The treatment must be 0/1."
+msgstr "处理必须是 0/1。"
+
+#: R code
+msgid "Each group needs at least three observations."
+msgstr "每个组至少需要三个观测。"
+
+#: R code
+msgid "The treatment varies within a cluster; with clusters it must be assigned to whole clusters."
+msgstr "处理在聚类内部发生变化；有聚类时，处理必须以整个聚类为单位分配。"
+
+#: R code
+msgid "The block varies within a cluster."
+msgstr "区组在聚类内部发生变化。"
+
+#: R code
+msgid "Each group needs at least two clusters."
+msgstr "每个组至少需要两个聚类。"
+
+#: R code
+msgid "Subgroup effects compare two groups; select the treatment and the control."
+msgstr "子群效应比较两个组；请选定处理组和控制组。"
+
+#: R code
+msgid "The subgroup variable '%s' has a single value."
+msgstr "子群变量“%s”只有一个取值。"
+
+#: R code
+msgid "The subgroup variable '%s' has more than 12 values."
+msgstr "子群变量“%s”的取值超过 12 个。"
+
+#: R code
+msgid "Each factor needs at least two levels."
+msgstr "每个因素至少需要两个水平。"
+
+#: R code
+msgid "A factor has more than 6 levels."
+msgstr "有因素的水平数超过 6 个。"
+
+#: R code
+msgid "Every cell needs at least two observations; empty or tiny cells: %s."
+msgstr "每个单元格至少需要两个观测；空的或过小的单元格：%s。"
+
+#: R code
+msgid "%s vs %s, when B = %s"
+msgstr "%s 对 %s，当 B = %s 时"
+
+#: R code
+msgid "%s vs %s, when A = %s"
+msgstr "%s 对 %s，当 A = %s 时"
+
+#: R code
+msgid "A: %s vs %s, averaged over B"
+msgstr "A：%s 对 %s，对 B 取平均"
+
+#: R code
+msgid "B: %s vs %s, averaged over A"
+msgstr "B：%s 对 %s，对 A 取平均"
+
+#: R code
+msgid "%s: %s vs %s, ignoring the other factor"
+msgstr "%s：%s 对 %s，忽略另一因素"
+
+#: R code
+msgid "<p>Select the treatment variable and at least one baseline covariate to begin. Add the outcome to check attrition.</p>"
+msgstr "<p>请选择处理变量和至少一个基线协变量，以开始分析。加入结果变量即可检查样本流失。</p>"
+
+#: R code
+msgid "Standardised difference: difference in means over the pooled standard deviation. %d of %d comparisons exceed %s in absolute value; with random assignment about 5%% of the p-values fall below .05 by chance."
+msgstr "标准化差异：均值之差除以合并标准差。%2$d 个比较中有 %1$d 个的绝对值超过 %3$s；在随机分配下，约有 5%% 的 p 值会因偶然而低于 .05。"
+
+#: R code
+msgid "F test that the covariates jointly predict assignment to the group (against the control); the randomization p-value permutes the assignment%s (%s permutations)."
+msgstr "检验协变量能否共同预测分到该组（相对于控制组）的 F 检验；随机化 p 值通过对分配进行%s排列得到（排列 %s 次）。"
+
+#: R code
+msgid " within blocks"
+msgstr "区组内"
+
+#: R code
+msgid "%d observation(s) without a treatment value were dropped."
+msgstr "已剔除没有处理取值的 %d 个观测。"
+
+#: R code
+msgid "Covariates with missing values: each comparison uses the available values; the joint test uses complete cases."
+msgstr "协变量有缺失值：各项比较使用可用的值；联合检验使用完整的个案。"
+
+#: R code
+msgid "Response rate: share of units with an observed outcome. Differential attrition (different rates by group) can bias the effect estimates even when assignment was random."
+msgstr "回应率：结果变量已被观测到的个体所占的比例。即使分配是随机的，各组回应率不同的样本流失（差异性样本流失）也可能使效应估计产生偏差。"
+
+#: R code
+msgid "<p>Select the outcome and the treatment variable (two groups) to begin.</p>"
+msgstr "<p>请选择结果变量和处理变量（两个组），以开始分析。</p>"
+
+#: R code
+msgid "The treatment group value must be one of the non-control values (%s)."
+msgstr "处理组的取值必须是非控制组取值（%s）之一。"
+
+#: R code
+msgid "%s must be a number."
+msgstr "%s 必须是数字。"
+
+#: R code
+msgid "The lowest possible outcome"
+msgstr "结果变量可能的最小值"
+
+#: R code
+msgid "The highest possible outcome"
+msgstr "结果变量可能的最大值"
+
+#: R code
+msgid "Difference in mean outcomes, %s minus %s (observed units)"
+msgstr "结果变量均值之差，%s 减 %s（已观测的个体）"
+
+#: R code
+msgid "Std. error of that difference"
+msgstr "该差异的标准误"
+
+#: R code
+msgid "Range of the outcome used: lowest"
+msgstr "所用结果变量的范围：最小值"
+
+#: R code
+msgid "Range of the outcome used: highest"
+msgstr "所用结果变量的范围：最大值"
+
+#: R code
+msgid "Share of outcomes missing, %s"
+msgstr "结果变量缺失的比例，%s"
+
+#: R code
+msgid "Share of units that received the treatment"
+msgstr "接受了处理的个体所占的比例"
+
+#: R code
+msgid "Random assignment only; missing outcomes anywhere in the range"
+msgstr "仅有随机分配；缺失的结果可以落在范围内的任何位置"
+
+#: R code
+msgid "Bounds from the extreme values of the unobserved outcomes; the interval is the Imbens-Manski %s%% interval for the effect (bootstrap standard errors of the bounds, %s samples)."
+msgstr "由未被观测到的结果的极端值得到的边界；区间是效应的 Imbens-Manski %s%% 区间（边界的标准误由自助法得到，%s 个样本）。"
+
+#: R code
+msgid "Treatment is assumed to have been assigned at random, so each arm's observed units describe the arm up to the missing outcomes; those are allowed to be anywhere between %s and %s. For tighter bounds under a monotone effect on response use the analysis Bounds under Attrition (Lee)."
+msgstr "假定处理是随机分配的，因此各组中已被观测到的个体除结果缺失之外就代表该组；缺失的结果允许落在 %s 到 %s 之间的任何位置。若假定处理对回应的影响是单调的，要得到更窄的边界，请使用“样本流失下的边界”分析（Lee）。"
+
+#: R code
+msgid "Treatment is not assumed random: the outcome that a unit would have had under the other treatment is anywhere in the range unless an assumption restricts it. Monotone treatment response: the treatment never lowers a unit's outcome. Monotone treatment selection: the units that took the treatment would have done at least as well, on average, under either treatment."
+msgstr "不假定处理是随机的：个体在另一种处理下本来会有的结果，除非受到某个假设的限制，否则可以落在范围内的任何位置。单调处理反应：处理不会降低个体的结果。单调处理选择：接受处理的个体在任一种处理下，平均而言本来至少也会表现得一样好。"
+
+#: R code
+msgid "At least one set of assumptions is contradicted by the data (it gives a lower bound above the upper bound, for example because the treated do worse than the controls although selection is assumed to favour them); its row is left empty."
+msgstr "至少有一组假设与数据相矛盾（例如，假定选择对处理组有利，但处理组的表现却比控制组差，会使下界高于上界）；其所在的行留空。"
+
+#: R code
+msgid "The range of the outcome is the observed range, which is a property of the sample: state the possible range (for example 0 and 1 for a yes or no outcome) when it is known, since the width of the bounds is proportional to it."
+msgstr "结果变量的范围用的是观测到的范围，这是样本的性质；如果可能的范围已知（例如是/否结果变量为 0 和 1），请予以指定，因为边界的宽度与它成正比。"
+
+#: R code
+msgid "%d unit(s) with a missing outcome were dropped."
+msgstr "已剔除结果变量缺失的 %d 个个体。"
+
+#: R code
+msgid "Average treatment effect"
+msgstr "平均处理效应"
+
+#: R code
+msgid "Blue: bounds; grey: Imbens-Manski interval; orange: difference in observed means; dashed: no effect"
+msgstr "蓝：边界；灰：Imbens-Manski 区间；橙：观测到的均值之差；虚线：无效应"
+
+#: R code
+msgid "<p>Select an outcome and the treatment variable (the arms) to begin.</p>"
+msgstr "<p>请选择结果变量和处理变量（各组），以开始分析。</p>"
+
+#: R code
+msgid "A cluster variable is given but the chosen standard errors do not use it; choose CR1 or CR2 (or Automatic) for cluster randomization."
+msgstr "已给出聚类变量，但所选的标准误并不使用它；整群随机化请选择 CR1 或 CR2（或自动）。"
+
+#: R code
+msgid "Covariates are selected but the estimator is the difference in means; choose regression adjustment or Lin to use them."
+msgstr "已选了协变量，但估计量是均值之差；要使用协变量，请选择回归调整或 Lin。"
+
+#: R code
+msgid "No covariates are selected, so the estimate is the difference in means."
+msgstr "没有选协变量，因此估计值就是均值之差。"
+
+#: R code
+msgid "%s. Confidence intervals and p-values use the t distribution %s. "
+msgstr "%s。置信区间和 p 值使用 t 分布，%s。"
+
+#: R code
+msgid "with Satterthwaite degrees of freedom"
+msgstr "自由度为 Satterthwaite 自由度"
+
+#: R code
+msgid "with the number of clusters minus one"
+msgstr "自由度为聚类个数减一"
+
+#: R code
+msgid "with the residual degrees of freedom"
+msgstr "自由度为残差自由度"
+
+#: R code
+msgid "Block fixed effects are included. "
+msgstr "已包含区组固定效应。"
+
+#: R code
+msgid "The last column divides the effect by the standard deviation of the control group."
+msgstr "最后一列是效应除以控制组标准差的值。"
+
+#: R code
+msgid "%d observation(s) with missing values were dropped."
+msgstr "已剔除有缺失值的 %d 个观测。"
+
+#: R code
+msgid "%d clusters."
+msgstr "%d 个聚类。"
+
+#: R code
+msgid "<p>Select the outcome and the two treatment factors to begin. Every combination of the levels of the two factors needs units.</p>"
+msgstr "<p>请选择结果变量和两个处理因素，以开始分析。两个因素各水平的每一种组合都需要有个体。</p>"
+
+#: R code
+msgid "The effect of each level of one factor against its control level, averaged over the levels of the other factor with equal weights. Control levels: A = %s, B = %s."
+msgstr "一个因素的各水平相对于其控制水平的效应，对另一因素的各水平取平均，权重相等。控制水平：A = %s，B = %s。"
+
+#: R code
+msgid "The effect of one factor inside each level of the other factor, from the cell means."
+msgstr "由单元格均值得到的、一个因素在另一因素各水平内的效应。"
+
+#: R code
+msgid "The difference between the simple effects of a factor at two levels of the other. Joint test that all interactions are zero: F(%d, %s) = %s, p %s."
+msgstr "一个因素的简单效应在另一因素的两个水平之间的差。所有交互作用均为零的联合检验：F(%d, %s) = %s，p %s。"
+
+#: R code
+msgid "The comparison of all units at the control level of a factor with all units at another level, whatever the other factor: it is the plain difference in means (with the covariates and blocks if given) and equals the average of the simple effects weighted by the shares of the other factor's levels. It is valid in a design where both factors were randomized independently."
+msgstr "把某因素控制水平上的所有个体，与该因素另一水平上的所有个体（不论另一因素如何）相比较：它就是简单的均值之差（若给出协变量和区组则一并纳入），等于按另一因素各水平的比例加权的简单效应的平均。在两个因素被独立随机化的设计中有效。"
+
+#: R code
+msgid "%d units in %d cells. Standard errors: %s; interval and tests with n minus the number of parameters degrees of freedom (clusters minus one with clustering)."
+msgstr "%d 个个体，%d 个单元格。标准误：%s；区间和检验使用 n 减参数个数的自由度（有聚类时为聚类个数减一）。"
+
+#: R code
+msgid "The interaction is significant: the effect of one factor depends on the other, so look at the simple effects rather than the main effects."
+msgstr "交互作用显著：一个因素的效应取决于另一个因素，因此应看简单效应而不是主效应。"
+
+#: R code
+msgid "<p>Select the outcome (with missing values for units that were not followed up) and the treatment variable to begin.</p>"
+msgstr "<p>请选择结果变量（未被追踪到的个体为缺失值）和处理变量，以开始分析。</p>"
+
+#: R code
+msgid "Observed outcomes only (no correction)"
+msgstr "仅用已观测到的结果（不做修正）"
+
+#: R code
+msgid "Lee bounds%s"
+msgstr "Lee 边界%s"
+
+#: R code
+msgid "Bounds on the effect of %s compared with %s for the units whose outcome is observed under either assignment. The interval is the Imbens-Manski %s%% confidence interval for the effect (critical value %s); standard errors are bootstrap standard errors of the bounds (%s samples within groups)."
+msgstr "对于在任一种分配下结果都被观测到的个体，%s 相对于 %s 的效应的边界。区间是效应的 Imbens-Manski %s%% 置信区间（临界值 %s）；标准误是边界的自助法标准误（在组内抽取 %s 个样本）。"
+
+#: R code
+msgid "Response rates are %s%% in %s and %s%% in %s, so the share %s of the observed outcomes of %s is trimmed from the top (lower bound) or the bottom (upper bound) of their distribution."
+msgstr "回应率在 %2$s 中为 %1$s%%，在 %4$s 中为 %3$s%%；因此从 %6$s 已观测结果的分布的上端（下界）或下端（上界）修剪掉比例 %5$s。"
+
+#: R code
+msgid "The response rates are equal, so no trimming is needed: both bounds equal the difference in means of the observed outcomes."
+msgstr "回应率相等，因此无需修剪：两个边界都等于已观测结果的均值之差。"
+
+#: R code
+msgid "The direction of the effect on response (%s) was taken from the observed response rates."
+msgstr "对回应的效应方向（%s）是根据观测到的回应率确定的。"
+
+#: R code
+msgid "treatment raises response"
+msgstr "处理使回应率上升"
+
+#: R code
+msgid "treatment lowers response"
+msgstr "处理使回应率下降"
+
+#: R code
+msgid "Tightened with %d cell(s) of %s; the cell bounds are averaged with the shares of the units observed in %s.%s"
+msgstr "用 %2$s 的 %1$d 个单元格收紧了边界；各单元格的边界按在 %3$s 中被观测到的个体比例取平均。%4$s"
+
+#: R code
+msgid " by "
+msgstr "×"
+
+#: R code
+msgid " %d cell(s) without units in both groups were left out."
+msgstr " 已略去两个组中并非都有个体的 %d 个单元格。"
+
+#: R code
+msgid "%d unit(s) with a missing tightening covariate were dropped."
+msgstr "已剔除用于收紧边界的协变量缺失的 %d 个个体。"
+
+#: R code
+msgid "The bounds are wide relative to their sampling error: attrition, not sampling variation, limits what can be learned about the effect."
+msgstr "边界相对于其抽样误差较宽：限制我们对效应所能了解程度的是样本流失，而不是抽样变异。"
+
+#: R code
+msgid "<p>Select at least two outcomes and the treatment variable to begin.</p>"
+msgstr "<p>请选择至少两个结果变量和处理变量，以开始分析。</p>"
+
+#: R code
+msgid "Select at least one adjustment method."
+msgstr "请至少选择一种调整方法。"
+
+#: R code
+msgid "Effect of %s compared with %s (%d and %d units), with a classical t test per outcome%s. Adjusted p-values control the family-wise error rate (Bonferroni, Sidak, Holm, Hochberg, Westfall-Young, Romano-Wolf) or the false discovery rate (Benjamini-Hochberg and Yekutieli). Outcomes with p below %s: %s."
+msgstr "%s 相对于 %s 的效应（%d 个和 %d 个个体）；对每个结果变量做经典 t 检验%s。调整后的 p 值控制族错误率（Bonferroni、Sidak、Holm、Hochberg、Westfall-Young、Romano-Wolf）或错误发现率（Benjamini-Hochberg 和 Yekutieli）。p 低于 %s 的结果变量：%s。"
+
+#: R code
+msgid " adjusted for the covariates"
+msgstr "（已对协变量调整）"
+
+#: R code
+msgid "unadjusted"
+msgstr "未调整"
+
+#: R code
+msgid "Westfall-Young: %s permutations of the treatment%s."
+msgstr "Westfall-Young：对处理进行%2$s排列，共 %1$s 次。"
+
+#: R code
+msgid "Romano-Wolf: %s bootstrap samples."
+msgstr "Romano-Wolf：%s 个自助法样本。"
+
+#: R code
+msgid "Romano-Wolf"
+msgstr "Romano-Wolf"
+
+#: R code
+msgid "Select an outcome to take the standard deviation from the data, or untick the option."
+msgstr "要从数据中取标准差，请选择结果变量；或者取消勾选该选项。"
+
+#: R code
+msgid "The intracluster correlation is the ANOVA estimate of the outcome in the data."
+msgstr "组内相关是数据中结果变量的方差分析估计值。"
+
+#: R code
+msgid "The standard deviation must be positive."
+msgstr "标准差必须为正。"
+
+#: R code
+msgid "Share of variance explained by covariates"
+msgstr "协变量所解释的方差比例"
+
+#: R code
+msgid "Coefficient of variation of cluster sizes"
+msgstr "聚类规模的变异系数"
+
+#: R code
+msgid "Power to detect %s with %d %s (%d treated, %d control)"
+msgstr "检测 %s 的检验功效（%d %s，处理组 %d，控制组 %d）"
+
+#: R code
+msgid "Effect in standard deviations"
+msgstr "效应（以标准差为单位）"
+
+#: R code
+msgid "No effect within ten standard deviations reaches the target power with this sample."
+msgstr "在这个样本下，十倍标准差以内的任何效应都达不到目标检验功效。"
+
+#: R code
+msgid "Smallest effect detected with power %s with %d %s"
+msgstr "检验功效为 %s 时可检测的最小效应（%d %s）"
+
+#: R code
+msgid "In standard deviations"
+msgstr "以标准差为单位"
+
+#: R code
+msgid "The target power cannot be reached with a feasible sample."
+msgstr "在可行的样本量下无法达到目标检验功效。"
+
+#: R code
+msgid "%s needed (power %s for an effect of %s)"
+msgstr "所需的%1$s（对效应 %3$s 而言检验功效为 %2$s）"
+
+#: R code
+msgid "Clusters"
+msgstr "聚类"
+
+#: R code
+msgid "Units"
+msgstr "个体"
+
+#: R code
+msgid "Units in total"
+msgstr "个体合计"
+
+#: R code
+msgid "Design effect (inflation of the variance)"
+msgstr "设计效应（方差的膨胀）"
+
+#: R code
+msgid "Cluster randomization: the standard error uses the design effect 1 + ((CV^2 + 1) m - 1) rho (Eldridge et al., 2006) and the t distribution with the number of clusters minus two degrees of freedom."
+msgstr "整群随机化：标准误使用设计效应 1 + ((CV^2 + 1) m − 1) rho（Eldridge et al., 2006），以及自由度为聚类个数减二的 t 分布。"
+
+#: R code
+msgid "Covariates: the residual standard deviation is reduced by the factor %s and %d degrees of freedom are used."
+msgstr "协变量：残差标准差按系数 %s 缩小，并使用 %d 个自由度。"
+
+#: R code
+msgid "Total number of %s"
+msgstr "%s总数"
+
+#: R code
+msgid "clusters"
+msgstr "聚类"
+
+#: R code
+msgid "units"
+msgstr "个体"
+
+#: R code
+msgid "Effect %s; orange line: the sample of the calculation"
+msgstr "效应 %s；橙色线：计算所用的样本"
+
+#: R code
+msgid "<p>Select an outcome and the treatment variable to begin.</p>"
+msgstr "<p>请选择结果变量和处理变量，以开始分析。</p>"
+
+#: R code
+msgid "Exact (all randomizations)"
+msgstr "精确（全部随机化）"
+
+#: R code
+msgid "Simulated (MC s.e. %s)"
+msgstr "模拟（蒙特卡罗标准误 %s）"
+
+#: R code
+msgid "Statistic: %s%s. "
+msgstr "统计量：%s%s。"
+
+#: R code
+msgid ", after subtracting the hypothesised effect %s from the treated units"
+msgstr "（从处理组中减去假设的效应 %s 之后）"
+
+#: R code
+msgid "p-values are the share of randomizations with a statistic at least as extreme as the observed one (two-sided: in absolute value). "
+msgstr "p 值是统计量至少与观测值同样极端的随机化所占的比例（双侧：按绝对值）。"
+
+#: R code
+msgid "Whole clusters are assigned; statistics are computed on the units. "
+msgstr "分配以整个聚类为单位；统计量按个体计算。"
+
+#: R code
+msgid "Randomizations permute treatment within blocks. "
+msgstr "随机化在区组内部对处理进行排列。"
+
+#: R code
+msgid "The confidence interval is the set of constant effects not rejected at the %s%% level (test inversion); it assumes the same effect for every unit."
+msgstr "置信区间是在 %s%% 水平上不被拒绝的常数效应的集合（检验反转）；它假定每个个体的效应相同。"
+
+#: R code
+msgid "The confidence interval is available for the difference in means only."
+msgstr "置信区间仅适用于均值之差。"
+
+#: R code
+msgid "Statistic under the sharp null (orange line: observed)"
+msgstr "精确原假设下的统计量（橙色线：观测值）"
+
+#: R code
+msgid "<p>Select the outcome, the treatment variable (two groups) and at least one subgroup variable to begin.</p>"
+msgstr "<p>请选择结果变量、处理变量（两个组）和至少一个子群变量，以开始分析。</p>"
+
+#: R code
+msgid "%s compared with %s"
+msgstr "%s 相对于 %s"
+
+#: R code
+msgid "Benjamini-Hochberg"
+msgstr "Benjamini-Hochberg"
+
+#: R code
+msgid "Adjusted p: %s adjustment over the %d subgroup effects. Subgroups with too few treated or control units are left empty."
+msgstr "调整后的 p 值：对 %2$d 个子群效应做 %1$s 调整；处理组或控制组个体太少的子群留空。"
+
+#: R code
+msgid "Wald F test, in one regression of the outcome on the treatment, the subgroup variable and their interaction%s; it asks whether the effect differs between the subgroups, which is not the same as one subgroup effect being significant and another not."
+msgstr "Wald F 检验，来自把结果变量对处理、子群变量及其交互作用做的一个回归%s；它检验效应在各子群之间是否不同，这与“某个子群的效应显著而另一个不显著”并不是一回事。"
+
+#: R code
+msgid " (with the covariates and block effects)"
+msgstr "（含协变量和区组效应）"
+
+#: R code
+msgid "%d units: %d treated with '%s' and %d control with '%s'. Standard errors: %s. Subgroup effects are exploratory unless the subgroups were specified in advance; the more subgroups, the more chance findings."
+msgstr "%d 个个体：%d 个处理组（“%s”）和 %d 个控制组（“%s”）。标准误：%s。除非子群是事先指定的，否则子群效应只是探索性的；子群越多，偶然的发现就越多。"
+
+#: R code
+msgid "Treatment effect"
+msgstr "处理效应"
+
+#: R code
+msgid "Orange: effect in the whole sample with its interval; dashed: no effect"
+msgstr "橙色：整个样本中的效应及其区间；虚线：无效应"
+
+#: R code
+msgid "(control)"
+msgstr "（控制组）"
+
+#: R code
+msgid " (tightened)"
+msgstr "（已收紧）"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit (a person, a school, a firm). The treatment variable holds the group of each unit: text such as <i>control</i>, <i>T1</i>, <i>T2</i>, or numbers such as 0, 1, 2. The control group is the first value in alphabetical or numerical order unless you type its value in <i>Control group value</i>. A block variable names the strata within which assignment was randomized; a cluster variable names the groups (schools, villages) that were assigned as a whole. Rows with missing values in the variables used are dropped and counted.</p>"
+msgstr "<h4>数据格式</h4><p>每个个体（一个人、一所学校、一家企业）一行。处理变量记录每个个体所在的组：可以是 <i>control</i>、<i>T1</i>、<i>T2</i> 这样的文本，也可以是 0、1、2 这样的数字。除非在 <i>控制组取值</i> 中输入其取值，否则控制组是按字母或数值顺序排在第一位的取值。区组变量标明随机分配所在的层；聚类变量标明作为整体被分配的组（学校、村庄等）。所用变量中有缺失值的行会被剔除并计数。</p>"
+
+#: guide
+msgid "<h3>Treatment Effects: data and setup</h3>"
+msgstr "<h3>处理效应：数据与设置</h3>"
+
+#: guide
+msgid "<p>Estimates the effect of each treatment arm against the control in a randomized experiment, with standard errors that are valid for randomized designs, optional baseline covariates and blocks, and cluster randomization.</p>"
+msgstr "<p>在随机化实验中估计各处理组相对于控制组的效应；标准误对随机化设计有效，并可选用基线协变量和区组，也适用于整群随机化。</p>"
+
+#: guide
+msgid "<h4>Sample data 1: an individually randomized trial</h4>"
+msgstr "<h4>示例数据 1：个体随机化试验</h4>"
+
+#: guide
+msgid "<b>Simulated randomized trial</b>"
+msgstr "<b>Simulated randomized trial</b>"
+
+#: guide
+msgid "arm (control group value: leave blank, <i>control</i> comes first)"
+msgstr "arm（控制组取值：留空，<i>control</i> 排在最前）"
+
+#: guide
+msgid "Automatic (HC2)"
+msgstr "自动（HC2）"
+
+#: guide
+msgid "<p>600 people in 3 arms (control, T1, T2) randomized within 6 blocks. Expected: T1 0.275 (s.e. 0.109, p 0.012, 95% CI 0.060 to 0.490; 0.256 control standard deviations), T2 0.368 (0.110, p 0.0008, CI 0.153 to 0.584). With Estimator <i>Covariates interacted with the arms (Lin)</i>, covariates <i>baseline</i>, <i>age</i>, <i>female</i> and block <i>block</i> the estimates are 0.254 (s.e. 0.097) and 0.423 (0.097): the covariates make the estimates more precise.</p>"
+msgstr "<p>600 人在 6 个区组内随机分配到 3 个组（控制、T1、T2）。预期结果：T1 为 0.275（标准误 0.109，p 0.012，95% 置信区间 0.060 至 0.490；相当于 0.256 个控制组标准差），T2 为 0.368（0.110，p 0.0008，置信区间 0.153 至 0.584）。若估计量选 <i>协变量与各处理组交互（Lin）</i>，协变量选 <i>baseline</i>、<i>age</i>、<i>female</i>，区组选 <i>block</i>，估计值为 0.254（标准误 0.097）和 0.423（0.097）：协变量使估计更精确。</p>"
+
+#: guide
+msgid "<h4>Sample data 2: a cluster randomized trial</h4>"
+msgstr "<h4>示例数据 2：整群随机化试验</h4>"
+
+#: guide
+msgid "<b>Simulated cluster randomized trial</b>"
+msgstr "<b>Simulated cluster randomized trial</b>"
+
+#: guide
+msgid "group"
+msgstr "group"
+
+#: guide
+msgid "school"
+msgstr "school"
+
+#: guide
+msgid "Automatic (CR2)"
+msgstr "自动（CR2）"
+
+#: guide
+msgid "<p>40 schools of 25 students, assigned to treatment as whole schools. Expected: effect 0.174, CR2 standard error 0.147 with 38 degrees of freedom (p 0.24). Choosing <i>Robust HC2</i> (ignoring the clusters) gives 0.077 and p 0.024: it wrongly looks significant because students of the same school are not independent.</p>"
+msgstr "<p>40 所学校，每校 25 名学生，以整所学校为单位分配到处理。预期结果：效应 0.174，CR2 标准误 0.147，自由度 38（p 0.24）。若选 <i>稳健 HC2</i>（忽略聚类），结果为 0.077，p 0.024：由于同一学校的学生并不独立，它错误地显得显著。</p>"
+
+#: guide
+msgid "<h3>Randomization Inference: data and setup</h3>"
+msgstr "<h3>随机化推断：数据与设置</h3>"
+
+#: guide
+msgid "<p>Tests the sharp null hypothesis that the treatment had no effect on any unit by re-randomizing the assignment, with no assumption about the distribution of the outcome. Works with small samples, blocks and clusters.</p>"
+msgstr "<p>通过重新随机化分配，检验处理对任何个体都没有效应的精确原假设，不对结果变量的分布做任何假设。适用于小样本、区组和聚类。</p>"
+
+#: guide
+msgid "<h4>Sample data 1: a small experiment</h4>"
+msgstr "<h4>示例数据 1：小型实验</h4>"
+
+#: guide
+msgid "<b>Simulated small experiment</b>"
+msgstr "<b>Simulated small experiment</b>"
+
+#: guide
+msgid "group (control group value: <i>control</i>)"
+msgstr "group（控制组取值：<i>control</i>）"
+
+#: guide
+msgid "<p>12 units, 6 treated. All 924 possible randomizations are enumerated. Expected: observed difference 1.433, two-sided p 0.130, p for a larger treated mean 0.065; the 95% interval for a constant effect is -0.500 to 3.350. With the rank statistic the observed value is 3.000 and p 0.180.</p>"
+msgstr "<p>12 个个体，其中 6 个处理。枚举全部 924 种可能的随机化。预期结果：观测差异 1.433，双侧 p 0.130，处理组均值更大的 p 为 0.065；常数效应的 95% 区间为 -0.500 至 3.350。用秩统计量时，观测值为 3.000，p 0.180。</p>"
+
+#: guide
+msgid "<h4>Sample data 2: a larger trial</h4>"
+msgstr "<h4>示例数据 2：较大的试验</h4>"
+
+#: guide
+msgid "arm"
+msgstr "arm"
+
+#: guide
+msgid "block"
+msgstr "block"
+
+#: guide
+msgid "<p>Two comparisons (T1 and T2 against the control), permuting within the 6 blocks. When there are more randomizations than the enumeration limit (default 20,000), the p-values are simulated from the chosen number of randomizations and the table reports the Monte Carlo standard error.</p>"
+msgstr "<p>两个比较（T1 和 T2 分别对控制组），在 6 个区组内进行排列。当随机化的数量超过枚举上限（默认 20,000）时，p 值由指定次数的随机化模拟得到，表中给出蒙特卡罗标准误。</p>"
+
+#: guide
+msgid "<h3>Multiple Outcomes: data and setup</h3>"
+msgstr "<h3>多个结果变量：数据与设置</h3>"
+
+#: guide
+msgid "<p>When an experiment measures several outcomes, some will look significant by chance. This analysis adjusts the p-values of the treatment effects for the number of outcomes.</p>"
+msgstr "<p>当一项实验测量多个结果变量时，其中一些会因偶然而显得显著。本分析根据结果变量的个数调整处理效应的 p 值。</p>"
+
+#: guide
+msgid "<h4>Sample data</h4>"
+msgstr "<h4>示例数据</h4>"
+
+#: guide
+msgid "baseline"
+msgstr "baseline"
+
+#: guide
+msgid "Bonferroni, Holm, Benjamini-Hochberg, Westfall-Young min-p, Romano-Wolf (defaults)"
+msgstr "Bonferroni、Holm、Benjamini-Hochberg、Westfall-Young min-p、Romano-Wolf（默认）"
+
+#: guide
+msgid "<p>Effects of T2 against the control: y1 0.432 (p &lt; .001), y2 0.395 (p 0.0002), y3 -0.134 (p 0.146), y4 0.089 (p 0.405). Adjusted p-values for y2: Bonferroni 0.0007, Holm 0.0006, Benjamini-Hochberg 0.0004; for y3: Bonferroni 0.583, Holm 0.292, Benjamini-Hochberg 0.194, Westfall-Young 0.263, Romano-Wolf 0.255 (permutation and bootstrap results depend on the seed; with seed 1234 and the defaults they are as stated). The treatment must have exactly two groups in the comparison: type the group of interest in <i>Treatment group value</i> when there are more.</p>"
+msgstr "<p>T2 相对于控制组的效应：y1 为 0.432（p &lt; .001），y2 为 0.395（p 0.0002），y3 为 -0.134（p 0.146），y4 为 0.089（p 0.405）。y2 的调整后 p 值：Bonferroni 0.0007，Holm 0.0006，Benjamini-Hochberg 0.0004；y3 的调整后 p 值：Bonferroni 0.583，Holm 0.292，Benjamini-Hochberg 0.194，Westfall-Young 0.263，Romano-Wolf 0.255（排列和自助法的结果取决于种子；种子为 1234 且用默认设置时，结果即如上所示）。比较中处理必须恰好有两个组；组数更多时，请在<i>处理组取值</i>中输入关注的那个组。</p>"
+
+#: guide
+msgid "<h3>Bounds under Attrition: data and setup</h3>"
+msgstr "<h3>样本流失下的边界：数据与设置</h3>"
+
+#: guide
+msgid "<p>Gives bounds for the treatment effect when the outcome is missing for some units, and the missingness may depend on the treatment.</p>"
+msgstr "<p>当部分个体的结果变量缺失、且缺失可能取决于处理时，给出处理效应的边界。</p>"
+
+#: guide
+msgid "<h4>Sample data: differential attrition</h4>"
+msgstr "<h4>示例数据：差异性样本流失</h4>"
+
+#: guide
+msgid "endline (missing = not observed)"
+msgstr "endline（缺失 = 未被观测到）"
+
+#: guide
+msgid "<p>Response rates are 91.7% in the control and 71.2% in T2, so 22.3% of the observed T2 outcomes are trimmed. Expected: difference in means of the observed 0.526; Lee bounds 0.106 to 0.944 (bootstrap s.e. 0.144 and 0.143); 95% Imbens-Manski interval -0.130 to 1.179. With T1 as the treatment group (rates 86.4% and 91.7%): bounds 0.219 to 0.487, interval -0.006 to 0.708. With covariate <i>block</i> in the tightening box, T2: bounds 0.166 to 0.916.</p>"
+msgstr "<p>回应率在控制组为 91.7%，在 T2 为 71.2%，因此修剪掉观测到的 T2 结果的 22.3%。预期结果：已观测值的均值之差 0.526；Lee 边界 0.106 至 0.944（自助法标准误 0.144 和 0.143）；95% Imbens-Manski 区间 -0.130 至 1.179。以 T1 为处理组时（回应率 86.4% 和 91.7%）：边界 0.219 至 0.487，区间 -0.006 至 0.708。在收紧边界的框中放入协变量 <i>block</i> 时，T2 的边界为 0.166 至 0.916。</p>"
+
+#: guide
+msgid "<p>The outcome variable must be numeric with an empty cell (missing value) for every unit that was not observed. Units whose treatment value is missing are dropped.</p>"
+msgstr "<p>结果变量必须是数值型，且对每个未被观测到的个体留空（缺失值）。处理取值缺失的个体会被剔除。</p>"
+
+#: guide
+msgid "<h3>Worst-Case Bounds: data and setup</h3>"
+msgstr "<h3>最坏情形边界：数据与设置</h3>"
+
+#: guide
+msgid "<p>Bounds on the average treatment effect that rely on no, or only weak, assumptions: instead of one number that needs strong assumptions, a range that the data alone support. Use it to see how much of a result comes from the data and how much from assumptions, when outcomes are missing or when people chose the treatment.</p>"
+msgstr "<p>不依赖任何假设、或只依赖弱假设的平均处理效应的边界：它不是需要强假设的单个数字，而是仅由数据即可支持的一个范围。当结果缺失或人们自行选择处理时，可用它看出结果中有多少来自数据、多少来自假设。</p>"
+
+#: guide
+msgid "<h4>Sample data 1: random assignment, missing outcomes</h4>"
+msgstr "<h4>示例数据 1：随机分配，结果缺失</h4>"
+
+#: guide
+msgid "endline"
+msgstr "endline"
+
+#: guide
+msgid "<p>29% of the T2 outcomes and 8% of the control outcomes are missing. The range of the outcome is the observed range, -3.684 to 3.939. Expected: difference in the observed means 0.526 (s.e. 0.125); bounds on the average effect -1.056 to 1.774, 95% interval -1.374 to 2.040. The bounds are wide because the missing outcomes could be anywhere in the range; the analysis <i>Bounds under Attrition</i> gives much narrower bounds for the units that respond under both assignments, at the price of the monotonicity assumption.</p>"
+msgstr "<p>T2 的结果有 29% 缺失，控制组有 8% 缺失。结果变量的范围用的是观测到的范围，即 -3.684 至 3.939。预期结果：已观测均值之差 0.526（标准误 0.125）；平均效应的边界 -1.056 至 1.774，95% 区间 -1.374 至 2.040。由于缺失的结果可以落在范围内的任何位置，边界较宽；<i>样本流失下的边界</i>分析以单调性假设为代价，对在两种分配下都回应的个体给出窄得多的边界。</p>"
+
+#: guide
+msgid "<h4>Sample data 2: people chose the programme</h4>"
+msgstr "<h4>示例数据 2：人们自行选择了项目</h4>"
+
+#: guide
+msgid "<b>Simulated selection into a programme</b>"
+msgstr "<b>Simulated selection into a programme</b>"
+
+#: guide
+msgid "employed"
+msgstr "employed"
+
+#: guide
+msgid "program"
+msgstr "program"
+
+#: guide
+msgid "Treatment not random"
+msgstr "处理不是随机的"
+
+#: guide
+msgid "0 and 1"
+msgstr "0 和 1"
+
+#: guide
+msgid "<p>1,500 people, 48% joined the programme; the true average effect is 0.233. The difference in means is 0.427 (s.e. 0.023), too large because people with better prospects join. Expected bounds on the effect: no assumptions -0.288 to 0.712 (the width is always the range of the outcome); monotone treatment response 0.000 to 0.712; monotone treatment selection -0.288 to 0.427; both 0.000 to 0.427, interval 0.000 to 0.465: the effect is not negative and at most the difference in means.</p>"
+msgstr "<p>1,500 人中 48% 参加了该项目；真实平均效应为 0.233。均值之差为 0.427（标准误 0.023），偏大，因为前景更好的人更愿意参加。预期的效应边界：无假设为 -0.288 至 0.712（宽度总等于结果变量的范围）；单调处理反应为 0.000 至 0.712；单调处理选择为 -0.288 至 0.427；两者同时为 0.000 至 0.427，区间 0.000 至 0.465：效应不为负，且至多等于均值之差。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit. The outcome has an empty cell when it was not observed (only in the situation with random assignment). The treatment variable has two groups. Type the lowest and highest possible values of the outcome when you know them (0 and 1 for a yes or no outcome); otherwise the observed range is used.</p>"
+msgstr "<h4>数据格式</h4><p>每个个体一行。结果未被观测到时，结果变量留空（仅限于随机分配的情形）。处理变量有两个组。若已知结果变量可能的最小值和最大值，请输入（是/否结果变量为 0 和 1）；否则使用观测到的范围。</p>"
+
+#: guide
+msgid "<h3>Subgroup Effects: data and setup</h3>"
+msgstr "<h3>子群效应：数据与设置</h3>"
+
+#: guide
+msgid "<p>Estimates the treatment effect separately in the subgroups of one or more categorical variables (gender, age group, region), tests whether the effect really differs between the subgroups of each variable, and adjusts the p-values for the number of subgroups examined.</p>"
+msgstr "<p>在一个或多个分类变量（性别、年龄组、地区）的各子群中分别估计处理效应，检验每个变量的各子群之间效应是否真的不同，并根据所考察的子群个数调整 p 值。</p>"
+
+#: guide
+msgid "<b>Simulated subgroup trial</b>"
+msgstr "<b>Simulated subgroup trial</b>"
+
+#: guide
+msgid "arm (control group and treatment group: leave blank)"
+msgstr "arm（控制组和处理组取值：留空）"
+
+#: guide
+msgid "gender, agegroup, region"
+msgstr "gender, agegroup, region"
+
+#: guide
+msgid "<p>800 people randomized to control or treated; the effect is 0.15 for men and 0.75 for women and does not depend on age group or region. Expected: effect in the whole sample 0.505 (s.e. 0.080, interval 0.348 to 0.663); men 0.118 (s.e. 0.114, p 0.303), women 0.869 (s.e. 0.108, p &lt; .001); under 40 0.578 and 40 and over 0.423; north 0.434, south 0.308, east 0.772. Interaction tests: gender F(1, 796) = 22.94, p &lt; .001; age group F = 0.92, p 0.339; region F(2, 794) = 2.71, p 0.067 (Holm-adjusted 0.134): east looks larger but the data do not show that regions differ. With covariate <i>baseline</i> and the estimator <i>Covariates and blocks added</i> the effects become 0.198 for men and 0.917 for women.</p>"
+msgstr "<p>800 人随机分配到控制或处理；效应对男性为 0.15，对女性为 0.75，与年龄组和地区无关。预期结果：整个样本中的效应 0.505（标准误 0.080，区间 0.348 至 0.663）；男性 0.118（标准误 0.114，p 0.303），女性 0.869（标准误 0.108，p &lt; .001）；40 岁以下 0.578，40 岁及以上 0.423；north 0.434，south 0.308，east 0.772。交互作用检验：gender F(1, 796) = 22.94，p &lt; .001；agegroup F = 0.92，p 0.339；region F(2, 794) = 2.71，p 0.067（Holm 调整后 0.134）：east 看起来更大，但数据并未显示各地区之间存在差异。使用协变量 <i>baseline</i> 和估计量 <i>加入协变量和区组</i> 时，效应对男性为 0.198，对女性为 0.917。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit. The treatment variable holds two groups (or more: pick the two to compare with the control and treatment group values). Subgroup variables are categorical: text, or numbers set to Nominal in the Data tab. Units with a missing value in a variable used are dropped.</p>"
+msgstr "<h4>数据格式</h4><p>每个个体一行。处理变量包含两个组（组数更多时，用控制组取值和处理组取值选出要比较的两个组）。子群变量是分类变量：文本，或在数据选项卡中设为名义的数字。所用变量中有缺失值的个体会被剔除。</p>"
+
+#: guide
+msgid "<h3>Factorial Design: data and setup</h3>"
+msgstr "<h3>析因设计：数据与设置</h3>"
+
+#: guide
+msgid "<p>For experiments in which two treatments were assigned independently and every combination occurs (a 2 x 2 or 3 x 2 factorial design): the effect of each treatment, averaged over the other and within each of its levels, and whether the effect of one depends on the other.</p>"
+msgstr "<p>适用于两个处理被独立分配、且每种组合都会出现的实验（2 × 2 或 3 × 2 析因设计）：求每个处理的效应（对另一个处理取平均，以及在其各水平内），并检验一个处理的效应是否取决于另一个。</p>"
+
+#: guide
+msgid "<b>Simulated factorial trial</b>"
+msgstr "<b>Simulated factorial trial</b>"
+
+#: guide
+msgid "savings"
+msgstr "savings"
+
+#: guide
+msgid "message (control level: none)"
+msgstr "message（控制水平：none）"
+
+#: guide
+msgid "incentive (control level: no)"
+msgstr "incentive（控制水平：no）"
+
+#: guide
+msgid "<p>900 people randomized to a message (none, info, reminder) crossed with a cash incentive (no, yes); the true effects are info 0.4, reminder 0.6, incentive 0.5 and 0.7 more for a reminder with the incentive. Expected: main effects info 0.633 (s.e. 0.143), reminder 1.091 (0.145), incentive 0.667 (0.117); simple effects of the incentive: 0.368 without a message, 0.276 with the info, 1.357 with the reminder; interaction (reminder x incentive) 0.989 (s.e. 0.289, p 0.001), (info x incentive) -0.091 (p 0.749); joint test of the interactions F(2, 894) = 8.71, p &lt; .001. Ignoring the other factor, the incentive effect is 0.619 and the reminder effect 1.047.</p>"
+msgstr "<p>900 人随机分配到一条信息（none、info、reminder）与现金激励（no、yes）的交叉组合；真实效应为 info 0.4、reminder 0.6、激励 0.5，reminder 与激励同时出现时再加 0.7。预期结果：主效应 info 0.633（标准误 0.143）、reminder 1.091（0.145）、激励 0.667（0.117）；激励的简单效应：无信息时 0.368，info 时 0.276，reminder 时 1.357；交互作用（reminder × 激励）0.989（标准误 0.289，p 0.001），（info × 激励）-0.091（p 0.749）；交互作用的联合检验 F(2, 894) = 8.71，p &lt; .001。忽略另一因素时，激励的效应为 0.619，reminder 的效应为 1.047。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit with a variable for each factor (text or numbers, set numeric factors to Nominal) and the outcome. The control level of each factor is the first value unless you type it. Every cell (combination of levels) needs units.</p>"
+msgstr "<h4>数据格式</h4><p>每个个体一行，每个因素一个变量（文本或数字；数值型因素请设为名义），再加结果变量。各因素的控制水平，除非自行输入，否则是第一个取值。每个单元格（水平的组合）都需要有个体。</p>"
+
+#: guide
+msgid "<h3>Power and Sample Size: data and setup</h3>"
+msgstr "<h3>检验功效与样本量：数据与设置</h3>"
+
+#: guide
+msgid "<p>Plans an experiment: the power of a design, the smallest effect it can detect, or the sample needed. No data are required; an outcome, a cluster and covariates from an open dataset can supply the standard deviation, the intracluster correlation and R2.</p>"
+msgstr "<p>规划实验：设计的检验功效、能检测到的最小效应，或所需的样本量。不需要数据；也可以用已打开数据集中的结果变量、聚类和协变量提供标准差、组内相关和 R2。</p>"
+
+#: guide
+msgid "<h4>Examples</h4>"
+msgstr "<h4>示例</h4>"
+
+#: guide
+msgid "Power; standard deviation 1; effect 0.3; total units 200; share treated 0.5"
+msgstr "检验功效；标准差 1；效应 0.3；个体总数 200；处理比例 0.5"
+
+#: guide
+msgid "power 0.560"
+msgstr "检验功效 0.560"
+
+#: guide
+msgid "Minimum detectable effect; 200 units; target power 0.8"
+msgstr "最小可检测效应；200 个个体；目标检验功效 0.8"
+
+#: guide
+msgid "0.398 standard deviations"
+msgstr "0.398 个标准差"
+
+#: guide
+msgid "Sample size; effect 0.3; target power 0.8"
+msgstr "样本量；效应 0.3；目标检验功效 0.8"
+
+#: guide
+msgid "176 treated and 175 control, 351 units"
+msgstr "处理组 176、控制组 175，共 351 个个体"
+
+#: guide
+msgid "Cluster randomization; 40 clusters; 25 units per cluster; intracluster correlation 0.05; effect 0.25; Calculate power"
+msgstr "整群随机化；40 个聚类；每个聚类 25 个个体；组内相关 0.05；效应 0.25；计算内容：检验功效"
+
+#: guide
+msgid "power 0.738 (design effect 2.2)"
+msgstr "检验功效 0.738（设计效应 2.2）"
+
+#: guide
+msgid "Cluster randomization; Calculate sample size; effect 0.25; target power 0.8"
+msgstr "整群随机化；计算内容：样本量；效应 0.25；目标检验功效 0.8"
+
+#: guide
+msgid "47 clusters (24 treated, 23 control)"
+msgstr "47 个聚类（处理 24 个、控制 23 个）"
+
+#: guide
+msgid "<p>To take the standard deviation and correlation from data: open <b>Simulated cluster randomized trial</b>, tick <i>Take standard deviation, correlation and R2 from the data</i>, put <i>y</i> under Outcome (standard deviation 1.223), <i>school</i> under Cluster (intracluster correlation 0.109) and <i>baseline</i> under Covariates.</p>"
+msgstr "<p>要从数据中取标准差和相关，请打开 <b>Simulated cluster randomized trial</b>，勾选 <i>从数据中取标准差、相关和 R2</i>，把 <i>y</i> 放入结果变量（标准差 1.223），<i>school</i> 放入聚类（组内相关 0.109），<i>baseline</i> 放入协变量。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul><li><b>Effect to detect</b>, in the units of the outcome; the standard deviation converts it to standard deviations.</li><li><b>R2 and number of covariates</b>: baseline covariates that predict the outcome reduce the variance.</li>"
+msgstr "<h4>选项</h4><ul><li><b>要检测的效应</b>：以结果变量的单位表示；标准差用于把它换算成以标准差为单位的值。</li><li><b>R2 和协变量个数</b>：能预测结果变量的基线协变量会降低方差。</li>"
+
+#: guide
+msgid "<li><b>Cluster design</b>: total number of clusters, units per cluster (the average), the intracluster correlation and the coefficient of variation of the cluster sizes.</li></ul>"
+msgstr "<li><b>整群设计</b>：聚类总数、每个聚类的个体数（平均值）、组内相关，以及聚类规模的变异系数。</li></ul>"
+
+#: guide
+msgid "<h3>Balance and Attrition: data and setup</h3>"
+msgstr "<h3>平衡与样本流失：数据与设置</h3>"
+
+#: guide
+msgid "<p>Checks that randomization produced comparable groups at baseline and that the outcome was observed equally often in every group.</p>"
+msgstr "<p>检查随机化是否在基线上产生了可比的组，以及结果变量在各组中被观测到的频率是否相同。</p>"
+
+#: guide
+msgid "baseline, age, female"
+msgstr "baseline, age, female"
+
+#: guide
+msgid "<p>Expected: all standardised differences below 0.13 and all p-values above 0.2; joint tests T1 F 0.24 (p 0.87), T2 F 0.92 (p 0.43), with randomization p-values 0.86 and 0.42. Response rates: control 91.7%, T1 86.4%, T2 71.2%; the T2 difference from the control is -0.205 (p &lt; .001): differential attrition. The covariates also predict response differently across groups (F 3.48, p 0.002).</p>"
+msgstr "<p>预期结果：所有标准化差异都低于 0.13，所有 p 值都高于 0.2；联合检验 T1 的 F 为 0.24（p 0.87），T2 的 F 为 0.92（p 0.43），随机化 p 值为 0.86 和 0.42。回应率：控制组 91.7%，T1 86.4%，T2 71.2%；T2 与控制组的差为 -0.205（p &lt; .001）：存在差异性样本流失。协变量对回应的预测作用在各组之间也不同（F 3.48，p 0.002）。</p>"
+
+#: guide
+msgid "<h3>Treatment Effects: method notes</h3>"
+msgstr "<h3>处理效应：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>In a randomized experiment the effect of a treatment is identified by comparing the groups. The estimators here differ in how they use baseline information; none needs a model of the outcome to be correct.</p>"
+msgstr "<h4>功能</h4><p>在随机化实验中，处理的效应通过比较各组来识别。这里的各个估计量在如何利用基线信息上有所不同，但都不要求结果变量的模型正确。</p>"
+
+#: guide
+msgid "<h4>Estimator</h4><ul><li><b>Difference in means</b>: the control mean subtracted from the arm mean. With HC2 standard errors this is the conservative Neyman variance.</li>"
+msgstr "<h4>估计量</h4><ul><li><b>均值之差</b>：各组均值减去控制组均值。使用 HC2 标准误时，它就是偏保守的 Neyman 方差。</li>"
+
+#: guide
+msgid "<li><b>Covariates added</b>: ordinary regression of the outcome on the arms and the baseline covariates; usually more precise, but the arm coefficient can be biased by the way the covariates enter when the groups differ in size.</li>"
+msgstr "<li><b>加入协变量</b>：把结果变量对各处理组和基线协变量做普通回归；通常更精确，但各组规模不同时，处理组系数可能因协变量进入的方式而产生偏差。</li>"
+
+#: guide
+msgid "<li><b>Covariates interacted with the arms (Lin, 2013)</b>: the covariates, centred at their means, are interacted with every arm. This estimates the average effect without bias and is never less precise than the difference in means asymptotically.</li>"
+msgstr "<li><b>协变量与各处理组交互（Lin, 2013）</b>：把以均值中心化的协变量与每个处理组交互。这样可以无偏地估计平均效应，且在渐近意义上精度不会低于均值之差。</li>"
+
+#: guide
+msgid "<li><b>Block</b>: blocks of randomization enter as fixed effects.</li></ul>"
+msgstr "<li><b>区组</b>：随机化的区组作为固定效应进入模型。</li></ul>"
+
+#: guide
+msgid "<h4>Standard errors</h4><ul><li>Classical; robust HC1 (as Stata <i>robust</i>), HC2 and HC3, which correct for leverage and are better in small samples (HC2 is the default); for cluster randomization CR1 (as Stata <i>cluster</i>) or CR2 (Bell and McCaffrey, 2002), which corrects the bias of the cluster-robust variance and uses Satterthwaite degrees of freedom (default with a cluster variable).</li>"
+msgstr "<h4>标准误</h4><ul><li>经典标准误；稳健 HC1（与 Stata 的 <i>robust</i> 相同）、HC2 和 HC3 修正了杠杆值，在小样本中表现更好（默认为 HC2）；整群随机化时用 CR1（与 Stata 的 <i>cluster</i> 相同）或 CR2（Bell and McCaffrey, 2002）：CR2 修正了聚类稳健方差的偏差，并使用 Satterthwaite 自由度（有聚类变量时的默认）。</li>"
+
+#: guide
+msgid "<li>Intervals and p-values use the t distribution with the degrees of freedom named in the table note.</li></ul>"
+msgstr "<li>区间和 p 值使用 t 分布，自由度见表中的说明。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Intention-to-treat effects of the assignment: no allowance for non-compliance (see the IV family) or attrition (see Balance and Attrition). A design with blocks estimated by regression weights the blocks by their treatment variance; with equal blocks and shares this equals the block-weighted effect. Results equal the R package estimatr (lm_robust, lm_lin) and Stata regress with the vce options.</p>"
+msgstr "<h4>局限</h4><p>这里是分配的意向性处理（intention-to-treat）效应：没有考虑不依从（见工具变量家族）或样本流失（见“平衡与样本流失”）。用回归估计带区组的设计时，各区组按其处理方差加权；若各区组大小和处理比例都相等，则等于按区组加权的效应。结果与 R 包 estimatr（lm_robust、lm_lin）以及使用 vce 选项的 Stata regress 一致。</p>"
+
+#: guide
+msgid "<h3>Randomization Inference: method notes</h3>"
+msgstr "<h3>随机化推断：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>The sharp null says that no unit is affected by the treatment, so every unit's outcome would be the same under any assignment. The assignment is then re-drawn with the actual randomization scheme and the statistic is recomputed; the p-value is the share of re-draws with a statistic at least as extreme as the observed one (Fisher, 1935). It is exact in any sample size, because the only randomness is the assignment.</p>"
+msgstr "<h4>功能</h4><p>精确原假设认为没有任何个体受到处理的影响，所以无论怎样分配，每个个体的结果都不变。于是按实际的随机化方案重新抽取分配，并重新计算统计量；p 值是统计量至少与观测值同样极端的重新抽取所占的比例（Fisher, 1935）。由于唯一的随机性来自分配，它在任何样本量下都是精确的。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul><li><b>Block</b>: assignments are permuted within blocks. <b>Cluster</b>: whole clusters are permuted; statistics are computed on the units.</li>"
+msgstr "<h4>选项</h4><ul><li><b>区组</b>：在区组内对分配进行排列。<b>聚类</b>：以整个聚类为单位进行排列；统计量按个体计算。</li>"
+
+#: guide
+msgid "<li><b>Test statistic</b>: difference in means (sensitive to a shift of the mean), difference in mean ranks (robust to outliers) or the studentised difference.</li>"
+msgstr "<li><b>检验统计量</b>：均值之差（对均值的平移敏感）、平均秩之差（对异常值稳健）或学生化之差。</li>"
+
+#: guide
+msgid "<li><b>Hypothesised constant effect</b>: tests that every unit's outcome changes by exactly this amount (default 0).</li>"
+msgstr "<li><b>假设的常数效应</b>：检验每个个体的结果恰好改变这个量的假设（默认 0）。</li>"
+
+#: guide
+msgid "<li><b>Enumerate all randomizations up to</b> and <b>Number of simulated randomizations</b>: when the number of possible assignments is not above the limit, all are used and the p-value is exact; otherwise the stated number is drawn using the seed, and the table gives the Monte Carlo standard error.</li>"
+msgstr "<li><b>枚举全部随机化的上限</b>和<b>模拟的随机化次数</b>：当可能的分配数不超过上限时，使用全部分配，p 值是精确的；否则用种子抽取指定的次数，表中给出蒙特卡罗标准误。</li>"
+
+#: guide
+msgid "<li><b>Confidence interval</b>: the constant effects not rejected at the chosen level (test inversion), for the difference in means.</li></ul>"
+msgstr "<li><b>置信区间</b>：在所选水平上不被拒绝的常数效应的集合（检验反转），仅适用于均值之差。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>The interval assumes one common effect; it is not a confidence interval for the average effect when effects vary. For more than two arms each treated arm is compared with the control using only the units of the two groups. Results equal the R package ri2 on the same randomizations.</p>"
+msgstr "<h4>局限</h4><p>该区间假定所有个体有同一个效应；当效应因人而异时，它不是平均效应的置信区间。多于两个组时，每个处理组只使用这两个组的个体与控制组比较。结果与在相同随机化上运行的 R 包 ri2 一致。</p>"
+
+#: guide
+msgid "<h3>Multiple Outcomes: method notes</h3>"
+msgstr "<h3>多个结果变量：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>With m outcomes tested at the 5% level, the chance of at least one false positive is far above 5%. The adjustments change the p-values so that the error rate is controlled over all outcomes together.</p>"
+msgstr "<h4>功能</h4><p>对 m 个结果变量都在 5% 水平上做检验时，至少出现一个假阳性的概率远高于 5%。各种调整会改变 p 值，使得所有结果变量合在一起的错误率得到控制。</p>"
+
+#: guide
+msgid "<h4>Methods</h4><ul><li><b>Family-wise error rate</b> (the probability of any false rejection): Bonferroni and Sidak (conservative), Holm and Hochberg (uniformly more powerful), Westfall-Young step-down and Romano-Wolf step-down. The last three use the correlation between outcomes: Westfall-Young permutes the treatment (min-p or max-t version), Romano-Wolf uses a studentised bootstrap. They are less conservative when outcomes are correlated.</li>"
+msgstr "<h4>方法</h4><ul><li><b>族错误率</b>（出现任何一次错误拒绝的概率）：Bonferroni 和 Sidak（保守）、Holm 和 Hochberg（一致地更有功效）、Westfall-Young 逐步下降法和 Romano-Wolf 逐步下降法。后三种利用结果变量之间的相关：Westfall-Young 对处理做排列（min-p 或 max-t 版本），Romano-Wolf 用学生化的自助法；结果变量相关时它们不那么保守。</li>"
+
+#: guide
+msgid "<li><b>False discovery rate</b> (the expected share of false findings among the findings): Benjamini-Hochberg and, allowing any dependence, Benjamini-Yekutieli.</li></ul>"
+msgstr "<li><b>错误发现率</b>（所有发现中错误发现所占比例的期望）：Benjamini-Hochberg，以及允许任意相依的 Benjamini-Yekutieli。</li></ul>"
+
+#: guide
+msgid "<h4>Estimation</h4><p>Each outcome gets a classical t test of the treatment effect (adjusted for the covariates and blocks if given); the permutation and bootstrap are based on the same statistics. Permutations stay within blocks. <b>Random seed</b> makes the resampling reproducible.</p>"
+msgstr "<h4>估计</h4><p>对每个结果变量做处理效应的经典 t 检验（若给出协变量和区组则予以调整）；排列和自助法基于同样的统计量。排列在区组内部进行。<b>随机种子</b>使重抽样可以复现。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Two groups at a time. The outcomes must be a pre-specified family. Results equal stats::p.adjust for the formula-based methods; the resampling methods agree with Stata wyoung and rwolf up to resampling error.</p>"
+msgstr "<h4>局限</h4><p>每次两个组。结果变量必须是事先指定的一族。基于公式的方法，结果与 stats::p.adjust 一致；重抽样的方法，在重抽样误差范围内与 Stata 的 wyoung 和 rwolf 一致。</p>"
+
+#: guide
+msgid "<h3>Bounds under Attrition: method notes</h3>"
+msgstr "<h3>样本流失下的边界：方法说明</h3>"
+
+#: guide
+msgid "<h4>The problem</h4><p>When the outcome is missing for some units (they dropped out, could not be found, or have no wage because they do not work), comparing the observed outcomes of the groups is no longer a randomized comparison if the treatment changes who is observed. The estimate then mixes the effect with a difference in who responds.</p>"
+msgstr "<h4>问题</h4><p>当部分个体的结果缺失（退出了、找不到了，或因为不工作而没有工资）时，如果处理改变了谁会被观测到，那么比较各组已观测的结果就不再是随机化的比较。此时估计值混杂着效应与回应者构成的差异。</p>"
+
+#: guide
+msgid "<h4>Lee (2009) bounds</h4><p>Assume the treatment moves response in one direction for everybody (<i>monotonicity</i>). Then the group with the higher response rate contains a share q = (higher rate - lower rate) / higher rate of units that would not have responded in the other group. If you remove that share of the observed outcomes of the group, what is left is comparable with the other group. Which outcomes to remove is unknown, so remove the highest ones for the lower bound and the lowest ones for the upper bound. The bounds are for the effect on units that respond under either assignment.</p>"
+msgstr "<h4>Lee (2009) 边界</h4><p>假定处理使所有人的回应都朝同一方向变化（<i>单调性</i>）。那么回应率较高的组中，含有比例 q =（较高回应率 − 较低回应率）/ 较高回应率 的个体，他们在另一个组中本来不会回应。把该组已观测结果中这个比例的个体去掉，剩下的就可与另一个组相比。要去掉哪些结果是未知的，所以求下界时去掉最高的，求上界时去掉最低的。这些边界针对的是在任一种分配下都会回应的个体的效应。</p>"
+
+#: guide
+msgid "<h4>Inference</h4><p>The standard errors are bootstrap standard errors of the two bounds (resampling within groups). The confidence interval is the Imbens-Manski (2004) interval, [lower - c se, upper + c se], with c chosen so that the interval covers the effect, not only the bounds, with the stated probability; it is narrower than the union of two ordinary intervals when the bounds are wide.</p>"
+msgstr "<h4>推断</h4><p>标准误是两个边界的自助法标准误（在组内重抽样）。置信区间是 Imbens-Manski (2004) 区间 [下界 − c × 标准误, 上界 + c × 标准误]，c 的取法使区间以所述概率覆盖效应本身，而不只是覆盖边界；边界较宽时，它比两个普通区间的并集更窄。</p>"
+
+#: guide
+msgid "<h4>Tightening</h4><p>A categorical baseline covariate (for example the block) lets the trimming be done within its cells; the cell bounds are averaged with the cell shares of the units observed in the group that is not trimmed. The tightened bounds are never wider than the plain ones, in large samples.</p>"
+msgstr "<h4>收紧</h4><p>分类的基线协变量（例如区组）使修剪可以在其各单元格内进行；各单元格的边界按未被修剪的那个组中被观测到的个体所占的单元格比例取平均。在大样本中，收紧后的边界不会比原来的更宽。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Two groups at a time; the outcome is continuous. Monotonicity cannot be tested, but the sign of the effect on response is shown. A huge difference in response rates gives bounds too wide to be useful. The trimmed means remove the boundary observation in part (exact trimming), as Stata leebounds does.</p>"
+msgstr "<h4>局限</h4><p>每次两个组；结果变量是连续的。单调性无法检验，但会显示处理对回应的效应的符号。回应率相差极大时，边界会宽到没有用处。与 Stata 的 leebounds 一样，修剪后的均值会部分去掉位于边界上的观测（精确修剪）。</p>"
+
+#: guide
+msgid "<h3>Worst-Case Bounds: method notes</h3>"
+msgstr "<h3>最坏情形边界：方法说明</h3>"
+
+#: guide
+msgid "<h4>The idea</h4><p>The average effect is the mean outcome if everybody were treated minus the mean outcome if nobody were. For each unit only one of the two outcomes is observed. Manski (1990) asks what can be learned if nothing is assumed about the other one except that it lies between the lowest and the highest possible value: replace each unobserved outcome by the lowest value to get one end of the range, by the highest to get the other. The width of the bounds on the average effect is then the range of the outcome, whatever the data.</p>"
+msgstr "<h4>基本思路</h4><p>平均效应等于“所有人都接受处理时结果变量的均值”减去“无人接受处理时的均值”。对每个个体，两个结果中只有一个能被观测到。Manski (1990) 问的是：对另一个结果，除了知道它位于最低可能值和最高可能值之间之外什么也不假设，能了解到什么？把每个未被观测到的结果替换成最低值，得到范围的一端；替换成最高值，得到另一端。于是平均效应边界的宽度就是结果变量的范围，与数据无关。</p>"
+
+#: guide
+msgid "<h4>Two situations</h4><ul><li><b>Random assignment, missing outcomes</b>: the treatment arms are comparable, but some outcomes are missing. In each arm the observed units give the mean of the units observed and the missing ones are put at the lowest or highest value. With no missing outcomes the bounds collapse to the difference in means.</li>"
+msgstr "<h4>两种情形</h4><ul><li><b>随机分配，结果缺失</b>：各处理组可比，但部分结果缺失。在每个组中，由已观测的个体给出已观测个体的均值，缺失的个体取最低值或最高值。没有缺失结果时，边界收缩为均值之差。</li>"
+
+#: guide
+msgid "<li><b>Treatment not random</b>: units chose or were selected. The outcome of a treated unit under no treatment, and of a control under treatment, is unobserved. Two weak assumptions narrow the range: <b>monotone treatment response</b> (the treatment never lowers the outcome of anybody, so the effect is not negative and the unobserved outcome of a control under treatment is at least its observed outcome) and <b>monotone treatment selection</b> (the units that took the treatment would have had at least as high an average outcome under either treatment as those that did not, as when people with better prospects join). Together they give the bounds from 0 to the difference in means (Manski and Pepper, 2000).</li></ul>"
+msgstr "<li><b>处理不是随机的</b>：个体自行选择或被选中。处理组个体在不接受处理时的结果，以及控制组个体在接受处理时的结果，都观测不到。两个弱假设可以缩小范围：<b>单调处理反应</b>（处理不会降低任何人的结果，因此效应不为负，控制组个体在接受处理时未被观测到的结果至少不低于其已观测的结果）和<b>单调处理选择</b>（就像前景更好的人会参加那样，接受处理的个体在任一种处理下的平均结果，本来至少与未接受处理的个体一样高）。两者合在一起，给出从 0 到均值之差的边界（Manski and Pepper, 2000）。</li></ul>"
+
+#: guide
+msgid "<h4>Inference</h4><p>Bootstrap standard errors of the two bounds and the Imbens-Manski (2004) interval, which covers the effect itself, not only its bounds, with the stated probability. A set of assumptions that the data contradict (a lower bound above the upper bound) is shown empty.</p>"
+msgstr "<h4>推断</h4><p>使用两个边界的自助法标准误，以及以所述概率覆盖效应本身（而不只是覆盖边界）的 Imbens-Manski (2004) 区间。与数据相矛盾的一组假设（下界高于上界）显示为空。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>The outcome must be bounded and its range is known only by you: the observed range is used if you do not type it, which makes the bounds depend on the sample. Wide bounds are not a failure of the method but the honest size of the uncertainty without strong assumptions. Binary and bounded outcomes work best. Results equal the formulas of Manski and Pepper (2000); the calculation was checked against extreme imputation of the unobserved outcomes.</p>"
+msgstr "<h4>局限</h4><p>结果变量必须有界，而其范围只有您自己知道：若不输入，就用观测到的范围，这会使边界依赖于样本。边界较宽并不是方法的失败，而是在没有强假设时不确定性的真实大小。二元和有界的结果变量效果最好。结果与 Manski and Pepper (2000) 的公式一致；计算还用对未被观测到的结果做极端插补的方式核对过。</p>"
+
+#: guide
+msgid "<h3>Subgroup Effects: method notes</h3>"
+msgstr "<h3>子群效应：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>In each subgroup the treatment effect is the difference in mean outcomes between treated and control units (with covariates and block effects added if chosen), with a robust standard error. A separate regression of the outcome on the treatment, the subgroup variable and their interaction gives the <b>interaction test</b>: a Wald F test of whether the effects differ between the subgroups of a variable.</p>"
+msgstr "<h4>功能</h4><p>在每个子群中，处理效应是处理组与控制组结果变量均值之差（若选择，则加入协变量和区组效应），标准误是稳健的。把结果变量对处理、子群变量及其交互作用做另一个回归，得到<b>交互作用检验</b>：检验一个变量的各子群之间效应是否不同的 Wald F 检验。</p>"
+
+#: guide
+msgid "<h4>Reading the results</h4><ul><li>Do not conclude that subgroups differ because one effect is significant and another is not: the difference between a significant and a non-significant result is not itself significant. The interaction test is the right question.</li>"
+msgstr "<h4>如何阅读结果</h4><ul><li>不要因为一个效应显著而另一个不显著，就断定子群之间有差异：显著与不显著的结果之间的差异本身未必显著。交互作用检验才是正确的问题。</li>"
+
+#: guide
+msgid "<li>With many subgroups some effects will be significant by chance. The adjusted p-values (Holm and Bonferroni control the chance of any false finding; Benjamini-Hochberg the share of false findings) correct for the number of subgroup effects in the table; the interaction tests are adjusted across the subgroup variables.</li>"
+msgstr "<li>子群很多时，有些效应会因偶然而显著。调整后的 p 值（Holm 和 Bonferroni 控制出现任何错误发现的概率，Benjamini-Hochberg 控制错误发现的比例）根据表中子群效应的个数予以校正；交互作用检验则在各子群变量之间调整。</li>"
+
+#: guide
+msgid "<li>Subgroups should be chosen before looking at the data. Splitting a continuous variable into groups after the fact is a form of searching for a result.</li></ul>"
+msgstr "<li>子群应当在看数据之前选定。事后把连续变量分成若干组，就是在搜寻结果的一种做法。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Subgroups must be defined by pre-treatment variables. Two groups are compared; effects are for the subgroup as it is in the sample. Results equal estimatr::lm_robust within each subgroup and lmtest::waldtest with the HC2 covariance for the interaction test.</p>"
+msgstr "<h4>局限</h4><p>子群必须由处理前的变量来定义。比较的是两个组；效应针对的是样本中实际的子群。结果与各子群内的 R 的 estimatr::lm_robust 一致，交互作用检验与使用 HC2 协方差的 lmtest::waldtest 一致。</p>"
+
+#: guide
+msgid "<h3>Factorial Design: method notes</h3>"
+msgstr "<h3>析因设计：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>A regression with one mean per cell (combination of the two factors), plus covariates and block effects if given, gives the cell means; every effect is a linear combination of them with a robust standard error: <b>simple effects</b> (the effect of a factor within a level of the other), <b>main effects</b> (the average of the simple effects over the other factor, equal weights), <b>interactions</b> (the difference between two simple effects) and a joint F test of all interactions.</p>"
+msgstr "<h4>功能</h4><p>用每个单元格（两个因素的组合）一个均值的回归（若给出协变量和区组则一并加入）得到各单元格的均值；每个效应都是它们的线性组合，并带有稳健标准误：<b>简单效应</b>（一个因素在另一因素某一水平内的效应）、<b>主效应</b>（简单效应对另一因素取平均，权重相等）、<b>交互作用</b>（两个简单效应之差），以及对所有交互作用的联合 F 检验。</p>"
+
+#: guide
+msgid "<h4>Reading the results</h4><ul><li>If the interaction is small, the main effects summarise the design well and the factors act separately. If it is large, report the simple effects: the effect of one treatment depends on the other.</li>"
+msgstr "<h4>如何阅读结果</h4><ul><li>交互作用较小时，主效应能很好地概括这个设计，各因素各自起作用；交互作用较大时，应报告简单效应：一个处理的效应取决于另一个处理。</li>"
+
+#: guide
+msgid "<li>The table <i>ignoring the other factor</i> compares all units by one factor alone. In a design where both factors were randomized independently this is valid and uses the whole sample; with an interaction it averages the simple effects with the shares of the other factor's levels, and not with equal weights as the main effects do.</li>"
+msgstr "<li><i>忽略另一因素</i>的表只按一个因素比较所有个体。在两个因素被独立随机化的设计中，这样做是有效的，并使用整个样本；存在交互作用时，它是按另一因素各水平的比例对简单效应加权平均，而不像主效应那样用相等的权重。</li>"
+
+#: guide
+msgid "<li>Factorial designs have power for main effects but little for interactions: a non-significant interaction does not show there is none (Muralidharan, Romero and Wuthrich, 2019).</li></ul>"
+msgstr "<li>析因设计对主效应有检验功效，对交互作用却几乎没有：交互作用不显著并不表明不存在交互作用（Muralidharan, Romero and Wuthrich, 2019）。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Two factors, each with 2 to 6 levels, all cells present. Results equal estimatr::lm_robust and linear hypotheses (lh_robust) with HC2, and lmtest::waldtest for the joint test.</p>"
+msgstr "<h4>局限</h4><p>两个因素，每个有 2 至 6 个水平，所有单元格都必须有个体。结果与使用 HC2 的 estimatr::lm_robust 和线性假设（lh_robust）一致，联合检验与 lmtest::waldtest 一致。</p>"
+
+#: guide
+msgid "<h3>Power and Sample Size: method notes</h3>"
+msgstr "<h3>检验功效与样本量：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Power is the probability that the experiment, if the effect is the stated one, gives a significant result. It is computed exactly from the noncentral t distribution for the difference between two means; the same formula gives the smallest effect detectable with a given power and the smallest sample reaching it.</p>"
+msgstr "<h4>功能</h4><p>检验功效是：若效应取所设定的值，实验得到显著结果的概率。针对两个均值之差，它由非中心 t 分布精确算出；同一公式还给出在给定功效下可检测的最小效应，以及达到该功效所需的最小样本。</p>"
+
+#: guide
+msgid "<h4>Inputs</h4><ul><li><b>Standard deviation</b> of the outcome in the control group; <b>effect</b> in the outcome units.</li><li><b>R2 of covariates</b>: baseline covariates that explain a share R2 of the variance shrink the residual standard deviation by sqrt(1 - R2) and use one degree of freedom each.</li>"
+msgstr "<h4>输入</h4><ul><li>控制组中结果变量的<b>标准差</b>；以结果变量的单位表示的<b>效应</b>。</li><li><b>协变量的 R2</b>：解释了方差比例 R2 的基线协变量，使残差标准差缩小为原来的 sqrt(1 − R2) 倍，且每个协变量占用一个自由度。</li>"
+
+#: guide
+msgid "<li><b>Cluster randomization</b>: units in a cluster are correlated, so the variance is multiplied by the design effect 1 + ((CV^2 + 1) m - 1) rho; the t distribution has (clusters - 2) degrees of freedom.</li></ul>"
+msgstr "<li><b>整群随机化</b>：聚类内的个体是相关的，因此方差要乘以设计效应 1 + ((CV^2 + 1) m − 1) rho；t 分布的自由度为（聚类个数 − 2）。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Continuous outcome, two groups, equal-sized clusters unless a coefficient of variation is given; multiple comparisons are not allowed for (use a smaller significance level). Results equal the R package pwr and Stata power twomeans.</p>"
+msgstr "<h4>局限</h4><p>连续的结果变量、两个组；除非给出变异系数，否则聚类规模相等；未考虑多重比较（请使用更小的显著性水平）。结果与 R 包 pwr 和 Stata 的 power twomeans 一致。</p>"
+
+#: guide
+msgid "<h3>Balance and Attrition: method notes</h3>"
+msgstr "<h3>平衡与样本流失：方法说明</h3>"
+
+#: guide
+msgid "<h4>Balance</h4><p>If assignment was random, baseline covariates should differ only by chance. The table shows the group means, the standardised difference (difference over the pooled standard deviation) and a Welch t test for each covariate and treated arm. Do not read single p-values as failures: with many covariates a few will be below .05. The <b>joint test</b> asks whether the covariates together predict assignment (F test of the regression of the arm on the covariates), with a randomization p-value from permuting the assignment (within blocks).</p>"
+msgstr "<h4>平衡</h4><p>如果分配是随机的，基线协变量应当只因偶然而有差异。表中给出各组的均值、标准化差异（差异除以合并标准差），以及每个协变量和每个处理组的 Welch t 检验。不要把单个 p 值当作失败的标志：协变量很多时，总会有几个低于 .05。<b>联合检验</b>检验协变量合在一起能否预测分配（把所属组对协变量做回归的 F 检验），并给出由（在区组内）排列分配得到的随机化 p 值。</p>"
+
+#: guide
+msgid "<h4>Attrition</h4><p>Add the outcome to see how many units have it. Different response rates by group (differential attrition) can bias the estimates even in a randomized trial. The second test asks whether the covariates predict response differently across groups (arm by covariate interactions). The analysis <i>Bounds under Attrition</i> gives Lee bounds for the effect when outcomes are missing.</p>"
+msgstr "<h4>样本流失</h4><p>加入结果变量即可看到有多少个体有结果值。各组回应率不同（差异性样本流失）时，即使是随机化试验，估计也可能产生偏差。第二项检验考察协变量对回应的预测作用在各组之间是否不同（处理组与协变量的交互作用）。结果缺失时效应的 Lee 边界，由 <i>样本流失下的边界</i> 分析给出。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Balance tests do not prove that randomization worked and cannot detect unobserved imbalance. Standardised differences of binary covariates use the sample variances of the two groups.</p>"
+msgstr "<h4>局限</h4><p>平衡检验并不能证明随机化有效，也无法发现未被观测到的失衡。二元协变量的标准化差异使用两个组的样本方差。</p>"
+
+#: guide
+msgid "Field"
+msgstr "字段"
+
+#: guide
+msgid "Set to"
+msgstr "设置为"
+
+#: guide
+msgid "Dataset"
+msgstr "数据集"
+
+#: guide
+msgid "Block"
+msgstr "区组"
+
+#: guide
+msgid "Covariates"
+msgstr "协变量"
+
+#: guide
+msgid "Methods"
+msgstr "方法"
+
+#: guide
+msgid "Lowest and highest possible outcome"
+msgstr "结果变量可能的最小值和最大值"
+
+#: guide
+msgid "Subgroup variables"
+msgstr "子群变量"
+
+#: guide
+msgid "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Experiments Family; the library lists each data set by the bold name below.</i></p>"
+msgstr "<p><i>示例数据请从 文件 &gt; 打开 &gt; 数据库 &gt; Experiments Family 中打开；库中各数据集以下面的粗体名称列出。</i></p>"
+

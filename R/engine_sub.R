@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Subgroup effects and factorial designs, built on the regression with robust variance of engine_effects.R (ex_ols).
 # Inference for single contrasts uses t with n - p residual degrees of freedom (G - 1 with clusters, CR1); joint tests use F.
 
@@ -37,7 +38,7 @@ ex_dummies <- function(f) { f <- droplevels(f); if (nlevels(f) < 2) return(NULL)
 ex_subgroup <- function(y, arm, groups, X = NULL, block = NULL, cluster = NULL, method = c("diff", "adjust"), se_type = "auto", level = 0.95, adjust = "holm", min_n = 4) {
     method <- match.arg(method)
     se_type <- ex_sub_se(se_type, cluster)
-    if (nlevels(arm) != 2) stop("Subgroup effects compare two groups; select the treatment and the control.", call. = FALSE)
+    if (nlevels(arm) != 2) stop(xl("Subgroup effects compare two groups; select the treatment and the control."), call. = FALSE)
     ok <- stats::complete.cases(y, arm, if (!is.null(X)) X, if (!is.null(block)) block, if (!is.null(cluster)) cluster, as.data.frame(groups))
     y <- y[ok]; arm <- droplevels(arm[ok]); groups <- lapply(groups, function(g) droplevels(g[ok]))
     if (!is.null(X)) X <- X[ok, , drop = FALSE]; if (!is.null(block)) block <- block[ok]; if (!is.null(cluster)) cluster <- cluster[ok]
@@ -47,8 +48,8 @@ ex_subgroup <- function(y, arm, groups, X = NULL, block = NULL, cluster = NULL, 
     rows <- list(); ints <- list()
     for (v in names(groups)) {
         g <- groups[[v]]
-        if (nlevels(g) < 2) stop(sprintf("The subgroup variable '%s' has a single value.", v), call. = FALSE)
-        if (nlevels(g) > 12) stop(sprintf("The subgroup variable '%s' has more than 12 values.", v), call. = FALSE)
+        if (nlevels(g) < 2) stop(sprintf(xl("The subgroup variable '%s' has a single value."), v), call. = FALSE)
+        if (nlevels(g) > 12) stop(sprintf(xl("The subgroup variable '%s' has more than 12 values."), v), call. = FALSE)
         for (lv in levels(g)) {
             s <- which(g == lv); n1 <- sum(d[s] == 1); n0 <- sum(d[s] == 0)
             r <- data.frame(variable = v, level = lv, n = length(s), n_treat = n1, n_control = n0, estimate = NA_real_, se = NA_real_, df = NA_real_, p = NA_real_, lo = NA_real_, hi = NA_real_, stringsAsFactors = FALSE)
@@ -86,10 +87,10 @@ ex_factorial <- function(y, A, B, X = NULL, block = NULL, cluster = NULL, se_typ
     y <- y[ok]; A <- droplevels(A[ok]); B <- droplevels(B[ok])
     if (!is.null(X)) X <- X[ok, , drop = FALSE]; if (!is.null(block)) block <- block[ok]; if (!is.null(cluster)) cluster <- cluster[ok]
     la <- levels(A); lb <- levels(B); na <- length(la); nb <- length(lb)
-    if (na < 2 || nb < 2) stop("Each factor needs at least two levels.", call. = FALSE)
-    if (na > 6 || nb > 6) stop("A factor has more than 6 levels.", call. = FALSE)
+    if (na < 2 || nb < 2) stop(xl("Each factor needs at least two levels."), call. = FALSE)
+    if (na > 6 || nb > 6) stop(xl("A factor has more than 6 levels."), call. = FALSE)
     cell <- interaction(A, B, drop = FALSE, sep = " x "); cl <- levels(cell)
-    tab <- table(cell); if (any(tab < 2)) stop(sprintf("Every cell needs at least two observations; empty or tiny cells: %s.", paste(names(tab)[tab < 2], collapse = ", ")), call. = FALSE)
+    tab <- table(cell); if (any(tab < 2)) stop(sprintf(xl("Every cell needs at least two observations; empty or tiny cells: %s."), paste(names(tab)[tab < 2], collapse = ", ")), call. = FALSE)
     Cm <- stats::model.matrix(~ 0 + cell); colnames(Cm) <- cl
     cols <- list(Cm)
     if (!is.null(X)) cols <- c(cols, list(X))
@@ -104,13 +105,13 @@ ex_factorial <- function(y, A, B, X = NULL, block = NULL, cluster = NULL, se_typ
     out <- list(cells = cellmeans, se_type = se_type, levels = list(A = la, B = lb))
     # simple effects
     S <- list(); Ls <- list()
-    for (b in lb) for (a in la[-1]) { S[[length(S) + 1]] <- data.frame(effect = sprintf("%s vs %s, when B = %s", a, la[1], b), stringsAsFactors = FALSE); Ls[[length(Ls) + 1]] <- L1(a, b) - L1(la[1], b) }
-    for (a in la) for (b in lb[-1]) { S[[length(S) + 1]] <- data.frame(effect = sprintf("%s vs %s, when A = %s", b, lb[1], a), stringsAsFactors = FALSE); Ls[[length(Ls) + 1]] <- L1(a, b) - L1(a, lb[1]) }
+    for (b in lb) for (a in la[-1]) { S[[length(S) + 1]] <- data.frame(effect = sprintf(xl("%s vs %s, when B = %s"), a, la[1], b), stringsAsFactors = FALSE); Ls[[length(Ls) + 1]] <- L1(a, b) - L1(la[1], b) }
+    for (a in la) for (b in lb[-1]) { S[[length(S) + 1]] <- data.frame(effect = sprintf(xl("%s vs %s, when A = %s"), b, lb[1], a), stringsAsFactors = FALSE); Ls[[length(Ls) + 1]] <- L1(a, b) - L1(a, lb[1]) }
     out$simple <- cbind(do.call(rbind, S), ex_contrast(f, do.call(rbind, Ls), level))
     # main effects: average of the simple effects over the other factor with equal weights
     Mn <- list(); Lm <- list()
-    for (a in la[-1]) { Mn[[length(Mn) + 1]] <- data.frame(effect = sprintf("A: %s vs %s, averaged over B", a, la[1]), stringsAsFactors = FALSE); Lm[[length(Lm) + 1]] <- Reduce(`+`, lapply(lb, function(b) L1(a, b) - L1(la[1], b))) / nb }
-    for (b in lb[-1]) { Mn[[length(Mn) + 1]] <- data.frame(effect = sprintf("B: %s vs %s, averaged over A", b, lb[1]), stringsAsFactors = FALSE); Lm[[length(Lm) + 1]] <- Reduce(`+`, lapply(la, function(a) L1(a, b) - L1(a, lb[1]))) / na }
+    for (a in la[-1]) { Mn[[length(Mn) + 1]] <- data.frame(effect = sprintf(xl("A: %s vs %s, averaged over B"), a, la[1]), stringsAsFactors = FALSE); Lm[[length(Lm) + 1]] <- Reduce(`+`, lapply(lb, function(b) L1(a, b) - L1(la[1], b))) / nb }
+    for (b in lb[-1]) { Mn[[length(Mn) + 1]] <- data.frame(effect = sprintf(xl("B: %s vs %s, averaged over A"), b, lb[1]), stringsAsFactors = FALSE); Lm[[length(Lm) + 1]] <- Reduce(`+`, lapply(la, function(a) L1(a, b) - L1(a, lb[1]))) / na }
     out$main <- cbind(do.call(rbind, Mn), ex_contrast(f, do.call(rbind, Lm), level))
     # interaction contrasts and their joint test
     It <- list(); Li <- list()
@@ -119,7 +120,7 @@ ex_factorial <- function(y, A, B, X = NULL, block = NULL, cluster = NULL, se_typ
     out$interaction <- cbind(do.call(rbind, It), ex_contrast(f, Lint, level))
     out$joint <- ex_wald(f, Lint)
     # effect of each factor ignoring the other (the comparison of all units by that factor alone)
-    ign <- function(fac, nm) { r <- ex_effects(y, fac, X, block, cluster, if (is.null(X)) "diff" else "adjust", se_type, level); r$arm <- sprintf("%s: %s vs %s, ignoring the other factor", nm, r$arm, levels(fac)[1]); r }
+    ign <- function(fac, nm) { r <- ex_effects(y, fac, X, block, cluster, if (is.null(X)) "diff" else "adjust", se_type, level); r$arm <- sprintf(xl("%s: %s vs %s, ignoring the other factor"), nm, r$arm, levels(fac)[1]); r }
     out$ignoring <- rbind(ign(A, "A"), ign(B, "B"))[, c("arm", "estimate", "se", "t", "df", "p", "lo", "hi")]
     names(out$ignoring)[1] <- "effect"
     out
