@@ -6,14 +6,15 @@ jms: '1.0'
 authors:
   - Mingchao Sun
 maintainer: Mingchao Sun <mingchao.sun@hotmail.com>
-date: '2026-11-20'
+date: '2026-12-05'
 type: R
 description: >-
   Analysis of randomized experiments: treatment effects with regression
   adjustment (Lin) and cluster-robust inference, randomization inference,
   adjusted p-values for several outcomes (Holm, Westfall-Young, Romano-Wolf),
-  power and sample size, balance and attrition checks, and Lee bounds for the
-  effect when outcomes are missing.
+  power and sample size, balance and attrition checks, Lee bounds and Manski
+  worst-case bounds when outcomes are missing, subgroup effects and factorial
+  designs.
 datasets:
   - name: Simulated randomized trial
     path: sim_trial.csv

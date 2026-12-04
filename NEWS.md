@@ -13,7 +13,7 @@
 
 # expfamily 0.1.0
 
-First version. Six analyses in the menu group Exp:
+First version. Six analyses in the menu group Experiments:
 
 * **Treatment Effects**: difference in means, covariate adjustment and Lin (2013) fully interacted adjustment, block fixed effects, classical, HC0 to HC3 and cluster-robust (CR1, CR2 with Satterthwaite degrees of freedom) standard errors, several treatment arms.
 * **Randomization Inference**: Fisher randomization tests (exact enumeration or simulation) for the sharp null, blocked and clustered designs, difference in means, rank and t statistics, confidence interval by test inversion.

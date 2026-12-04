@@ -9,7 +9,8 @@ BugReports: https://github.com/mingchao-sun/expfamily/issues
 Description: Analysis of randomized experiments for jamovi: treatment effects with
     regression adjustment (Lin, 2013) and heteroskedasticity- and cluster-robust inference,
     randomization inference, adjusted p-values for several outcomes (Holm, Westfall-Young,
-    Romano-Wolf), power and sample size, and balance and attrition checks.
+    Romano-Wolf), power and sample size, balance and attrition checks, Lee and Manski
+    bounds under missing outcomes, subgroup effects, and factorial designs.
 License: GPL-3
 Encoding: UTF-8
 Imports:
