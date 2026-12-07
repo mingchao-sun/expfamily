@@ -124,6 +124,8 @@ analyses:
     menuGroup: Experiments
     menuTitle: Worst-Case Bounds
     menuSubtitle: Manski bounds on the average effect without or with weak assumptions
+menuIcons:
+  Experiments: icons/expfamily.svg
 usesNative: true
 minApp: 1.0.8
 
