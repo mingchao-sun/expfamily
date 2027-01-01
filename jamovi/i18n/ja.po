@@ -2464,3 +2464,6 @@ msgstr "サブグループの変数"
 msgid "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Experiments Family; the library lists each data set by the bold name below.</i></p>"
 msgstr "<p><i>サンプルデータは、ファイル ＞ 開く ＞ データライブラリ ＞ Experiments Family から開きます。ライブラリでは、各データセットが下の太字の名前で並んでいます。</i></p>"
 
+#: R code
+msgid "In {n} tightening cell(s) ({cells}) the response rates differ in the direction opposite to the overall one. This is not compatible with the monotonicity assumption of Lee bounds, and nothing is trimmed in these cells. It can arise by chance in small cells. Interpret the tightened bounds with caution and compare them with the bounds without tightening."
+msgstr "絞り込みのセルのうち{n}個（{cells}）で、回答率の差の向きが全体と逆になっています。これは Lee の限界が仮定する単調性と両立せず、これらのセルでは切り落としを行いません。小さいセルでは偶然に起こることもあります。絞り込んだ限界は慎重に解釈し、絞り込みなしの限界と比べてください。"

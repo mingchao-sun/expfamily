@@ -68,6 +68,15 @@ ex_lee <- function(y, d, cell = NULL, direction = c("auto", "up", "down"), level
     dir <- if (direction == "auto") (if (p1 >= p0) "up" else "down") else direction
     if ((dir == "up" && p1 < p0) || (dir == "down" && p1 > p0)) stop(xl("The chosen direction of selection contradicts the observed response rates: the group that is trimmed must have the higher response rate."), call. = FALSE)
     est <- ex_lee_est(y, d, dir, cell)
+    # cells whose response rates differ in the direction opposite to the overall one: monotonicity cannot hold there, and
+    # nothing is trimmed in them (ex_lee_one floors the share at zero)
+    opposite <- character(0)
+    if (!is.null(cell)) for (k in levels(cell)) {
+        i <- cell == k
+        if (!any(d[i] == 1) || !any(d[i] == 0)) next
+        gap <- mean(s[i & d == 1]) - mean(s[i & d == 0])
+        if (if (dir == "up") gap < -1e-12 else gap > 1e-12) opposite <- c(opposite, k)
+    }
     naive <- mean(y[s & d == 1]) - mean(y[s & d == 0])
     set.seed(seed)
     i1 <- which(d == 1); i0 <- which(d == 0)
@@ -83,5 +92,6 @@ ex_lee <- function(y, d, cell = NULL, direction = c("auto", "up", "down"), level
          ci = c(est[["lower"]] - cc * se[1], est[["upper"]] + cc * se[2]), crit = cc,
          p1 = p1, p0 = p0, q = est[["q"]], dir = dir, naive = naive,
          n1 = sum(d == 1), n0 = sum(d == 0), o1 = sum(s & d == 1), o0 = sum(s & d == 0),
+         opposite = opposite,
          cells = if (is.null(cell)) NA else est[["cells"]], dropped = if (is.null(cell)) NA else est[["dropped"]])
 }

@@ -1,3 +1,7 @@
+# expfamily 1.0.1
+
+- Lee bounds with tightening: a warning when the response rates in some cell differ in the direction opposite to the overall one. The estimates are unchanged.
+
 # expfamily 1.0.0
 
 * First public release (jamovi library submission). Contains everything listed below; the earlier 0.x entries are development history.

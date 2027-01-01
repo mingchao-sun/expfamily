@@ -74,3 +74,9 @@ xl <- function(text) {
     f <- .ex_i18n$f
     if (is.null(f)) text else f(text)
 }
+# A warning at the top of the results.
+ex_warn <- function(self, name, msg) {
+    tryCatch(self$results$insert(1, jmvcore::Notice$new(self$options, name = name, type = jmvcore::NoticeType$WARNING, content = msg)),
+             error = function(e) NULL)
+    invisible(NULL)
+}

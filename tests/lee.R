@@ -15,6 +15,13 @@ ok(all.equal(unname(r2[c("lower", "upper")]), c(-2, 0)) == TRUE, "swapped groups
 e <- ex_lee(y, d, nboot = 50)
 ok(e$dir == "up" && abs(e$naive - 1) < 1e-12 && abs(e$lower) < 1e-12 && abs(e$upper - 2) < 1e-12, "ex_lee: direction, naive difference and bounds")
 ok(e$ci[1] <= e$lower && e$ci[2] >= e$upper, "the Imbens-Manski interval contains the bounds")
+# Tightening: a cell whose response rates go the other way is reported
+{
+    yo <- c(1:8, rep(NA, 2), 1:6, rep(NA, 4), 1:5, rep(NA, 5), 1:9, NA); do <- rep(c(1, 0, 1, 0), each = 10)
+    co <- factor(rep(c("A", "A", "B", "B"), each = 10))
+    ok(identical(ex_lee(yo, do, co, direction = "down", nboot = 20)$opposite, "A"), "the cell with the opposite direction is listed")
+    ok(length(ex_lee(y, d, factor(rep("a", 20)), nboot = 20)$opposite) == 0, "no warning when all cells agree")
+}
 # No attrition difference: both bounds equal the difference in means
 z <- c(1:8, 1:8); dd <- rep(c(1, 0), each = 8); z[c(2, 11)] <- NA
 rr <- ex_lee_one(z, dd, "up"); ok(rr[["q"]] == 0 && abs(rr[["lower"]] - rr[["upper"]]) < 1e-12, "equal response rates: the bounds coincide")

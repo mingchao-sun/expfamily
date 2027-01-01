@@ -55,6 +55,9 @@ exleeClass <- R6::R6Class(
             if (n_cell_na > 0) notes <- c(notes, sprintf(xl("%d unit(s) with a missing tightening covariate were dropped."), n_cell_na))
             if (res$upper - res$lower > 4 * max(res$se_lower, res$se_upper)) notes <- c(notes, xl("The bounds are wide relative to their sampling error: attrition, not sampling variation, limits what can be learned about the effect."))
             self$results$notes$setContent(paste0("<p>", paste(notes, collapse = " "), "</p>"))
+            if (length(res$opposite))
+                ex_warn(self, ".monotonicity", jmvcore::format(xl("In {n} tightening cell(s) ({cells}) the response rates differ in the direction opposite to the overall one. This is not compatible with the monotonicity assumption of Lee bounds, and nothing is trimmed in these cells. It can arise by chance in small cells. Interpret the tightened bounds with caution and compare them with the bounds without tightening."),
+                                                               n = length(res$opposite), cells = paste(res$opposite, collapse = ", ")))
         }
     )
 )

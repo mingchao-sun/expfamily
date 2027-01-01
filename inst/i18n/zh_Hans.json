@@ -1597,6 +1597,9 @@
             ],
             "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Experiments Family; the library lists each data set by the bold name below.</i></p>": [
                 "<p><i>示例数据请从 文件 &gt; 打开 &gt; 数据库 &gt; Experiments Family 中打开；库中各数据集以下面的粗体名称列出。</i></p>"
+            ],
+            "In {n} tightening cell(s) ({cells}) the response rates differ in the direction opposite to the overall one. This is not compatible with the monotonicity assumption of Lee bounds, and nothing is trimmed in these cells. It can arise by chance in small cells. Interpret the tightened bounds with caution and compare them with the bounds without tightening.": [
+                "在 {n} 个收紧单元格（{cells}）中，应答率之差的方向与总体相反。这与 Lee 界所要求的单调性假设不相容，这些单元格中不做任何截尾。单元格较小时也可能只是偶然。请谨慎解释收紧后的界，并与不收紧的界进行比较。"
             ]
         }
     }
